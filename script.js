@@ -470,6 +470,10 @@ function syncHash() { history.replaceState(null, "", `#${state.map}/${state.mode
     if (!CFG) return;
     copyG(fromLL(e.latlng));
   });
+  const credits = document.getElementById("credits");                               // credits dialog: Esc closes it (native), so does the close button or a click on the backdrop
+  document.getElementById("creditsBtn").onclick = () => credits.showModal();
+  document.getElementById("creditsClose").onclick = () => credits.close();
+  credits.addEventListener("click", e => { if (e.target === credits) credits.close(); });
   document.getElementById("coordsBtn").onclick = () => { if (CFG && curG) copyG(curG); };
   if (!PRODUCTION) document.getElementById("gotoForm").onsubmit = e => { e.preventDefault();
     const x = +gx.value, y = +gy.value, okX = gx.value.trim() !== "" && !isNaN(x), okY = gy.value.trim() !== "" && !isNaN(y), err = document.getElementById("gotoErr");

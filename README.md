@@ -112,6 +112,8 @@ so they get no text. The `info` lines no longer contain a `Level:` line.
 Note: FModel *level* exports where an actor's position sits in a parent-attached component are not resolved
 (only components without a same-actor parent are used).
 
+**Credits.** The `© CREDITS` button next to the coordinates opens a dialog (`<dialog id="credits">` in `index.html`) with who did what; edit the text there.
+
 ## Rebuilding the tiles
 `python3 -I make_tiles.py --map island [--margin 3500] [--feather 700]` (mod folder) (~1 minute, ~12 GB RAM). It reads `output/shots/*.png` + the jumbotron patch shots,
 so any later re-shot tiles are picked up by simply re-running it.
