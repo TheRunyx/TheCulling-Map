@@ -51,19 +51,14 @@ def tags(p):
     return [x.strip() for x in t.split(",") if x.strip() and x.strip() != "None"]
 
 
-def clean(p, extra_before=(), level=False, title=None):
-    """simple point; info = [title] + Tags + extra + [Level]"""
+def clean(p, extra_before=(), title=None):
+    """simple point; info = [title] + Group + extra"""
     q = {k: p[k] for k in ("name", "class", "x", "y", "z", "yaw") if k in p}
     lines = [title] if title else []
-    t = tags(p)
-    if t:
-        lines.append("Tags: " + ", ".join(t))
     if p.get("group"):
         lines.append("Group: " + p["group"])
         q["group"] = p["group"]
     lines += list(extra_before)
-    if level:
-        lines.append("Level: " + p["level"])
     if lines:
         q["info"] = " | ".join(lines)
     return q
@@ -103,8 +98,8 @@ add("containers_fridge.json", [clean(p) for p in of("Storage_FridgeLarge_LeftHin
 add("containers_medicine.json", [clean(p) for p in of("Storage_MedicineCabinet_LeftHinge_C")])
 add("containers_locker_large.json", [clean(p) for p in of("Storage_CabinetLarge_DualHinge_C")])
 add("containers_locker_small.json", [clean(p) for p in of("Storage_Locker_LeftHinge_C")])
-add("containers_func.json", [clean(p, level=True) for p in of("CrateSpawner_FUNC_C")])
-add("toilets.json", [clean(p, level=True) for p in of("LootContainer_Toilet_C")])
+add("containers_func.json", [clean(p) for p in of("CrateSpawner_FUNC_C")])
+add("toilets.json", [clean(p) for p in of("LootContainer_Toilet_C")])
 
 add("crate_blue.json", [clean(p, ["F.U.N.C. requirement: 50"], True, "Blue Crate") for p in of("CrateSpawner_BlueCrate_C")])
 add("crate_green.json", [clean(p, (), True, "Green Crate") for p in of("CrateSpawner_Bunkers_C", "CrateSpawner_Exterior_C")])
@@ -161,7 +156,7 @@ assert all(any(r["name"] == n for r in regions) for n in REGION_POS), "REGION_PO
 layers.insert(1, ("place_names.json", regions, {}))       # right after the Boundary, like the Island
 
 # spawn chances (crates, exploding barrels, F.U.N.C.) from the Prison CSV, same wording as tools/add_crate_chances.py:
-# per-mode "chance" field + info line "Spawn Chance: {chance}" before "F.U.N.C. requirement" / "Level:"
+# per-mode "chance" field + info line "Spawn Chance: {chance}" before "F.U.N.C. requirement" 
 CHANCES = os.path.expanduser("~/Documents/Unreal Projects/ArenaGame/Docs/TheCulling_Jungle2_SpawnChances.csv")
 if os.path.exists(CHANCES):
     import csv
@@ -182,7 +177,7 @@ if os.path.exists(CHANCES):
                 "lightning": chance(r["lightning_pct_if_same_count"], r.get("lightning_pct_alt_green"), r["in_lightning"], cls),
             }
             lines = q.get("info", "").split(" | ") if q.get("info") else []
-            at = next((i for i, l in enumerate(lines) if l.startswith(("F.U.N.C.", "Level:"))), len(lines))
+            at = next((i for i, l in enumerate(lines) if l.startswith("F.U.N.C.")), len(lines))
             q["info"] = " | ".join(lines[:at] + ["Spawn Chance: {chance}"] + lines[at:])
             hit += 1
         print(f"chances {file}: {hit}/{len(points)}")

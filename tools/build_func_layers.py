@@ -113,11 +113,11 @@ def build(slug, folder):
         if (p["level"], p["name"]) not in spawners:
             continue
         count, box = spawners[(p["level"], p["name"])]
-        q = point(p, [f"Spawns {count} pickups inside its area", "Level: " + p["level"]])
+        q = point(p, [f"Spawns {count} pickups inside its area"])
         q["box"] = box                                   # the viewer draws it as a rectangle while the pointer is over the marker
         world.append(q)
     dumpsters = [point(p, [(f"Chance to spawn F.U.N.C. (former contestant) in the dumpster: {fmt(DUMP[0])} per side (left and right)" if DUMP[0] == DUMP[1]
-                                  else f"Chance to spawn F.U.N.C. (former contestant) in the dumpster: {fmt(DUMP[0])} left, {fmt(DUMP[1])} right"), "Level: " + p["level"]])
+                                  else f"Chance to spawn F.U.N.C. (former contestant) in the dumpster: {fmt(DUMP[0])} left, {fmt(DUMP[1])} right")])
                  for p in pts if p["class"] == "dumpster_C"]
     assert len(world) == len(spawners), (len(world), len(spawners))
     json.dump(world, open(os.path.join(data, "loot_func_in_the_world.json"), "w"), indent=0)

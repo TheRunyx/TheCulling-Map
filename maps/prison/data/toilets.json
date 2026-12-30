@@ -5,8 +5,7 @@
 "x": -15398.011,
 "y": 17302.688,
 "z": 4715.0,
-"yaw": -81.01305,
-"info": "Level: Containers"
+"yaw": -81.01305
 },
 {
 "name": "LootContainer_Toilet11",
@@ -14,8 +13,7 @@
 "x": -15610.371,
 "y": 17269.102,
 "z": 4715.0,
-"yaw": -81.01305,
-"info": "Level: Containers"
+"yaw": -81.01305
 },
 {
 "name": "LootContainer_Toilet12",
@@ -23,8 +21,7 @@
 "x": -15881.994,
 "y": 17226.14,
 "z": 4715.0,
-"yaw": -81.01305,
-"info": "Level: Containers"
+"yaw": -81.01305
 },
 {
 "name": "LootContainer_Toilet13",
@@ -32,8 +29,7 @@
 "x": -23282.89,
 "y": 9695.222,
 "z": 3370.0002,
-"yaw": -135.43915,
-"info": "Level: Containers"
+"yaw": -135.43915
 },
 {
 "name": "LootContainer_Toilet14",
@@ -41,8 +37,7 @@
 "x": -12293.075,
 "y": -21813.807,
 "z": 3350.0,
-"yaw": 133.77315,
-"info": "Level: Containers"
+"yaw": 133.77315
 },
 {
 "name": "LootContainer_Toilet15",
@@ -50,8 +45,7 @@
 "x": 5787.2676,
 "y": -5813.424,
 "z": 2050.0,
-"yaw": -45.107918,
-"info": "Level: Containers"
+"yaw": -45.107918
 },
 {
 "name": "LootContainer_Toilet16",
@@ -59,8 +53,7 @@
 "x": 5946.6646,
 "y": -5654.626,
 "z": 2050.0,
-"yaw": -45.107918,
-"info": "Level: Containers"
+"yaw": -45.107918
 },
 {
 "name": "LootContainer_Toilet17",
@@ -68,8 +61,7 @@
 "x": 6109.603,
 "y": -5492.3,
 "z": 2050.0,
-"yaw": -45.107918,
-"info": "Level: Containers"
+"yaw": -45.107918
 },
 {
 "name": "LootContainer_Toilet18",
@@ -77,8 +69,7 @@
 "x": 5624.3276,
 "y": -5975.751,
 "z": 2050.0,
-"yaw": -45.107918,
-"info": "Level: Containers"
+"yaw": -45.107918
 },
 {
 "name": "LootContainer_Toilet19",
@@ -86,8 +77,7 @@
 "x": 5464.931,
 "y": -6134.5483,
 "z": 2050.0,
-"yaw": -45.107918,
-"info": "Level: Containers"
+"yaw": -45.107918
 },
 {
 "name": "LootContainer_Toilet2",
@@ -95,8 +85,7 @@
 "x": 3095.0,
 "y": 13550.0,
 "z": 2985.0,
-"yaw": -88.01477,
-"info": "Level: Containers"
+"yaw": -88.01477
 },
 {
 "name": "LootContainer_Toilet20",
@@ -104,8 +93,7 @@
 "x": -5781.589,
 "y": -5811.131,
 "z": 2050.0,
-"yaw": -134.79353,
-"info": "Level: Containers"
+"yaw": -134.79353
 },
 {
 "name": "LootContainer_Toilet21",
@@ -113,8 +101,7 @@
 "x": -5618.369,
 "y": -5973.179,
 "z": 2050.0,
-"yaw": -134.79353,
-"info": "Level: Containers"
+"yaw": -134.79353
 },
 {
 "name": "LootContainer_Toilet22",
@@ -122,8 +109,7 @@
 "x": -5458.6978,
 "y": -6131.7046,
 "z": 2050.0,
-"yaw": -134.79353,
-"info": "Level: Containers"
+"yaw": -134.79353
 },
 {
 "name": "LootContainer_Toilet23",
@@ -131,8 +117,7 @@
 "x": -5944.808,
 "y": -5649.084,
 "z": 2050.0,
-"yaw": -134.79353,
-"info": "Level: Containers"
+"yaw": -134.79353
 },
 {
 "name": "LootContainer_Toilet24",
@@ -140,8 +125,7 @@
 "x": -6104.4795,
 "y": -5490.5576,
 "z": 2050.0,
-"yaw": -134.79353,
-"info": "Level: Containers"
+"yaw": -134.79353
 },
 {
 "name": "LootContainer_Toilet3",
@@ -149,8 +133,7 @@
 "x": 3590.0,
 "y": 13550.0,
 "z": 2985.0,
-"yaw": -88.01477,
-"info": "Level: Containers"
+"yaw": -88.01477
 },
 {
 "name": "LootContainer_Toilet4_2570",
@@ -158,8 +141,7 @@
 "x": -10005.0,
 "y": 16190.0,
 "z": 2615.0,
-"yaw": -178.51099,
-"info": "Level: Containers"
+"yaw": -178.51099
 },
 {
 "name": "LootContainer_Toilet5",
@@ -167,8 +149,7 @@
 "x": -4620.0,
 "y": -12515.0,
 "z": 2600.0,
-"yaw": 89.668945,
-"info": "Level: Containers"
+"yaw": 89.668945
 },
 {
 "name": "LootContainer_Toilet6",
@@ -176,8 +157,7 @@
 "x": -4415.0,
 "y": -12515.0,
 "z": 2600.0,
-"yaw": 89.668945,
-"info": "Level: Containers"
+"yaw": 89.668945
 },
 {
 "name": "LootContainer_Toilet7",
@@ -185,8 +165,7 @@
 "x": 21760.0,
 "y": -3325.0,
 "z": 2855.0,
-"yaw": 44.66772,
-"info": "Level: Containers"
+"yaw": 44.66772
 },
 {
 "name": "LootContainer_Toilet8",
@@ -194,8 +173,7 @@
 "x": 13086.953,
 "y": 22710.904,
 "z": 2808.9075,
-"yaw": 154.67934,
-"info": "Level: Containers"
+"yaw": 154.67934
 },
 {
 "name": "LootContainer_Toilet9",
@@ -203,8 +181,7 @@
 "x": -16072.01,
 "y": 17211.271,
 "z": 4715.0,
-"yaw": -81.01305,
-"info": "Level: Containers"
+"yaw": -81.01305
 },
 {
 "name": "LootContainer_Toilet_585",
@@ -212,7 +189,6 @@
 "x": 2925.0,
 "y": 13550.0,
 "z": 2985.0,
-"yaw": -88.01477,
-"info": "Level: Containers"
+"yaw": -88.01477
 }
 ]

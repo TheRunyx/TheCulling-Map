@@ -5,11 +5,14 @@
 "x": -13450.0,
 "y": -22725.0,
 "z": 901.44403,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Exploding Barrel | Under the gas station roof near the health machine | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_88.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel29",
@@ -17,11 +20,14 @@
 "x": 36839.78,
 "y": 27328.176,
 "z": 348.67303,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Exploding Barrel | Inside the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel29.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel40",
@@ -29,11 +35,14 @@
 "x": -32601.002,
 "y": 9470.0,
 "z": 900.0869,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Exploding Barrel | On top of Old Barracks | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel40.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel43",
@@ -41,11 +50,14 @@
 "x": -33025.445,
 "y": -4998.846,
 "z": 2225.3127,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Exploding Barrel | Near the large rock formation | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel43.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_1",
@@ -53,11 +65,14 @@
 "x": 7084.9473,
 "y": 331.02942,
 "z": -32.48136,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the water, near the arena and the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_1.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_10",
@@ -65,11 +80,14 @@
 "x": -3142.9434,
 "y": -6139.753,
 "z": 44.172413,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the water | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_10.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_11",
@@ -77,11 +95,14 @@
 "x": -40805.0,
 "y": -10914.998,
 "z": 3135.3806,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the entrance to Labs, close to the fence | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_11.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_12",
@@ -89,11 +110,14 @@
 "x": -28.296509,
 "y": 38296.22,
 "z": 99.323326,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | At the end of the runway in the dirt | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_12.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_13",
@@ -101,11 +125,14 @@
 "x": 40000.0,
 "y": -13330.0,
 "z": 7719.814,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the Mountain Pass. | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_13.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_15",
@@ -113,11 +140,14 @@
 "x": 597.05664,
 "y": 11459.068,
 "z": 747.54297,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_15.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_16",
@@ -125,11 +155,14 @@
 "x": -19869.934,
 "y": 31943.902,
 "z": 240.3313,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the bridge | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_16.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_21",
@@ -137,11 +170,14 @@
 "x": 7061.5605,
 "y": -22470.678,
 "z": 504.30798,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Just off the road near the large rock formation | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_21.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_23",
@@ -149,11 +185,14 @@
 "x": 69.34277,
 "y": 7565.5156,
 "z": 306.5294,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | By the huge rocks, almost hidden by the bushes | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_23.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_24",
@@ -161,11 +200,14 @@
 "x": 12552.497,
 "y": -23660.953,
 "z": 982.77356,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Tucked against a large rock formation | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_24.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_26",
@@ -173,11 +215,14 @@
 "x": 31938.37,
 "y": 17424.367,
 "z": 1620.9801,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Tucked inside the rock formations | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_26.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_29",
@@ -185,11 +230,14 @@
 "x": -436.2879,
 "y": -24142.41,
 "z": 137.38641,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Under the east side of the bridge | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_29.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_32",
@@ -197,11 +245,14 @@
 "x": 18894.816,
 "y": -11029.992,
 "z": 2051.6948,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the recycle machine | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_32.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_34",
@@ -209,11 +260,14 @@
 "x": 33552.51,
 "y": -30782.691,
 "z": 4842.614,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the court of Outfitters, near the fences | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_34.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_38",
@@ -221,11 +275,14 @@
 "x": -13541.556,
 "y": -12350.85,
 "z": 2158.1008,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On top of the huge rocks | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_38.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_43",
@@ -233,11 +290,14 @@
 "x": -12190.965,
 "y": -4597.401,
 "z": 92.10342,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Below the broken floor | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_43.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_48",
@@ -245,11 +305,14 @@
 "x": 27726.0,
 "y": 1811.0,
 "z": 4149.131,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the opening to sewer tunnels | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_48.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_5",
@@ -257,11 +320,14 @@
 "x": 32723.459,
 "y": 40417.746,
 "z": 1807.1539,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the cliff overlooking the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_5.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_51",
@@ -269,11 +335,14 @@
 "x": 16955.0,
 "y": -11036.0,
 "z": 2051.763,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the concrete balcony | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_51.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_54",
@@ -281,11 +350,14 @@
 "x": -22070.002,
 "y": -29191.0,
 "z": 2455.1567,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_54.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_56",
@@ -293,11 +365,14 @@
 "x": -36892.0,
 "y": -28483.0,
 "z": 4034.0874,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near a rock between Culcast Recreation and North Survival Station | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_56.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_58",
@@ -305,11 +380,14 @@
 "x": -42584.0,
 "y": -23271.0,
 "z": 4744.0,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the court, near the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_58.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_59",
@@ -317,11 +395,14 @@
 "x": -43936.887,
 "y": 22555.332,
 "z": 2488.898,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Inside a bush by a rock formation | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_59.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_61",
@@ -329,11 +410,14 @@
 "x": -40337.0,
 "y": 27662.0,
 "z": 2348.4924,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the jungle, on the rocky cliff | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_61.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_62",
@@ -341,11 +425,14 @@
 "x": -18370.002,
 "y": 44450.0,
 "z": 105.698616,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the bridge at the edge of the map | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_62.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_63",
@@ -353,11 +440,14 @@
 "x": -29737.992,
 "y": 36562.566,
 "z": 75.06739,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the barrier generator and a large rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_63.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_65",
@@ -365,11 +455,14 @@
 "x": -10331.628,
 "y": 9751.51,
 "z": -4.4710426,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Tucked under a rock in the water | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_65.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_66",
@@ -377,11 +470,14 @@
 "x": -2578.0,
 "y": 12799.0,
 "z": 685.79834,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | To the west of the airdrop pad on a flat patch of grass | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_66.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_67",
@@ -389,11 +485,14 @@
 "x": 20888.0,
 "y": 9448.0,
 "z": 1731.1139,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Under the bridge on a small rock outcrop | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_67.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_68",
@@ -401,11 +500,14 @@
 "x": 20908.004,
 "y": 6088.383,
 "z": 3432.3787,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the middle of the bridge near the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_68.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_7",
@@ -413,11 +515,14 @@
 "x": -720.98145,
 "y": 30844.48,
 "z": 133.29405,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the containers | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_7.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_70",
@@ -425,11 +530,14 @@
 "x": -4125.0,
 "y": -9874.0,
 "z": 107.26116,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near a tall tree close to the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_70.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_71",
@@ -437,11 +545,14 @@
 "x": 7299.0,
 "y": -14906.0,
 "z": 116.57619,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Behind the small rock formation from the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_71.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_72",
@@ -449,11 +560,14 @@
 "x": -52453.6,
 "y": 21605.227,
 "z": 2317.4956,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the map boundary at the end of a grass strip | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_72.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_73",
@@ -461,11 +575,14 @@
 "x": 14113.0,
 "y": -44057.0,
 "z": 28.44376,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the lake, close to the yellow barrier laser and the masked remains Easter egg | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_73.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_75",
@@ -473,11 +590,14 @@
 "x": 21454.0,
 "y": -10018.0,
 "z": 4306.0,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the path hugging the big mountain | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_75.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_76",
@@ -485,11 +605,14 @@
 "x": -16676.002,
 "y": -44141.523,
 "z": 3303.2695,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Halfway up the large mountain by a large tree | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_76.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_77",
@@ -497,11 +620,14 @@
 "x": -41588.992,
 "y": 5938.0,
 "z": 464.00024,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the rocks, way behind the Old Barracks | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_77.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_78",
@@ -509,12 +635,15 @@
 "x": -41429.0,
 "y": 23747.0,
 "z": 1433.236,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Between 2 rocky cliffs | Spawn Chance: {chance}",
 "yaw": 0.0,
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_78.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_79",
@@ -522,11 +651,14 @@
 "x": -20096.002,
 "y": 28010.0,
 "z": 513.0048,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the jungle | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_79.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_81",
@@ -534,11 +666,14 @@
 "x": 56287.0,
 "y": 2433.3386,
 "z": 3619.9536,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the creek flowing from the sewer | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_81.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_83",
@@ -546,11 +681,14 @@
 "x": 51232.0,
 "y": -12469.0,
 "z": 8064.246,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the jungle at the edge of the map | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_83.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_84",
@@ -558,11 +696,14 @@
 "x": 40094.0,
 "y": -24383.0,
 "z": 4993.4536,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Behind Outfitters and the big rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_84.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_86",
@@ -570,11 +711,14 @@
 "x": 1087.926,
 "y": -7078.0,
 "z": 154.24722,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Between the airdrop pad and a rock formation | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_86.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_87",
@@ -582,11 +726,14 @@
 "x": -7359.0,
 "y": 2576.0,
 "z": 22.764458,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In the bushes by the water | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_87.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_88",
@@ -594,11 +741,14 @@
 "x": -6817.0,
 "y": 15072.0,
 "z": 206.40103,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | By a large rock, just south of the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_88_2.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_89",
@@ -606,11 +756,14 @@
 "x": -15473.25,
 "y": 5689.5483,
 "z": 805.8993,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the rocks | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_89.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_90",
@@ -618,12 +771,15 @@
 "x": -19323.334,
 "y": -7609.918,
 "z": 456.66318,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the \"Red Door\" location, always tipped, between the rocks | Spawn Chance: {chance}",
 "yaw": 59.997883,
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_90.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_91",
@@ -631,11 +787,14 @@
 "x": 24791.998,
 "y": 9813.334,
 "z": 28.398994,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the shore of the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_91.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_93",
@@ -643,11 +802,14 @@
 "x": 16039.998,
 "y": -4768.0,
 "z": 2956.652,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Next to a small palm tree and the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_93.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_94",
@@ -655,11 +817,14 @@
 "x": 48259.543,
 "y": 33774.316,
 "z": 1931.4623,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | On the cliff above the cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_94.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_96",
@@ -667,11 +832,14 @@
 "x": -10206.0,
 "y": -16651.0,
 "z": 224.21008,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the road just next to the spawn pod | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_96.webp"
+]
 },
 {
 "name": "CrateSpawner_ExplosveBarrel_C_97",
@@ -679,35 +847,14 @@
 "x": -14930.621,
 "y": 29268.896,
 "z": -9.881958,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Beside the rock, in the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
 },
-{
-"name": "Hazard_ExplodingBarrel53",
-"class": "CrateSpawner_FUNC_C",
-"x": 11589.0,
-"y": -5540.0,
-"z": 762.3717,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
-"chance": {
-"normal": "never spawns",
-"lightning": "never spawns"
-}
-},
-{
-"name": "Hazard_ExplodingBarrel67",
-"class": "CrateSpawner_FUNC_C",
-"x": 36443.0,
-"y": 40828.0,
-"z": 1818.9084,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
-"chance": {
-"normal": "never spawns",
-"lightning": "never spawns"
-}
+"shots": [
+"shots/island__barrels_exploding__CrateSpawner_ExplosveBarrel_C_97.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel70",
@@ -715,24 +862,15 @@
 "x": -35966.0,
 "y": 15581.0,
 "z": 464.0,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Inside the cave | Spawn Chance: {chance}",
 "yaw": 0.0,
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
 },
-{
-"name": "Hazard_ExplodingBarrel75",
-"class": "CrateSpawner_FUNC_C",
-"x": 21807.244,
-"y": -30279.508,
-"z": 5339.5293,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
-"chance": {
-"normal": "never spawns",
-"lightning": "never spawns"
-}
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel70.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel79",
@@ -740,11 +878,14 @@
 "x": -34083.336,
 "y": -39256.215,
 "z": 5647.08,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | Near the spawn pod | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel79.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel81",
@@ -752,11 +893,14 @@
 "x": -8130.7363,
 "y": -40857.316,
 "z": 1535.4738,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of Satcom | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel81.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel82",
@@ -764,11 +908,14 @@
 "x": -16234.538,
 "y": -13245.508,
 "z": 1001.9099,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the \"Red Door\" there are 3 spawns very close together. Any number of these can spawn, or none at all! | Any combination of these barrels can open the red door if they explode. | Spawn Chance: {chance}",
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel82.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel87",
@@ -776,12 +923,15 @@
 "x": -16211.483,
 "y": -13564.245,
 "z": 994.5359,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the \"Red Door\" there are 3 spawns very close together. Any number of these can spawn, or none at all! | Any combination of these barrels can open the red door if they explode. | Spawn Chance: {chance}",
 "yaw": -89.99999,
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel87.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel88",
@@ -789,11 +939,14 @@
 "x": -16010.887,
 "y": -13642.23,
 "z": 945.3034,
-"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Exploding Barrel | In front of the \"Red Door\" there are 3 spawns very close together. Any number of these can spawn, or none at all! | Any combination of these barrels can open the red door if they explode. | Spawn Chance: {chance}",
 "yaw": -89.99999,
 "chance": {
 "normal": "23.8 %",
 "lightning": "24.6 %"
-}
+},
+"shots": [
+"shots/island__barrels_exploding__Hazard_ExplodingBarrel88.webp"
+]
 }
 ]

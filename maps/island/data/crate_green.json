@@ -6,11 +6,14 @@
 "y": 2560.0,
 "z": 4236.362,
 "yaw": 90.00001,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"info": "Green Crate | In the sewer tunnels, inside the large south room | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior42.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior10",
@@ -19,11 +22,14 @@
 "y": -28772.723,
 "z": 59.057617,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | By the river's edge | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior10.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior11",
@@ -32,11 +38,14 @@
 "y": -38168.227,
 "z": 46.402283,
 "yaw": 165.30234,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near Satcom beside the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior11.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior12",
@@ -45,11 +54,14 @@
 "y": -39136.133,
 "z": 41.562115,
 "yaw": -129.98366,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Across the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior12.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior13",
@@ -58,11 +70,14 @@
 "y": -38562.145,
 "z": 1917.6227,
 "yaw": 70.7435,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the edge of a cliff overlooking the valley and river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior13.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior14",
@@ -71,11 +86,14 @@
 "y": -36330.746,
 "z": 3193.3164,
 "yaw": 164.66425,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Next to the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior14.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior15",
@@ -84,11 +102,14 @@
 "y": -35240.027,
 "z": 4090.5256,
 "yaw": 67.761986,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On top of the rocks near the taller rocks | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior15.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior16",
@@ -97,11 +118,14 @@
 "y": -16110.939,
 "z": 505.86584,
 "yaw": 22.763988,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the grass near the spawn pod | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior16.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior17",
@@ -110,11 +134,14 @@
 "y": -17488.828,
 "z": 338.54907,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the middle of the small strip of land between rivers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior17.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior18",
@@ -123,11 +150,14 @@
 "y": -12054.064,
 "z": 2918.3296,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On top of the cliffs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior18.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior19",
@@ -136,11 +166,14 @@
 "y": 2362.0005,
 "z": 3225.0713,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the edge of the cliff | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior19.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior2",
@@ -149,11 +182,14 @@
 "y": -34618.996,
 "z": 4791.475,
 "yaw": 136.65457,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the grass patch below the hill from the spawn pod | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior2.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior20",
@@ -162,11 +198,14 @@
 "y": 15030.547,
 "z": 1316.0217,
 "yaw": 156.2491,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the rock, above the cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior20.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior21",
@@ -175,11 +214,14 @@
 "y": 20667.469,
 "z": 61.62036,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Between the river and the road | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior21.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior22",
@@ -188,11 +230,14 @@
 "y": 24515.873,
 "z": 1739.6794,
 "yaw": -86.38867,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On top of the airport building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior22.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior23",
@@ -201,11 +246,14 @@
 "y": 16739.479,
 "z": 957.8337,
 "yaw": -86.38831,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the rocks | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior23.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior24",
@@ -214,11 +262,14 @@
 "y": 10303.125,
 "z": 2450.9639,
 "yaw": 116.202385,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the large rock/cliff overlooking the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior24.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior25",
@@ -227,11 +278,14 @@
 "y": 8006.9604,
 "z": 251.01515,
 "yaw": -78.12016,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Across the river from the health machine | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior25.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior26",
@@ -240,11 +294,14 @@
 "y": 3420.048,
 "z": 1181.6818,
 "yaw": -86.38867,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On top of the South Water Treatment building where the machines are located | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior26.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior27",
@@ -253,11 +310,14 @@
 "y": 7072.299,
 "z": 1507.6494,
 "yaw": -86.38867,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the rock overlooking the river. Near the bottom of the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior27.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior28",
@@ -266,11 +326,14 @@
 "y": 14560.119,
 "z": 411.1824,
 "yaw": -51.919632,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the cave beside the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior28.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior29",
@@ -279,11 +342,14 @@
 "y": 41409.492,
 "z": 54.260605,
 "yaw": -109.88223,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In a small cutout in the rocks near the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior29.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior30",
@@ -292,11 +358,14 @@
 "y": 33677.203,
 "z": 2102.2935,
 "yaw": 104.684525,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Up the hill, on top of the tunnel | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior30.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior31",
@@ -305,11 +374,14 @@
 "y": 30812.766,
 "z": 2553.9321,
 "yaw": 139.48228,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On top of the hill in the large grass patch | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior31.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior32",
@@ -318,11 +390,14 @@
 "y": 8122.963,
 "z": 47.420044,
 "yaw": 101.87518,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the river on an exposed rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior32.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior33",
@@ -331,11 +406,14 @@
 "y": 10276.436,
 "z": 390.9751,
 "yaw": 165.85367,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On a rock in the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior33.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior34",
@@ -344,11 +422,14 @@
 "y": 17205.87,
 "z": 86.543625,
 "yaw": -58.606857,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In a small cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior34.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior35",
@@ -357,11 +438,14 @@
 "y": 14890.311,
 "z": 441.38675,
 "yaw": -152.0408,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Inside the cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior35.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior36",
@@ -369,11 +453,14 @@
 "x": -39740.0,
 "y": 21015.0,
 "z": 2420.0,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the grass path leading away from the spawn pod | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior36.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior37",
@@ -382,11 +469,14 @@
 "y": 30875.0,
 "z": 145.0,
 "yaw": -84.99993,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the grass near the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior37.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior39",
@@ -395,11 +485,14 @@
 "y": -39218.95,
 "z": 208.17941,
 "yaw": -96.250275,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the tree, closer to the hallway | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior39.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior40",
@@ -407,11 +500,14 @@
 "x": -48745.0,
 "y": 23635.0,
 "z": 2350.0,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the edge of the map | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior40.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior41",
@@ -420,11 +516,14 @@
 "y": 36834.113,
 "z": 650.0,
 "yaw": 124.99992,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the cliff overlooking the river and the spawn pod | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior41.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior5",
@@ -433,11 +532,14 @@
 "y": -42356.637,
 "z": 3152.5403,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Behind the top of the mountain near Satcom | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior5.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior6",
@@ -446,11 +548,14 @@
 "y": -43128.69,
 "z": 4634.909,
 "yaw": -11.47615,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Top of the hill near the map barrier | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior6.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior9",
@@ -459,11 +564,14 @@
 "y": -33183.016,
 "z": 2927.845,
 "yaw": 0.22366716,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Just north of the airdrop pad by the broken gas pylon | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior9.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_10",
@@ -472,11 +580,14 @@
 "y": -20017.82,
 "z": 2234.1956,
 "yaw": 0.0,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Beside the main road close to the North Survival Station | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_10.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_11",
@@ -485,11 +596,14 @@
 "y": -26618.797,
 "z": 3061.5986,
 "yaw": -129.64813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On top of the mini hill closer to the road | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_11.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_12",
@@ -498,11 +612,14 @@
 "y": -30414.291,
 "z": 1990.0502,
 "yaw": 29.599108,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Behind the Gas Station, up the hill. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_12.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_13",
@@ -511,11 +628,14 @@
 "y": 32145.0,
 "z": 226.1733,
 "yaw": -172.03813,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the mouth of the large cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_13.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_14",
@@ -524,11 +644,14 @@
 "y": -32916.39,
 "z": 46.62298,
 "yaw": 179.89583,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the river, in the jungle, close to Satcom | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_14.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_15",
@@ -537,11 +660,14 @@
 "y": -29507.281,
 "z": 193.5568,
 "yaw": 0.0,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In a dirt patch on the river's edge | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_15.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_16",
@@ -550,11 +676,14 @@
 "y": -30692.592,
 "z": 1095.4832,
 "yaw": 44.99984,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Halfway between the river and the medium cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_16.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_17",
@@ -562,11 +691,14 @@
 "x": 8542.576,
 "y": -28243.549,
 "z": 1463.1877,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Up the hills beside the rocky edge | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_17.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_18",
@@ -575,11 +707,14 @@
 "y": -19094.02,
 "z": 4364.2217,
 "yaw": -44.999996,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Behind a bush from the road | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_18.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_2",
@@ -588,11 +723,14 @@
 "y": 1660.5591,
 "z": 4170.0,
 "yaw": -44.999996,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the corner between the 2 big access pipes | The current map layout is old; this is an approximate location. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_2.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_20",
@@ -600,11 +738,14 @@
 "x": 21001.588,
 "y": -7161.0117,
 "z": 4820.5806,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Top of the hill near a bush and palm tree | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_20.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_21",
@@ -613,11 +754,14 @@
 "y": 17855.428,
 "z": 301.7677,
 "yaw": -32.673748,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In a small cave to the right of the large stone ramp | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_21.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_22",
@@ -626,11 +770,14 @@
 "y": 35946.555,
 "z": 89.10443,
 "yaw": -72.20495,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the river, at the cave's entrance | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_22.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_23",
@@ -639,11 +786,14 @@
 "y": 26652.041,
 "z": 587.90753,
 "yaw": 123.63655,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Inside the small cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_23.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_24",
@@ -652,11 +802,14 @@
 "y": -33810.867,
 "z": 1845.782,
 "yaw": 106.94078,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the edge of a cave with a mattress | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_24.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_26",
@@ -665,11 +818,14 @@
 "y": -19624.586,
 "z": 1663.5367,
 "yaw": 87.59367,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In a small cave with sparking wires | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_26.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_27",
@@ -678,11 +834,14 @@
 "y": 41144.36,
 "z": 64.98314,
 "yaw": 179.99995,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Under the bridge, after the arch | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_27.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_28",
@@ -691,11 +850,14 @@
 "y": -1680.8838,
 "z": 31.451477,
 "yaw": -179.9999,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the water, hiding in some bushes | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_28.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_3",
@@ -704,11 +866,14 @@
 "y": 34792.066,
 "z": -0.2526245,
 "yaw": -7.4764175,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the river, near the rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_3.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_30",
@@ -717,11 +882,14 @@
 "y": -5901.622,
 "z": 694.8806,
 "yaw": 173.70224,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the cave near the middle pillar | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_30.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_31",
@@ -730,11 +898,14 @@
 "y": -5187.3716,
 "z": 709.09064,
 "yaw": -108.64567,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the large cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_31.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_32",
@@ -743,11 +914,14 @@
 "y": 22481.07,
 "z": 3222.3406,
 "yaw": -135.0,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Outside the New Barracks | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_32.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_33",
@@ -756,11 +930,14 @@
 "y": 15574.113,
 "z": 2210.0757,
 "yaw": -178.56635,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In a grass patch halfway up the larger hill | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_33.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_4",
@@ -769,11 +946,14 @@
 "y": 39094.973,
 "z": 112.01053,
 "yaw": -78.48614,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | At the end of the runway near the barrier | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_4.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_5",
@@ -782,11 +962,14 @@
 "y": 25780.525,
 "z": 113.50139,
 "yaw": 44.99984,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the \"Bridge Ahead\" sign | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_5.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_6",
@@ -795,11 +978,14 @@
 "y": 16204.696,
 "z": 32.0,
 "yaw": 134.89641,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the river, close to the airdrop pad | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_6.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_7",
@@ -808,11 +994,14 @@
 "y": 5593.991,
 "z": 288.4643,
 "yaw": -0.17471309,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the spawn house, close to the spawn pod, near a tree. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_7.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_8",
@@ -821,11 +1010,14 @@
 "y": 10203.065,
 "z": 140.05989,
 "yaw": 27.79533,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | In the grass by the large sign | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_8.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_C_9",
@@ -834,11 +1026,14 @@
 "y": 752.0786,
 "z": 3163.2927,
 "yaw": -134.99998,
-"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | Near the rocks just off the path | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (18.5 % if only exterior spawners count)",
 "lightning": "9.4 % (18.5 % if only exterior spawners count)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Exterior_C_9.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_170",
@@ -847,11 +1042,14 @@
 "y": 23985.1,
 "z": 125.8,
 "yaw": 33.3,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | Bottom floor of the building in the office and bathroom section | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_170.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_171",
@@ -860,11 +1058,14 @@
 "y": 23578.2,
 "z": 925.8,
 "yaw": -85.0,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | Inside on the top floor, at the end of the catwalk | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_171.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_173",
@@ -873,11 +1074,14 @@
 "y": 24547.6,
 "z": 525.8,
 "yaw": -40.0,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | 2nd floor of the building, in the room with the large lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_173.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_174",
@@ -886,11 +1090,14 @@
 "y": 21551.3,
 "z": 125.9,
 "yaw": -20.0,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | Inside the bathroom stall under the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_174.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_177",
@@ -899,11 +1106,14 @@
 "y": 23946.5,
 "z": 925.8,
 "yaw": 145.5,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | On the top floor of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_177.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_178",
@@ -912,11 +1122,14 @@
 "y": 23735.0,
 "z": 525.8,
 "yaw": 135.0,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | 2nd floor of the building in the office with large lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_178.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_179",
@@ -925,11 +1138,14 @@
 "y": 23855.2,
 "z": 125.8,
 "yaw": 33.3,
-"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Green Crate | Ground floor near the bathroom stalls | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_179.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_190",
@@ -938,11 +1154,14 @@
 "y": 31054.4,
 "z": 125.5,
 "yaw": -172.2,
-"info": "Green Crate | Tags: BunkerBox AirportOutBuildings | Spawn Chance: {chance} | Level: Dynamic_AirportOutBuildings_v1",
+"info": "Green Crate | Inside the second container | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_190.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_191",
@@ -951,11 +1170,14 @@
 "y": 30244.6,
 "z": 136.8,
 "yaw": -0.6,
-"info": "Green Crate | Tags: BunkerBox AirportOutBuildings | Spawn Chance: {chance} | Level: Dynamic_AirportOutBuildings_v1",
+"info": "Green Crate | Inside the first container | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_191.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_192",
@@ -964,11 +1186,14 @@
 "y": 29831.6,
 "z": 346.2,
 "yaw": -90.2,
-"info": "Green Crate | Tags: BunkerBox AirportOutBuildings | Spawn Chance: {chance} | Level: Dynamic_AirportOutBuildings_v1",
+"info": "Green Crate | In the container positioned like a ramp | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_192.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_43",
@@ -977,11 +1202,14 @@
 "y": 10502.9,
 "z": 3950.0,
 "yaw": 177.0,
-"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Green Crate | On the top floor outside looking towards middle arena | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_43.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_44",
@@ -990,11 +1218,14 @@
 "y": 11386.1,
 "z": 3950.0,
 "yaw": -135.6,
-"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Green Crate | Second floor | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_44.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_45",
@@ -1003,11 +1234,14 @@
 "y": 11379.5,
 "z": 3550.0,
 "yaw": -145.6,
-"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Green Crate | Top floor in the corner, opposite of stairs. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_45.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_46",
@@ -1016,11 +1250,14 @@
 "y": 9643.1,
 "z": 3150.0,
 "yaw": 177.0,
-"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Green Crate | Second floor on the left side | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_46.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_47",
@@ -1029,11 +1266,14 @@
 "y": 11423.0,
 "z": 2750.0,
 "yaw": -3.0,
-"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Green Crate | First floor in a corner by windows | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_47.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers76",
@@ -1042,11 +1282,14 @@
 "y": 10013.8,
 "z": 4335.5,
 "yaw": 134.4,
-"info": "Green Crate | Tags: E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Green Crate | Topmost floor inside the dome | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers76.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_32",
@@ -1055,11 +1298,14 @@
 "y": -8301.6,
 "z": 1550.0,
 "yaw": 45.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | In the basement of the building, up inside the office | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_32.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_36",
@@ -1068,11 +1314,14 @@
 "y": -6861.1,
 "z": 1050.0,
 "yaw": -92.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | In the basement beneath the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_36.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_37",
@@ -1081,11 +1330,14 @@
 "y": -6633.7,
 "z": 1050.0,
 "yaw": -50.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | In the basement beneath the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_37.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_38",
@@ -1094,11 +1346,14 @@
 "y": -8353.3,
 "z": 1050.0,
 "yaw": 135.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | On the right, down the hall when entering the North Water Treatment building. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_38.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_39",
@@ -1107,11 +1362,14 @@
 "y": -11859.0,
 "z": 2050.0,
 "yaw": 90.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | On the balcony of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_39.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_40",
@@ -1120,11 +1378,14 @@
 "y": -9659.4,
 "z": 2050.0,
 "yaw": -90.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | On the balcony of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_40.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_41",
@@ -1133,11 +1394,14 @@
 "y": -10115.6,
 "z": 2050.0,
 "yaw": -135.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | Top floor of the building near small lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_41.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_42",
@@ -1146,11 +1410,14 @@
 "y": -11787.4,
 "z": 2050.0,
 "yaw": 45.0,
-"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Green Crate | Inside the building top floor, near the windows | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_42.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers14",
@@ -1159,11 +1426,14 @@
 "y": 25691.2,
 "z": 4300.0,
 "yaw": -16.9,
-"info": "Green Crate | Tags: BunkerBox E2 | Spawn Chance: {chance} | Level: Dynamic_E2",
+"info": "Green Crate | On the roof behind the metal box | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers14.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers68",
@@ -1172,11 +1442,14 @@
 "y": 24740.1,
 "z": 3940.0,
 "yaw": 128.1,
-"info": "Green Crate | Tags: BunkerBox E2 | Spawn Chance: {chance} | Level: Dynamic_E2",
+"info": "Green Crate | On the 2nd floor of the building in a corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers68.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers69",
@@ -1185,11 +1458,14 @@
 "y": 26066.6,
 "z": 3540.0,
 "yaw": -136.9,
-"info": "Green Crate | Tags: BunkerBox E2 | Spawn Chance: {chance} | Level: Dynamic_E2",
+"info": "Green Crate | In the corner beside the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers69.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_15",
@@ -1198,11 +1474,14 @@
 "y": 1478.7,
 "z": 0.8,
 "yaw": 45.0,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | In the small closet on the bottom floor inside the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_15.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_16",
@@ -1211,11 +1490,14 @@
 "y": 1491.5,
 "z": -4.7,
 "yaw": 135.0,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | On the bottom floor inside the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_16.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_26",
@@ -1224,11 +1506,14 @@
 "y": 1247.8,
 "z": 1.4,
 "yaw": -44.0,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | Underground in the water | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_26.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_27",
@@ -1237,7 +1522,7 @@
 "y": -540.3,
 "z": 0.0,
 "yaw": 137.1,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | Underground in the water | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
@@ -1250,11 +1535,14 @@
 "y": 1405.0,
 "z": 500.0,
 "yaw": 89.6,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | Beside the door | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_28.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_29",
@@ -1263,11 +1551,14 @@
 "y": 2268.3,
 "z": 75.0,
 "yaw": -45.0,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | Inside the building near the blue crate | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_29.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_30",
@@ -1276,11 +1567,14 @@
 "y": 1478.7,
 "z": 74.4,
 "yaw": 45.0,
-"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Green Crate | Inside the building near the blue crate | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_30.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_140",
@@ -1289,11 +1583,14 @@
 "y": -40209.1,
 "z": 2935.8,
 "yaw": -146.4,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | At the top of the building, below the satellite | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_140.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_141",
@@ -1302,11 +1599,14 @@
 "y": -41000.0,
 "z": 1700.0,
 "yaw": 0.0,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | Behind and outside Satcom, under the window. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_141.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_142",
@@ -1315,11 +1615,14 @@
 "y": -40915.2,
 "z": 1700.0,
 "yaw": 0.0,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | Bottommost floor in the middle of the room | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_142.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_143",
@@ -1328,11 +1631,14 @@
 "y": -41032.9,
 "z": 150.0,
 "yaw": 76.8,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | Inside the building on the top floor before the top platforms. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_143.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_144",
@@ -1341,11 +1647,14 @@
 "y": -42036.9,
 "z": 900.0,
 "yaw": 94.0,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | Second lowest floor | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_144.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_145",
@@ -1354,11 +1663,14 @@
 "y": -40513.7,
 "z": 900.0,
 "yaw": 43.9,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | 2nd lowest floor, under the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_145.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_146",
@@ -1367,11 +1679,14 @@
 "y": -42252.6,
 "z": 905.0,
 "yaw": 65.0,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | On the 2nd floor from the bottom, in the back corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_146.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_147",
@@ -1380,11 +1695,14 @@
 "y": -42074.0,
 "z": 1300.0,
 "yaw": 6.9,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | On the 2nd lowest floor, next to a desk facing the stairs up | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_147.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers29",
@@ -1393,11 +1711,14 @@
 "y": -39859.1,
 "z": 2936.1,
 "yaw": -51.4,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | On the top platform | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers29.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers86",
@@ -1406,11 +1727,14 @@
 "y": -41800.9,
 "z": 150.0,
 "yaw": -0.9,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | Lowest floor, between the toilets | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers86.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers87",
@@ -1419,11 +1743,14 @@
 "y": -41916.1,
 "z": 150.0,
 "yaw": 177.6,
-"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Green Crate | Lowest floor, between the toilets | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers87.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_112",
@@ -1432,11 +1759,14 @@
 "y": -26797.4,
 "z": 1100.1,
 "yaw": -42.1,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On the main floor at the end of the garage bay | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_112.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_113",
@@ -1445,11 +1775,14 @@
 "y": -25415.0,
 "z": 1100.0,
 "yaw": 50.0,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On the first floor under the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_113.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_114",
@@ -1458,11 +1791,14 @@
 "y": -25302.2,
 "z": 1500.0,
 "yaw": 1.1,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On the roof balcony underneath the metal ramp | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_114.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_115",
@@ -1471,11 +1807,14 @@
 "y": -27390.1,
 "z": 1100.1,
 "yaw": 120.0,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On the 1st floor at the end of the long hall with the large lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_115.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_116",
@@ -1484,11 +1823,14 @@
 "y": -27371.0,
 "z": 1500.0,
 "yaw": 50.5,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On the roof balcony in the corner near the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_116.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_117",
@@ -1497,11 +1839,14 @@
 "y": -24745.0,
 "z": 1500.0,
 "yaw": -130.0,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | 2nd floor of the building in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_117.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers53",
@@ -1510,11 +1855,14 @@
 "y": -24570.6,
 "z": 1900.0,
 "yaw": -42.5,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On top of the building, in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers53.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers54",
@@ -1523,11 +1871,14 @@
 "y": -25932.0,
 "z": 1900.0,
 "yaw": 138.9,
-"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Green Crate | On top of the building, behind the rail. | You need to climb on the broken AC unit. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers54.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_76",
@@ -1536,11 +1887,14 @@
 "y": -24639.3,
 "z": 5900.0,
 "yaw": -137.0,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | On the balcony on the rear of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_76.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_77",
@@ -1549,11 +1903,14 @@
 "y": -27410.1,
 "z": 4900.0,
 "yaw": 167.5,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | On the first floor in the bathroom, further from the entryway | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_77.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_78",
@@ -1562,11 +1919,14 @@
 "y": -26938.8,
 "z": 5900.0,
 "yaw": -180.0,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | On top, above the sell machine, on the passageway | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_78.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_79",
@@ -1575,11 +1935,14 @@
 "y": -25135.2,
 "z": 5400.0,
 "yaw": 1.2,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | 2nd floor near the overlook to the first | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_79.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_80",
@@ -1588,11 +1951,14 @@
 "y": -28230.1,
 "z": 5900.0,
 "yaw": 134.8,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | Top floor near the door leading to the balcony | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_80.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_81",
@@ -1601,11 +1967,14 @@
 "y": -28340.7,
 "z": 5400.0,
 "yaw": 37.7,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | 2nd floor near the stairs and the large windows | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_81.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_82",
@@ -1614,11 +1983,14 @@
 "y": -28389.4,
 "z": 5400.0,
 "yaw": 131.5,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | 2nd floor in the corner near the large lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_82.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_83",
@@ -1627,11 +1999,14 @@
 "y": -27444.3,
 "z": 4900.0,
 "yaw": 5.8,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | Ground floor near the middle counter | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_83.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers56",
@@ -1640,11 +2015,14 @@
 "y": -28477.1,
 "z": 6418.5,
 "yaw": 145.5,
-"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Green Crate | On the topmost roof up the extra stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers56.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers55",
@@ -1653,11 +2031,14 @@
 "y": -25163.4,
 "z": 6416.9,
 "yaw": -31.0,
-"info": "Green Crate | Tags: HotelV1 | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Green Crate | On the topmost roof of the building closer to the front | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers55.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_71",
@@ -1666,11 +2047,14 @@
 "y": 11846.5,
 "z": 600.1,
 "yaw": 179.6,
-"info": "Green Crate | Tags: BunkerBox S1V1 | Spawn Chance: {chance} | Level: Dynamic_S1_v1",
+"info": "Green Crate | 2nd floor near blue crate | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_71.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_72",
@@ -1679,11 +2063,14 @@
 "y": 11849.4,
 "z": 957.6,
 "yaw": -135.4,
-"info": "Green Crate | Tags: BunkerBox S1V1 | Spawn Chance: {chance} | Level: Dynamic_S1_v1",
+"info": "Green Crate | On top of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_72.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers51",
@@ -1692,11 +2079,14 @@
 "y": 12180.9,
 "z": 609.3,
 "yaw": -90.4,
-"info": "Green Crate | Tags: BunkerBox S1V1 | Spawn Chance: {chance} | Level: Dynamic_S1_v1",
+"info": "Green Crate | Near the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers51.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_53",
@@ -1705,11 +2095,14 @@
 "y": 28252.3,
 "z": 348.4,
 "yaw": -129.6,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | In the corner in the main hall near the windows | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_53.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_54",
@@ -1718,11 +2111,14 @@
 "y": 25460.8,
 "z": 1148.6,
 "yaw": 133.1,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | On the top roof up the metal ramp, in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_54.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_55",
@@ -1731,11 +2127,14 @@
 "y": 25546.3,
 "z": 748.8,
 "yaw": 60.0,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | On the roof near the edge above the health station | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_55.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_56",
@@ -1744,11 +2143,14 @@
 "y": 26747.3,
 "z": 748.1,
 "yaw": -137.4,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | On the 2nd floor inside at the top of the stairs | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_56.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_57",
@@ -1757,11 +2159,14 @@
 "y": 26469.8,
 "z": 348.8,
 "yaw": 118.6,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | In the corner beside the toilet stall. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_57.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_58",
@@ -1770,11 +2175,14 @@
 "y": 26115.6,
 "z": 347.7,
 "yaw": -4.6,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | First floor on the smaller side behind the counter | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_58.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_59",
@@ -1783,11 +2191,14 @@
 "y": 26310.3,
 "z": 348.4,
 "yaw": 61.8,
-"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Green Crate | Just inside the building near the health station | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_59.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_77",
@@ -1796,11 +2207,14 @@
 "y": 20850.2,
 "z": 3450.0,
 "yaw": -16.5,
-"info": "Green Crate | Tags: BunkerBox SW1V1 | Spawn Chance: {chance} | Level: Dynamic_SW1_v1",
+"info": "Green Crate | On the outside wall of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_77_2.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_79",
@@ -1809,11 +2223,14 @@
 "y": 20596.8,
 "z": 3408.6,
 "yaw": 178.3,
-"info": "Green Crate | Tags: BunkerBox SW1V1 | Spawn Chance: {chance} | Level: Dynamic_SW1_v1",
+"info": "Green Crate | Inside the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_79_2.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers25_1020",
@@ -1822,11 +2239,14 @@
 "y": 28140.0,
 "z": 590.0,
 "yaw": -175.2,
-"info": "Green Crate | Tags: BunkerBox | Spawn Chance: {chance} | Level: Dynamic_SW3",
+"info": "Green Crate | In the structure in the corner closer to the pipe | This crate, like all the crates in the Mini Sewers, has an absurdly low spawn rate. If you ever see it in game, you just wasted 10 years' worth of good luck! | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers25_1020.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers57",
@@ -1835,11 +2255,14 @@
 "y": 27250.0,
 "z": 590.0,
 "yaw": 139.8,
-"info": "Green Crate | Tags: BunkerBox | Spawn Chance: {chance} | Level: Dynamic_SW3",
+"info": "Green Crate | In the structure at the end of the short hall | This crate, like all the crates in the Mini Sewers, has an absurdly low spawn rate. If you ever see it in game, you just wasted 10 years' worth of good luck! | This crate may be impossible to spawn due to collision with the nearby lockers. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers57.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers59",
@@ -1848,11 +2271,14 @@
 "y": 29580.0,
 "z": 342.1,
 "yaw": 135.0,
-"info": "Green Crate | Tags: BunkerBox | Spawn Chance: {chance} | Level: Dynamic_SW3",
+"info": "Green Crate | Outside the pipe near the airdrop pad | This crate, like all the crates in the Mini Sewers, has an absurdly low spawn rate. If you ever see it in game, you just wasted 10 years' worth of good luck! | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers59.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_11",
@@ -1861,11 +2287,14 @@
 "y": -14206.9,
 "z": 7700.0,
 "yaw": -93.6,
-"info": "Green Crate | Tags: BunkerBox VistaBunker | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"info": "Green Crate | In the long hallway | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_11.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_12",
@@ -1874,11 +2303,14 @@
 "y": -14761.0,
 "z": 7500.0,
 "yaw": 35.6,
-"info": "Green Crate | Tags: BunkerBox VistaBunker | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"info": "Green Crate | In the corner near the health machine | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_12.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_14",
@@ -1887,11 +2319,14 @@
 "y": -15162.6,
 "z": 7683.1,
 "yaw": 34.8,
-"info": "Green Crate | Tags: BunkerBox VistaBunker | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"info": "Green Crate | Behind the Mountain Pass entrance. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_14.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers70",
@@ -1900,11 +2335,14 @@
 "y": -238.9,
 "z": 4240.0,
 "yaw": 73.1,
-"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"info": "Green Crate | Inside the north side room of the sewer tunnel | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers70.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers73",
@@ -1913,11 +2351,14 @@
 "y": 1152.1,
 "z": 4191.2,
 "yaw": 73.1,
-"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"info": "Green Crate | Inside the sewer tunnel | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers73.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers74",
@@ -1926,11 +2367,14 @@
 "y": 1671.3,
 "z": 4187.8,
 "yaw": -91.9,
-"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"info": "Green Crate | Inside the sewer tunnel near the health station | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers74.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers75",
@@ -1939,11 +2383,14 @@
 "y": 1309.6,
 "z": 3689.3,
 "yaw": -31.9,
-"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"info": "Green Crate | In the water near the opening to sewers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers75.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_83",
@@ -1952,11 +2399,14 @@
 "y": -4982.1,
 "z": 62.4,
 "yaw": 86.7,
-"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"info": "Green Crate | In the basement by the concrete ramp | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_83_2.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_84",
@@ -1965,11 +2415,14 @@
 "y": -3502.3,
 "z": 350.0,
 "yaw": 89.0,
-"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"info": "Green Crate | First floor behind The Shopkeeper's counter | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_84.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_85",
@@ -1978,11 +2431,14 @@
 "y": -4460.0,
 "z": 750.0,
 "yaw": 43.0,
-"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"info": "Green Crate | 2nd floor of the building in the side room | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_85.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_86",
@@ -1991,11 +2447,14 @@
 "y": -4120.0,
 "z": 750.0,
 "yaw": -31.3,
-"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"info": "Green Crate | On top at the Medical Station, below the roof | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_86.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_87",
@@ -2004,11 +2463,14 @@
 "y": -3124.1,
 "z": 750.0,
 "yaw": -88.6,
-"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"info": "Green Crate | On top of the Medical Station, in the corner, near the tree | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_87.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_95",
@@ -2017,11 +2479,14 @@
 "y": 10375.7,
 "z": 100.0,
 "yaw": -126.6,
-"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Green Crate | Second floor of building in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_95.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_96",
@@ -2030,11 +2495,14 @@
 "y": 8670.0,
 "z": 500.0,
 "yaw": 129.3,
-"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Green Crate | 2nd floor near the fire extinguisher and the broken wall | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_96.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_97",
@@ -2043,11 +2511,14 @@
 "y": 10470.0,
 "z": 500.0,
 "yaw": -135.8,
-"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Green Crate | First floor by the TV screen | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_97.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_98",
@@ -2056,11 +2527,14 @@
 "y": 8720.0,
 "z": 900.0,
 "yaw": 90.0,
-"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Green Crate | On the roof of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_98.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_99",
@@ -2069,11 +2543,14 @@
 "y": 10520.5,
 "z": 498.7,
 "yaw": -23.2,
-"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Green Crate | 2nd floor under the concrete ramp by the broken wall | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_99.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_104",
@@ -2082,11 +2559,14 @@
 "y": -26105.3,
 "z": 3198.1,
 "yaw": 150.0,
-"info": "Green Crate | Tags: BunkerBox W3V1 | Spawn Chance: {chance} | Level: Dynamic_W3_v1",
+"info": "Green Crate | Inside, near the medical locker | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_104.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_193",
@@ -2095,11 +2575,14 @@
 "y": -7650.0,
 "z": 3600.0,
 "yaw": 130.0,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | 2nd floor near the door to the balcony | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_193.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_194",
@@ -2108,11 +2591,14 @@
 "y": -6370.0,
 "z": 3600.0,
 "yaw": -66.7,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | Second floor right next to the stairs. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_194.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_203",
@@ -2121,11 +2607,14 @@
 "y": -7690.0,
 "z": 3600.0,
 "yaw": 53.4,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | 2nd floor near the fridge in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_203.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_204",
@@ -2134,11 +2623,14 @@
 "y": -5967.3,
 "z": 3200.0,
 "yaw": -121.2,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | First floor in the corner closest to the health machine | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_204.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_205",
@@ -2147,11 +2639,14 @@
 "y": -8083.8,
 "z": 3200.0,
 "yaw": -33.9,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | First floor behind the desk close to the blue crate | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_205.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_206",
@@ -2160,11 +2655,14 @@
 "y": -7670.0,
 "z": 3200.0,
 "yaw": -133.6,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | Corner of the first floor of the building in the side with the large lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_206.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_207",
@@ -2173,11 +2671,14 @@
 "y": -7498.9,
 "z": 3200.0,
 "yaw": 128.1,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | First floor of the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_207.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_208",
@@ -2186,11 +2687,14 @@
 "y": -5325.5,
 "z": 3600.0,
 "yaw": 0.9,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | At the top, outside, in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_208.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_209",
@@ -2199,11 +2703,14 @@
 "y": -6740.0,
 "z": 3600.0,
 "yaw": -2.4,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | On the 2nd floor balcony | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_209.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_210",
@@ -2212,11 +2719,14 @@
 "y": -7840.0,
 "z": 3600.0,
 "yaw": -86.2,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Green Crate | 2nd floor balcony | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_210.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_223",
@@ -2225,11 +2735,14 @@
 "y": -3720.0,
 "z": 3200.0,
 "yaw": 93.3,
-"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | In the smaller building between 2 windows | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_223.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_224",
@@ -2238,11 +2751,14 @@
 "y": -2950.0,
 "z": 3200.0,
 "yaw": -124.9,
-"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | Inside the smaller building in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_224.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_225",
@@ -2251,11 +2767,14 @@
 "y": -2980.5,
 "z": 3200.0,
 "yaw": 125.3,
-"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | By the door, in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_225.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_227",
@@ -2264,11 +2783,14 @@
 "y": -3640.0,
 "z": 3200.0,
 "yaw": 40.0,
-"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | In the bathroom stall of the 3rd smallest building. | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_227.webp"
+]
 },
 {
 "name": "CrateSpawner_Bunkers_C_228",
@@ -2277,11 +2799,14 @@
 "y": -2950.0,
 "z": 3200.0,
 "yaw": -50.0,
-"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | Inside the smaller building in the corner opposite the door | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__CrateSpawner_Bunkers_C_228.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers39",
@@ -2290,11 +2815,14 @@
 "y": -3167.9,
 "z": 3600.0,
 "yaw": -2.4,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | On top of the second building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers39.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers40",
@@ -2303,11 +2831,14 @@
 "y": -3793.8,
 "z": 3600.0,
 "yaw": 117.7,
-"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Green Crate | On top of the 3rd building | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers40.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers46",
@@ -2316,11 +2847,14 @@
 "y": -28510.4,
 "z": 4700.0,
 "yaw": -0.0,
-"info": "Green Crate | Tags: BunkerBox PowerRelay | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"info": "Green Crate | In the far right bathroom stall | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers46.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers49",
@@ -2329,11 +2863,14 @@
 "y": -24079.9,
 "z": 4700.0,
 "yaw": -130.0,
-"info": "Green Crate | Tags: BunkerBox PowerRelay | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"info": "Green Crate | In the corner of the basketball court | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers49.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers50",
@@ -2342,10 +2879,45 @@
 "y": -24060.4,
 "z": 4700.0,
 "yaw": -50.0,
-"info": "Green Crate | Tags: BunkerBox PowerRelay | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"info": "Green Crate | In the corner of the basketball court | Spawn Chance: {chance}",
 "chance": {
 "normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers50.webp"
+]
+},
+{
+"name": "LootContainerParent_Bunkers2_462",
+"class": "LootContainerParent_Bunkers2_C",
+"x": -18957.021,
+"y": -14010.686,
+"z": 546.7715,
+"yaw": 124.36245,
+"info": "Green Crate | Behind the red door | You will need an explosive to open the locked door. | Explosives include: Dynamite, Crafted Explosive, Nade, C4 or the red barrel that spawns in front of the door. | This green crate is 100% guaranteed to spawn. | Spawn Chance: {chance}",
+"chance": {
+"normal": "always there (fixed crate, not a random spawn)",
+"lightning": "always there (fixed crate, not a random spawn)"
+},
+"shots": [
+"shots/island__crate_green__LootContainerParent_Bunkers2_462.webp"
+]
+},
+{
+"name": "LootContainer_Bunkers43",
+"class": "CrateSpawner_Explosives_C",
+"x": 31607.062,
+"y": -27137.424,
+"z": 4900.0,
+"info": "Green Crate | On the first floor in the bathroom, closer to the entryway. | This crate is impossible to spawn! It is left in for documentation purposes. | From what we can tell, this crate was added and intended to be a Red Crate, but it was accidentally assigned a \"Green Crate Spawner\" which cannot spawn red crates. When the Red Crate Spawners pass over it, they see a crate in the Green crate group and also ignore it! You will never see this crate in game! | Spawn Chance: {chance}",
+"yaw": -158.51854,
+"chance": {
+"normal": "never spawns",
+"lightning": "never spawns"
+},
+"shots": [
+"shots/island__crate_green__LootContainer_Bunkers43.webp"
+]
 }
 ]

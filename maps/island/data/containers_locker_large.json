@@ -4,8 +4,7 @@
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -31260.0,
 "y": 20814.451,
-"z": 3450.0,
-"info": "Tags: Storage, Tier1, SW1v1"
+"z": 3450.0
 },
 {
 "name": "CabinetLarge_DualHinge10",
@@ -13,7 +12,6 @@
 "x": -39115.0,
 "y": -6350.0,
 "z": 3599.6228,
-"info": "Tags: Storage, Tier1, LabV1",
 "yaw": 179.99995
 },
 {
@@ -22,7 +20,6 @@
 "x": 36123.113,
 "y": -14210.0,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": -89.99994
 },
 {
@@ -31,7 +28,6 @@
 "x": 35823.36,
 "y": -14209.967,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": -89.99994
 },
 {
@@ -40,7 +36,6 @@
 "x": 35530.98,
 "y": -14210.0,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": -89.99994
 },
 {
@@ -49,7 +44,6 @@
 "x": 32950.0,
 "y": -14780.002,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": 90.00008
 },
 {
@@ -58,7 +52,6 @@
 "x": 33189.523,
 "y": -14780.002,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": 90.00008
 },
 {
@@ -67,7 +60,6 @@
 "x": 31418.615,
 "y": -14780.003,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": 90.00008
 },
 {
@@ -76,7 +68,6 @@
 "x": 31660.0,
 "y": -14780.003,
 "z": 7700.0,
-"info": "Tags: Storage, Tier1, VistaBunker",
 "yaw": 90.00008
 },
 {
@@ -85,7 +76,6 @@
 "x": -30818.928,
 "y": 21235.0,
 "z": 3450.0,
-"info": "Tags: Storage, Tier1, SW1v1",
 "yaw": -89.99999
 },
 {
@@ -94,7 +84,6 @@
 "x": 32172.635,
 "y": -24615.0,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": -89.99999
 },
 {
@@ -103,7 +92,6 @@
 "x": 32024.998,
 "y": -25938.33,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.99987
 },
 {
@@ -112,7 +100,6 @@
 "x": 32789.55,
 "y": -28384.645,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 90.00001
 },
 {
@@ -121,7 +108,6 @@
 "x": 32987.625,
 "y": -24615.213,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": -90.00005
 },
 {
@@ -130,7 +116,6 @@
 "x": -39115.0,
 "y": -6850.0,
 "z": 3600.3103,
-"info": "Tags: Storage, Tier1, LabV1",
 "yaw": 179.99995
 },
 {
@@ -139,7 +124,6 @@
 "x": 32554.344,
 "y": -28384.053,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 90.00018
 },
 {
@@ -148,7 +132,6 @@
 "x": -40517.19,
 "y": -7640.0,
 "z": 3200.0,
-"info": "Tags: Storage, Tier1, LabV1",
 "yaw": -89.99999
 },
 {
@@ -157,7 +140,6 @@
 "x": 33028.473,
 "y": -28390.72,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.99966
 },
 {
@@ -166,7 +148,6 @@
 "x": 34090.195,
 "y": -26364.314,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 179.99976
 },
 {
@@ -175,7 +156,6 @@
 "x": -4426.0483,
 "y": -39710.0,
 "z": 1700.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": -89.99999
 },
 {
@@ -184,7 +164,6 @@
 "x": 34090.19,
 "y": -27007.73,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 179.99976
 },
 {
@@ -193,7 +172,6 @@
 "x": 32764.824,
 "y": -27181.977,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": -0.00030517575
 },
 {
@@ -202,7 +180,6 @@
 "x": 32764.766,
 "y": -26156.242,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": -0.00030517575
 },
 {
@@ -211,7 +188,6 @@
 "x": -39855.0,
 "y": -7640.0,
 "z": 3200.0,
-"info": "Tags: Storage, Tier1, LabV1",
 "yaw": -89.99999
 },
 {
@@ -220,7 +196,6 @@
 "x": 6734.992,
 "y": 11178.481,
 "z": 600.0,
-"info": "Tags: Storage, Tier1, S1V1",
 "yaw": 179.99976
 },
 {
@@ -229,7 +204,6 @@
 "x": 6735.002,
 "y": 12301.548,
 "z": 600.0,
-"info": "Tags: Storage, Tier1, S1V1",
 "yaw": 179.99976
 },
 {
@@ -238,7 +212,6 @@
 "x": 5123.8325,
 "y": 11015.0,
 "z": 599.36017,
-"info": "Tags: Storage, Tier1, S1V1",
 "yaw": 89.99994
 },
 {
@@ -247,7 +220,6 @@
 "x": 31574.92,
 "y": -28383.785,
 "z": 5900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.999954
 },
 {
@@ -256,7 +228,6 @@
 "x": 31368.512,
 "y": -28384.656,
 "z": 5900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.999954
 },
 {
@@ -265,7 +236,6 @@
 "x": -10965.0,
 "y": -3377.4307,
 "z": 350.0,
-"info": "Tags: Storage, Tier1, W1V1",
 "yaw": 179.99994
 },
 {
@@ -274,7 +244,6 @@
 "x": -4968.3374,
 "y": -39710.0,
 "z": 1700.3636,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": -89.99999
 },
 {
@@ -283,7 +252,6 @@
 "x": -11960.11,
 "y": -4362.1216,
 "z": 750.0,
-"info": "Tags: Storage, Tier1, W1V1",
 "yaw": 179.9999
 },
 {
@@ -292,7 +260,6 @@
 "x": -11458.887,
 "y": -3598.2825,
 "z": 750.0,
-"info": "Tags: Storage, Tier1, W1V1",
 "yaw": 179.9999
 },
 {
@@ -301,7 +268,6 @@
 "x": -10965.0,
 "y": -3634.9805,
 "z": 350.0,
-"info": "Tags: Storage, Tier1, W1V1",
 "yaw": 179.99994
 },
 {
@@ -310,7 +276,6 @@
 "x": -31507.727,
 "y": 9221.979,
 "z": 500.2497,
-"info": "Tags: Storage, Tier1, W2V1",
 "yaw": 179.9995
 },
 {
@@ -319,7 +284,6 @@
 "x": -31528.145,
 "y": 9469.171,
 "z": 500.0005,
-"info": "Tags: Storage, Tier1, W2V1",
 "yaw": 179.99995
 },
 {
@@ -328,7 +292,6 @@
 "x": -31514.99,
 "y": 9366.509,
 "z": 100.0,
-"info": "Tags: Storage, Tier1, W2V1",
 "yaw": 179.99995
 },
 {
@@ -337,7 +300,6 @@
 "x": -15730.0,
 "y": -27385.0,
 "z": 1500.0,
-"info": "Tags: Storage, Tier1, NW1V1",
 "yaw": 89.99994
 },
 {
@@ -345,8 +307,7 @@
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -15160.0,
 "y": -26080.713,
-"z": 1100.0,
-"info": "Tags: Storage, Tier1, NW1V1"
+"z": 1100.0
 },
 {
 "name": "CabinetLarge_DualHinge4",
@@ -354,7 +315,6 @@
 "x": -3864.9993,
 "y": -42387.73,
 "z": 1700.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 179.99995
 },
 {
@@ -363,7 +323,6 @@
 "x": -44303.668,
 "y": 28819.502,
 "z": 590.0,
-"info": "Tags: Storage, Tier1, SW3",
 "yaw": -45.00006
 },
 {
@@ -372,7 +331,6 @@
 "x": 52310.0,
 "y": 26100.0,
 "z": 3540.0,
-"info": "Tags: Storage, Tier1, E2",
 "yaw": -6.1035153e-05
 },
 {
@@ -381,7 +339,6 @@
 "x": 37083.0,
 "y": 26786.0,
 "z": 748.92,
-"info": "Tags: Storage, Tier1, SE1v1",
 "yaw": -90.00005
 },
 {
@@ -390,7 +347,6 @@
 "x": 36299.0,
 "y": 25671.0,
 "z": 750.2851,
-"info": "Tags: Storage, Tier1, SE1v1",
 "yaw": -0.00015258788
 },
 {
@@ -399,7 +355,6 @@
 "x": -2670.003,
 "y": 23813.875,
 "z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": 0.31310198
 },
 {
@@ -408,7 +363,6 @@
 "x": -3319.6533,
 "y": 24547.115,
 "z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -417,7 +371,6 @@
 "x": -3033.1252,
 "y": 24547.115,
 "z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -426,7 +379,6 @@
 "x": 36780.18,
 "y": 26786.0,
 "z": 750.734,
-"info": "Tags: Storage, Tier1, SE1v1",
 "yaw": -90.00005
 },
 {
@@ -435,7 +387,6 @@
 "x": -3910.0,
 "y": -42380.5,
 "z": 750.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 179.99994
 },
 {
@@ -444,7 +395,6 @@
 "x": 52310.0,
 "y": 25955.0,
 "z": 3540.0,
-"info": "Tags: Storage, Tier1, E2",
 "yaw": -6.1035153e-05
 },
 {
@@ -453,7 +403,6 @@
 "x": 53154.164,
 "y": 24780.0,
 "z": 3937.1658,
-"info": "Tags: Storage, Tier1, E2",
 "yaw": 89.99991
 },
 {
@@ -462,7 +411,6 @@
 "x": 37404.53,
 "y": 26791.59,
 "z": 750.07886,
-"info": "Tags: Storage, Tier1, SE1v1",
 "yaw": -90.000145
 },
 {
@@ -471,7 +419,6 @@
 "x": -2702.592,
 "y": 24544.975,
 "z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -480,7 +427,6 @@
 "x": -3160.0,
 "y": 23585.0,
 "z": 525.87225,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -489,7 +435,6 @@
 "x": -3330.0,
 "y": 23585.0,
 "z": 525.87225,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -498,7 +443,6 @@
 "x": -2980.0,
 "y": 23585.0,
 "z": 525.87225,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -507,7 +451,6 @@
 "x": -1980.0,
 "y": 24535.0,
 "z": 526.15857,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -516,7 +459,6 @@
 "x": -2257.594,
 "y": 24535.0,
 "z": 526.15857,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -525,7 +467,6 @@
 "x": -2658.4124,
 "y": 24535.0,
 "z": 526.15857,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -534,7 +475,6 @@
 "x": -5034.871,
 "y": -41995.016,
 "z": 150.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 89.99982
 },
 {
@@ -543,7 +483,6 @@
 "x": -2940.0,
 "y": 24535.0,
 "z": 526.15857,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99999
 },
 {
@@ -551,32 +490,28 @@
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -4385.0,
 "y": 23310.0,
-"z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1"
+"z": 125.73575
 },
 {
 "name": "CabinetLarge_DualHinge62_3877",
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -4385.0,
 "y": 23110.0,
-"z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1"
+"z": 125.73575
 },
 {
 "name": "CabinetLarge_DualHinge63",
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": 17313.09,
 "y": -10903.33,
-"z": 2051.6814,
-"info": "Tags: Storage, Tier1, E1BunkerV1"
+"z": 2051.6814
 },
 {
 "name": "CabinetLarge_DualHinge64",
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": 17313.09,
 "y": -10382.186,
-"z": 2053.1917,
-"info": "Tags: Storage, Tier1, E1BunkerV1"
+"z": 2053.1917
 },
 {
 "name": "CabinetLarge_DualHinge65",
@@ -584,7 +519,6 @@
 "x": 18093.947,
 "y": -7736.901,
 "z": 1056.6991,
-"info": "Tags: Storage, Tier1, E1BunkerV1",
 "yaw": -179.9998
 },
 {
@@ -593,7 +527,6 @@
 "x": 18094.264,
 "y": -8111.087,
 "z": 1056.2667,
-"info": "Tags: Storage, Tier1, E1BunkerV1",
 "yaw": 179.9998
 },
 {
@@ -602,7 +535,6 @@
 "x": 17711.44,
 "y": -8339.112,
 "z": 1056.9949,
-"info": "Tags: Storage, Tier1, E1BunkerV1",
 "yaw": 89.99994
 },
 {
@@ -611,7 +543,6 @@
 "x": 17459.13,
 "y": -7067.5913,
 "z": 1551.6847,
-"info": "Tags: Storage, Tier1, E1BunkerV1",
 "yaw": -89.99999
 },
 {
@@ -620,7 +551,6 @@
 "x": 16998.742,
 "y": -6568.7974,
 "z": 1551.631,
-"info": "Tags: Storage, Tier1, E1BunkerV1",
 "yaw": -89.99999
 },
 {
@@ -629,7 +559,6 @@
 "x": -39115.0,
 "y": -7330.0,
 "z": 3600.31,
-"info": "Tags: Storage, Tier1, LabV1",
 "yaw": 179.99995
 },
 {
@@ -637,16 +566,14 @@
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -4385.0,
 "y": 22110.0,
-"z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1"
+"z": 125.73575
 },
 {
 "name": "CabinetLarge_DualHinge71",
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -4385.0,
 "y": 21910.0,
-"z": 125.73575,
-"info": "Tags: Storage, Tier1, AirportV1"
+"z": 125.73575
 },
 {
 "name": "CabinetLarge_DualHinge72",
@@ -654,7 +581,6 @@
 "x": -2533.614,
 "y": 24538.45,
 "z": 926.9856,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99982
 },
 {
@@ -663,7 +589,6 @@
 "x": -2014.9401,
 "y": 24538.756,
 "z": 926.9856,
-"info": "Tags: Storage, Tier1, AirportV1",
 "yaw": -89.99982
 },
 {
@@ -672,7 +597,6 @@
 "x": 52618.66,
 "y": 24775.0,
 "z": 3937.1658,
-"info": "Tags: Storage, Tier1, E2",
 "yaw": 89.99991
 },
 {
@@ -681,7 +605,6 @@
 "x": 52197.5,
 "y": 795.0,
 "z": 4191.191,
-"info": "Tags: Storage, Tier1, TunnelRoomEast",
 "yaw": 179.99976
 },
 {
@@ -690,7 +613,6 @@
 "x": 51277.5,
 "y": 1785.0,
 "z": 4191.191,
-"info": "Tags: Storage, Tier1, TunnelRoomEast",
 "yaw": 89.99966
 },
 {
@@ -699,7 +621,6 @@
 "x": 51707.5,
 "y": 1785.0,
 "z": 4191.191,
-"info": "Tags: Storage, Tier1, TunnelRoomEast",
 "yaw": 89.99966
 },
 {
@@ -708,7 +629,6 @@
 "x": 33599.484,
 "y": -28384.99,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.99994
 },
 {
@@ -717,7 +637,6 @@
 "x": 33365.04,
 "y": -28384.941,
 "z": 4900.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.99994
 },
 {
@@ -726,7 +645,6 @@
 "x": -40718.656,
 "y": -7640.0,
 "z": 3200.0,
-"info": "Tags: Storage, Tier1, LabV1",
 "yaw": -89.99999
 },
 {
@@ -735,7 +653,6 @@
 "x": 32998.586,
 "y": -24615.945,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": -90.0003
 },
 {
@@ -744,7 +661,6 @@
 "x": 32746.928,
 "y": -28385.0,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.99994
 },
 {
@@ -753,7 +669,6 @@
 "x": 33288.055,
 "y": -28390.111,
 "z": 5400.0,
-"info": "Tags: Storage, Tier1, HotelV1",
 "yaw": 89.99994
 },
 {
@@ -761,8 +676,7 @@
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -39785.0,
 "y": -3265.0,
-"z": 3200.0,
-"info": "Tags: Storage, Tier1, LabOutBuildingsV1"
+"z": 3200.0
 },
 {
 "name": "CabinetLarge_DualHinge84",
@@ -770,7 +684,6 @@
 "x": -39315.29,
 "y": -2915.0,
 "z": 3200.0,
-"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
 "yaw": -89.99999
 },
 {
@@ -779,7 +692,6 @@
 "x": -15704.557,
 "y": -27380.0,
 "z": 1100.0,
-"info": "Tags: Storage, Tier1, NW1V1",
 "yaw": 89.99994
 },
 {
@@ -788,7 +700,6 @@
 "x": -15872.0,
 "y": -27380.0,
 "z": 1100.0,
-"info": "Tags: Storage, Tier1, NW1V1",
 "yaw": 89.99994
 },
 {
@@ -797,7 +708,6 @@
 "x": -15860.0,
 "y": -27385.0,
 "z": 1500.0,
-"info": "Tags: Storage, Tier1, NW1V1",
 "yaw": 89.99994
 },
 {
@@ -806,7 +716,6 @@
 "x": -4859.9844,
 "y": -41863.457,
 "z": 150.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 179.99994
 },
 {
@@ -815,7 +724,6 @@
 "x": -4859.986,
 "y": -41283.26,
 "z": 150.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 179.99994
 },
 {
@@ -823,8 +731,7 @@
 "class": "Storage_CabinetLarge_DualHinge_C",
 "x": -40165.0,
 "y": -6690.0,
-"z": 3600.0,
-"info": "Tags: Storage, Tier1, LabV1"
+"z": 3600.0
 },
 {
 "name": "CabinetLarge_DualHinge90",
@@ -832,7 +739,6 @@
 "x": -3864.9968,
 "y": -42093.848,
 "z": 1700.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 179.99995
 },
 {
@@ -841,7 +747,6 @@
 "x": -6390.0,
 "y": -39710.0,
 "z": 1700.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": -89.99999
 },
 {
@@ -850,7 +755,6 @@
 "x": -3910.0156,
 "y": -40665.86,
 "z": 150.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 179.99994
 },
 {
@@ -859,7 +763,6 @@
 "x": -6248.059,
 "y": -41277.586,
 "z": 1300.4261,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 0.00017399993
 },
 {
@@ -868,7 +771,6 @@
 "x": -6248.059,
 "y": -40860.96,
 "z": 1300.4261,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 0.00017399993
 },
 {
@@ -877,7 +779,6 @@
 "x": -6248.059,
 "y": -41576.47,
 "z": 902.038,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 0.00017399993
 },
 {
@@ -886,7 +787,6 @@
 "x": -6248.059,
 "y": -41051.086,
 "z": 902.038,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 0.00017399993
 },
 {
@@ -895,7 +795,6 @@
 "x": -4857.7456,
 "y": -41546.54,
 "z": 150.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": -179.9998
 },
 {
@@ -904,7 +803,6 @@
 "x": -5258.686,
 "y": -41993.598,
 "z": 150.0,
-"info": "Tags: Storage, Tier1, N1V1",
 "yaw": 89.999954
 },
 {
@@ -913,7 +811,6 @@
 "x": -31259.596,
 "y": 21008.174,
 "z": 3450.0,
-"info": "Tags: Storage, Tier1, SW1v1",
 "yaw": -0.00018310547
 },
 {
@@ -922,7 +819,6 @@
 "x": 17579.652,
 "y": 1761.538,
 "z": -1.719147,
-"info": "Tags: Storage, Tier1, E2BunkerV1",
 "yaw": -179.99995
 },
 {
@@ -931,7 +827,6 @@
 "x": 31705.684,
 "y": 10394.779,
 "z": 3149.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -6.1035153e-05
 },
 {
@@ -940,7 +835,6 @@
 "x": 33137.08,
 "y": 9490.232,
 "z": 3549.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -89.99999
 },
 {
@@ -949,7 +843,6 @@
 "x": 32804.06,
 "y": 11609.018,
 "z": 3549.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": 89.999954
 },
 {
@@ -958,7 +851,6 @@
 "x": 34273.402,
 "y": 10363.141,
 "z": 3549.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": 179.99995
 },
 {
@@ -967,7 +859,6 @@
 "x": 34273.402,
 "y": 10723.173,
 "z": 3549.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": 179.99995
 },
 {
@@ -976,7 +867,6 @@
 "x": 32265.447,
 "y": 9656.636,
 "z": 3949.8857,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": 89.99987
 },
 {
@@ -985,7 +875,6 @@
 "x": 32777.63,
 "y": 11441.512,
 "z": 3949.9082,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -89.99988
 },
 {
@@ -994,7 +883,6 @@
 "x": 31705.684,
 "y": 10754.813,
 "z": 2749.9995,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -6.1035153e-05
 },
 {
@@ -1003,7 +891,6 @@
 "x": 31705.684,
 "y": 10394.779,
 "z": 2749.9995,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -6.1035153e-05
 },
 {
@@ -1012,7 +899,6 @@
 "x": 18092.795,
 "y": 1654.3722,
 "z": -1.719147,
-"info": "Tags: Storage, Tier1, E2BunkerV1",
 "yaw": 179.99976
 },
 {
@@ -1021,7 +907,6 @@
 "x": -17402.977,
 "y": -12723.981,
 "z": 1003.9554,
-"info": "Tags: RedDoor",
 "yaw": -89.99996
 },
 {
@@ -1030,7 +915,6 @@
 "x": 18253.637,
 "y": 1767.3545,
 "z": -1.719147,
-"info": "Tags: Storage, Tier1, E2BunkerV1",
 "yaw": -9.1552734e-05
 },
 {
@@ -1039,7 +923,6 @@
 "x": -17626.695,
 "y": -12723.981,
 "z": 1003.9554,
-"info": "Tags: Storage, Tier1, RedDoor",
 "yaw": -89.99996
 },
 {
@@ -1048,7 +931,6 @@
 "x": 32851.33,
 "y": 11606.969,
 "z": 2749.9995,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": 89.999954
 },
 {
@@ -1057,7 +939,6 @@
 "x": 33129.86,
 "y": 9487.933,
 "z": 2749.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -89.99999
 },
 {
@@ -1066,7 +947,6 @@
 "x": 33137.08,
 "y": 9490.232,
 "z": 3149.9993,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -89.99999
 },
 {
@@ -1075,7 +955,6 @@
 "x": 32804.06,
 "y": 11609.018,
 "z": 3149.9993,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": 89.999954
 },
 {
@@ -1084,7 +963,6 @@
 "x": 31705.684,
 "y": 10754.813,
 "z": 3149.9998,
-"info": "Tags: Storage, Tier1, E1v1",
 "yaw": -6.1035153e-05
 }
 ]

@@ -1,90 +1,90 @@
 [
- {
-  "name": "Bomb_Blast_A_MI16_65",
-  "class": "DecalActor",
-  "x": 33560.867,
-  "y": 1075.3281,
-  "z": 4406.2007,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "Decal_Contestant17_SprayWhite_6",
-  "class": "DecalActor",
-  "x": -24699.13,
-  "y": -33592.71,
-  "z": 3652.2412,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "DecalActor24_12",
-  "class": "DecalActor",
-  "x": 11483.041,
-  "y": 37624.027,
-  "z": 902.18787,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "DecalActor25",
-  "class": "DecalActor",
-  "x": -35650.77,
-  "y": 15703.93,
-  "z": 624.5105,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "DecalActor36",
-  "class": "DecalActor",
-  "x": 27128.254,
-  "y": 26937.006,
-  "z": 393.36935,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "DecalActor37_18",
-  "class": "DecalActor",
-  "x": 45450.023,
-  "y": -16862.752,
-  "z": 6057.3257,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "DecalActor55_2",
-  "class": "DecalActor",
-  "x": 23090.0,
-  "y": 13540.0,
-  "z": 949.99945,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "DecalActor73_2",
-  "class": "DecalActor",
-  "x": 3161.2812,
-  "y": 23740.16,
-  "z": 7904.468,
-  "info": "Decal_Contestant17_Spray | Level: Structures"
- },
- {
-  "name": "Decal_Contestant17_SprayWhite2_9",
-  "class": "DecalActor",
-  "x": -17009.32,
-  "y": 34865.746,
-  "z": 163.4207,
-  "info": "Decal_Contestant17_SprayWhite | Level: Gameplay"
- },
- {
-  "name": "Decal_Contestant17_Spray2",
-  "class": "DecalActor",
-  "x": -16339.0205,
-  "y": -12911.165,
-  "z": 1174.639,
-  "info": "Decal_Contestant17_SprayWhite | Level: RedDoor"
- },
- {
-  "name": "DecalActor69_2",
-  "class": "DecalActor",
-  "x": -19487.146,
-  "y": -13608.662,
-  "z": 906.7047,
-  "info": "Decal_Contestant17_SprayWhite | Level: RedDoor"
- }
+{
+"name": "Bomb_Blast_A_MI16_65",
+"class": "DecalActor",
+"x": 33560.867,
+"y": 1075.3281,
+"z": 4406.2007,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "Decal_Contestant17_SprayWhite_6",
+"class": "DecalActor",
+"x": -24699.13,
+"y": -33592.71,
+"z": 3652.2412,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "DecalActor24_12",
+"class": "DecalActor",
+"x": 11483.041,
+"y": 37624.027,
+"z": 902.18787,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "DecalActor25",
+"class": "DecalActor",
+"x": -35650.77,
+"y": 15703.93,
+"z": 624.5105,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "DecalActor36",
+"class": "DecalActor",
+"x": 27128.254,
+"y": 26937.006,
+"z": 393.36935,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "DecalActor37_18",
+"class": "DecalActor",
+"x": 45450.023,
+"y": -16862.752,
+"z": 6057.3257,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "DecalActor55_2",
+"class": "DecalActor",
+"x": 23090.0,
+"y": 13540.0,
+"z": 949.99945,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "DecalActor73_2",
+"class": "DecalActor",
+"x": 3161.2812,
+"y": 23740.16,
+"z": 7904.468,
+"info": "Decal_Contestant17_Spray"
+},
+{
+"name": "Decal_Contestant17_SprayWhite2_9",
+"class": "DecalActor",
+"x": -17009.32,
+"y": 34865.746,
+"z": 163.4207,
+"info": "Decal_Contestant17_SprayWhite"
+},
+{
+"name": "Decal_Contestant17_Spray2",
+"class": "DecalActor",
+"x": -16339.0205,
+"y": -12911.165,
+"z": 1174.639,
+"info": "Decal_Contestant17_SprayWhite"
+},
+{
+"name": "DecalActor69_2",
+"class": "DecalActor",
+"x": -19487.146,
+"y": -13608.662,
+"z": 906.7047,
+"info": "Decal_Contestant17_SprayWhite"
+}
 ]

@@ -5,8 +5,7 @@
 "x": 11152.751,
 "y": -26923.162,
 "z": 4277.0493,
-"yaw": -23.913736,
-"info": "Tags: Lightning"
+"yaw": -23.913736
 },
 {
 "name": "CargoDropTarget_Lightning_264",
@@ -14,8 +13,7 @@
 "x": 26821.105,
 "y": -11133.691,
 "z": 3932.7656,
-"yaw": 24.50134,
-"info": "Tags: Lightning"
+"yaw": 24.50134
 },
 {
 "name": "CargoDropTarget_Lightning_277",
@@ -23,8 +21,7 @@
 "x": 27950.521,
 "y": 11087.326,
 "z": 2085.154,
-"yaw": 86.44583,
-"info": "Tags: Lightning"
+"yaw": 86.44583
 },
 {
 "name": "CargoDropTarget_Lightning_290",
@@ -32,8 +29,7 @@
 "x": 11251.053,
 "y": 26924.281,
 "z": 2413.5083,
-"yaw": 120.70197,
-"info": "Tags: Lightning"
+"yaw": 120.70197
 },
 {
 "name": "CargoDropTarget_Lightning_303",
@@ -41,8 +37,7 @@
 "x": -26924.078,
 "y": -10705.369,
 "z": 3368.6638,
-"yaw": -84.6657,
-"info": "Tags: Lightning"
+"yaw": -84.6657
 },
 {
 "name": "CargoDropTarget_Lightning_316",
@@ -50,8 +45,7 @@
 "x": -11585.832,
 "y": 26785.477,
 "z": 2495.758,
-"yaw": 128.45277,
-"info": "Tags: Lightning"
+"yaw": 128.45277
 },
 {
 "name": "CargoDropTarget_Lightning_329",
@@ -59,8 +53,7 @@
 "x": -26866.615,
 "y": 11215.147,
 "z": 3525.0974,
-"yaw": -150.82399,
-"info": "Tags: Lightning"
+"yaw": -150.82399
 },
 {
 "name": "CargoDropTarget_Lightning_342",
@@ -68,7 +61,6 @@
 "x": -10836.801,
 "y": -26899.904,
 "z": 4987.9023,
-"yaw": -81.94568,
-"info": "Tags: Lightning"
+"yaw": -81.94568
 }
 ]

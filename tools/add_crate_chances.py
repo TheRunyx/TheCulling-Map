@@ -3,19 +3,23 @@
 
 Each crate point is matched to a CSV row by its X/Y position. The point gets a "chance" field ({"normal": ..., "lightning": ...}, keyed by the
 mode ids in maps.json) and one info line "Spawn Chance: {chance}" before the
-"F.U.N.C. requirement" line (or before "Level:" when a crate has none). The viewer
+"F.U.N.C. requirement" line (or at the end when a crate has none). The viewer
 fills {chance} with the value for the selected mode. Running it again replaces
 the old chance line.
 
 The indoor green spawners (CrateSpawner_Bunkers) are not in the FModel layer
 extract, so any CSV row of that class without a matching point is added to
-crate_green.json. Yaw and tags come from TheCulling_CrateSpawns.csv next to the
+crate_green.json. Yaw comes from TheCulling_CrateSpawns.csv next to the
 chances CSV.
 
 Exploding barrels and F.U.N.C. containers get their chances the same way from
 TheCulling_BarrelChances.csv next to the crate CSV, when it exists. The three
-exploding-barrel markers with the F.U.N.C. spawner class show "never spawns"
-(nothing appears there in the game).
+Hazard_ExplodingBarrel53/67/75 actors on the Island have the F.U.N.C. spawner class, so they
+are F.U.N.C. containers (containers_func.json), not barrels.
+
+LootContainer_Bunkers43 (hotel) is listed as a green crate that never spawns, see NEVER_SPAWNS.
+The green crate behind the red door (LootContainerParent_Bunkers2_462, level RedDoor) is a fixed container,
+not a spawner. It is not in the CSV and was added to crate_green.json by hand; this script leaves it alone.
 
 Usage: python3 -I tools/add_crate_chances.py <CrateChances.csv> [data_dir]
 """
@@ -25,6 +29,12 @@ import sys
 from pathlib import Path
 
 PREFIXES = ("Normal Mode:", "Lightning Round:", "Spawn Chance:")
+
+
+# Island, hotel (Dynamic_N_Hotel_v1): the export holds a red crate spawner class here, but the community map
+# (tc.womble.ro) lists it as a green crate that can never spawn (a red crate placed with a green crate spawner; the red
+# pass ignores it). It is kept in crate_green.json and shown as "never spawns".
+NEVER_SPAWNS = "LootContainer_Bunkers43"
 
 
 def pct(v):
@@ -63,9 +73,6 @@ def add_indoor_green(points, rows, spawns_path):
             continue
         s = find(spawns, x, y) or {}
         info = ["Green Crate"]
-        if s.get("tags"):
-            info.append("Tags: " + s["tags"])
-        info.append("Level: " + r["level"])
         points.append({
             "name": r["name"],
             "class": "CrateSpawner_Bunkers_C",
@@ -102,17 +109,14 @@ def main():
                     continue
                 lines = [l.strip() for l in p.get("info", "").split("|")]
                 lines = [l for l in lines if l and not l.startswith(PREFIXES)]
-                # the export has one broken tag list ("Tags: (, HotelV1"); drop stray "(" / "," / ")" around the tags
-                lines = [("Tags: " + l[5:].strip(" (),")) if l.startswith("Tags:") else l for l in lines]
                 cls = row["spawner_class"]
                 p["chance"] = {
                     "normal": chance(row["classic_pct"], row.get("classic_pct_alt_green"), row["in_classic"], cls),
                     "lightning": chance(row["lightning_pct_if_same_count"], row.get("lightning_pct_alt_green"), row["in_lightning"], cls),
                 }
-                if name == "barrels_exploding.json" and p.get("class") == "CrateSpawner_FUNC_C":
-                    # three Hazard_ExplodingBarrel actors with the F.U.N.C. spawner class: nothing appears there in the game
+                if p["name"] == NEVER_SPAWNS:
                     p["chance"] = {"normal": "never spawns", "lightning": "never spawns"}
-                at = next((i for i, l in enumerate(lines) if l.startswith(("F.U.N.C.", "Level:"))), len(lines))
+                at = next((i for i, l in enumerate(lines) if l.startswith("F.U.N.C.")), len(lines))
                 p["info"] = " | ".join(lines[:at] + ["Spawn Chance: {chance}"] + lines[at:])
             path.write_text(json.dumps(points, indent=0))
             print(f"{name}: {len(points) - missing}/{len(points)} matched")

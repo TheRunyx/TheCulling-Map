@@ -6,11 +6,14 @@
 "y": 24056.502,
 "z": 525.80334,
 "yaw": -179.99976,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"info": "Red Crate | On the 2nd floor of the building in the office | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_95.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_71",
@@ -19,11 +22,14 @@
 "y": -8300.0,
 "z": 1550.0,
 "yaw": 134.99986,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"info": "Red Crate | In the basement of the building, up inside the office | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_71.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_72",
@@ -32,11 +38,14 @@
 "y": 11122.56,
 "z": 4349.998,
 "yaw": -50.00059,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"info": "Red Crate | In the big dome | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_72.webp"
+]
 },
 {
 "name": "LotContainer_Explosives4",
@@ -45,11 +54,14 @@
 "y": 25347.785,
 "z": 3940.0,
 "yaw": 74.99841,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E2",
+"info": "Red Crate | On the 2nd floor in the stairwell | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives4.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_69",
@@ -58,11 +70,14 @@
 "y": 1429.2599,
 "z": 0.000107,
 "yaw": 134.99986,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"info": "Red Crate | In the small closet on the bottom floor inside the building | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_69.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_90",
@@ -71,11 +86,14 @@
 "y": -42384.445,
 "z": 150.00078,
 "yaw": 0.04749775,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Red Crate | Bottom floor of the building in the last stall | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_90.webp"
+]
 },
 {
 "name": "LotContainer_Explosives12",
@@ -84,11 +102,14 @@
 "y": -41533.188,
 "z": 150.00078,
 "yaw": -178.53296,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Red Crate | In the broken bathroom stall | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives12.webp"
+]
 },
 {
 "name": "LotContainer_Explosives2",
@@ -97,11 +118,14 @@
 "y": -42697.37,
 "z": 2936.0198,
 "yaw": 91.253204,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"info": "Red Crate | On the top level near the satellite | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives2.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_86",
@@ -110,11 +134,14 @@
 "y": -27384.998,
 "z": 1511.0099,
 "yaw": 139.99998,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"info": "Red Crate | On the top floor of the building in the corner near the large lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_86.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_76",
@@ -123,24 +150,14 @@
 "y": -25095.555,
 "z": 5900.0,
 "yaw": -22.49974,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"info": "Red Crate | Top floor of the building near an exit door | This crate can be opened by exploding the nearby fire extinguisher. | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
 },
-{
-"name": "LootContainer_Bunkers43",
-"class": "CrateSpawner_Explosives_C",
-"x": 31607.062,
-"y": -27137.424,
-"z": 4900.0,
-"info": "Red Crate | Tags: HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
-"yaw": -158.51854,
-"chance": {
-"normal": "5.6 %",
-"lightning": "not used in this mode"
-}
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_76.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_74",
@@ -149,11 +166,14 @@
 "y": 26081.633,
 "z": 348.6572,
 "yaw": 44.99994,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"info": "Red Crate | Facing the bathroom stall | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_74.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_78",
@@ -162,11 +182,14 @@
 "y": 21200.0,
 "z": 3450.0,
 "yaw": -44.999996,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_SW1_v1",
+"info": "Red Crate | Inside the Radio Tower, first room | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_78.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_82",
@@ -175,11 +198,14 @@
 "y": 9702.924,
 "z": 500.0,
 "yaw": 89.99975,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"info": "Red Crate | 2nd floor of the building underneath the ramp made of rubble to the roof | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_82.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_84",
@@ -188,11 +214,14 @@
 "y": -25499.994,
 "z": 3200.0,
 "yaw": -45.000126,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W3_v1",
+"info": "Red Crate | Inside the building in the corner. | This crate can be opened by exploding the nearby fire extinguisher. | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_84.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_101",
@@ -201,11 +230,14 @@
 "y": -3623.3975,
 "z": 3200.0,
 "yaw": 36.507374,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Red Crate | Inside the smaller building with the lockers | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_101.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_102",
@@ -214,11 +246,14 @@
 "y": -2410.0,
 "z": 3200.0,
 "yaw": -56.422592,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"info": "Red Crate | In the 3rd smallest building. | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_102.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_98",
@@ -227,11 +262,14 @@
 "y": -7718.3525,
 "z": 3600.0,
 "yaw": 134.99971,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"info": "Red Crate | Second floor in the corner | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_98.webp"
+]
 },
 {
 "name": "LotContainer_Explosives3",
@@ -240,11 +278,14 @@
 "y": -27841.285,
 "z": 4700.0,
 "yaw": -0.00021362303,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"info": "Red Crate | In the bathroom stall | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives3.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_10",
@@ -253,11 +294,14 @@
 "y": 10818.507,
 "z": 55.626495,
 "yaw": -44.999996,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Way behind the Old Barracks | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_10.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_11",
@@ -266,11 +310,14 @@
 "y": 19108.838,
 "z": 3379.4321,
 "yaw": 179.9999,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Up the hill, on the left in the jungle | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_11.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_12",
@@ -279,11 +326,14 @@
 "y": 6633.1177,
 "z": -27.693695,
 "yaw": 134.99986,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In the river near Water Treatment machines | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_12.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_14",
@@ -292,11 +342,14 @@
 "y": -32723.875,
 "z": 1900.0,
 "yaw": -96.215576,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Inside a cave with a mattress | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_14.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_15",
@@ -305,11 +358,14 @@
 "y": 2074.7285,
 "z": 4200.0,
 "yaw": -91.23462,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In a south room of the sewer tunnels | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_15.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_16",
@@ -318,11 +374,14 @@
 "y": 700.0,
 "z": 4170.0,
 "yaw": 134.99998,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Inside the sewer tunnels | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_16.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_17",
@@ -331,11 +390,14 @@
 "y": -9074.807,
 "z": 3302.1099,
 "yaw": -63.37123,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | On the edge of the cliff | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_17.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_18",
@@ -344,11 +406,14 @@
 "y": 3451.805,
 "z": 3161.2427,
 "yaw": 134.99998,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Near the airdrop pad and the bridge | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_18.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_19",
@@ -357,11 +422,14 @@
 "y": 26185.824,
 "z": 904.1881,
 "yaw": 144.56612,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | On top of the bridge | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_19.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_2",
@@ -370,11 +438,14 @@
 "y": 17465.39,
 "z": 329.75043,
 "yaw": -157.7234,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In a small cave to the right of the large stone ramp | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_2.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_20",
@@ -383,11 +454,14 @@
 "y": -3899.1616,
 "z": 4076.9072,
 "yaw": 119.78933,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | On top of the hill in the open | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_20.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_22",
@@ -396,11 +470,14 @@
 "y": 37281.996,
 "z": 704.188,
 "yaw": -44.999996,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | On the bridge | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_22.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_23",
@@ -409,11 +486,14 @@
 "y": 34123.434,
 "z": 630.89795,
 "yaw": 0.0,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Just off the main road | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_23.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_24",
@@ -422,11 +502,14 @@
 "y": -33764.65,
 "z": 2625.133,
 "yaw": 89.99994,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Bottom of the hill just off the road | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_24.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_25",
@@ -435,11 +518,14 @@
 "y": -19803.773,
 "z": 1557.604,
 "yaw": 133.79778,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In a small cave with sparking wires | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_25.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_26",
@@ -448,11 +534,14 @@
 "y": -35136.426,
 "z": 2334.622,
 "yaw": 44.999817,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Close to the big billboard | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_26.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_27",
@@ -461,11 +550,14 @@
 "y": 18509.975,
 "z": 1586.3596,
 "yaw": 89.99994,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Up against the large rocks | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_27.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_28",
@@ -473,11 +565,14 @@
 "x": -26554.656,
 "y": -11230.751,
 "z": 1454.4451,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In the jungle between Labs, North Survival Station and Medical Station | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_28.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_29",
@@ -486,11 +581,14 @@
 "y": -6169.129,
 "z": 707.3082,
 "yaw": -93.17276,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In the back of the large cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_29.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_3",
@@ -499,11 +597,14 @@
 "y": 27070.0,
 "z": 650.0,
 "yaw": -159.21895,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Inside a cave with the broken mandroid | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_3.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_30",
@@ -512,11 +613,14 @@
 "y": 33720.64,
 "z": 273.76498,
 "yaw": -50.594254,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Inside the cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_30.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_32",
@@ -525,11 +629,14 @@
 "y": -12350.0,
 "z": 73.989044,
 "yaw": 0.0,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In the middle of the river, on a rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_32.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_6",
@@ -538,11 +645,14 @@
 "y": 27278.34,
 "z": 59.466354,
 "yaw": -134.56076,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Near the river and between the big rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_6.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_67",
@@ -551,11 +661,14 @@
 "y": -23772.842,
 "z": 904.1881,
 "yaw": 44.99984,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | On top of the bridge | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_67.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_7",
@@ -564,11 +677,14 @@
 "y": -36815.168,
 "z": 27.915356,
 "yaw": -134.99998,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Next to the rock | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_7.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_8",
@@ -577,11 +693,14 @@
 "y": -20542.596,
 "z": 3322.3936,
 "yaw": -89.99999,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Top of the hill near a rocky path | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_8.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_9",
@@ -590,11 +709,14 @@
 "y": -1031.0662,
 "z": 2987.1082,
 "yaw": 0.0,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Near the tree, hidden by the bushes | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_9.webp"
+]
 },
 {
 "name": "LotContainer_Explosives11",
@@ -603,11 +725,14 @@
 "y": -15486.862,
 "z": 902.8641,
 "yaw": -26.867111,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Up against the rocks | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives11.webp"
+]
 },
 {
 "name": "LotContainer_Explosives13",
@@ -616,11 +741,14 @@
 "y": -42321.086,
 "z": 1700.0004,
 "yaw": 123.85178,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Outside the building on the concrete balcony | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives13.webp"
+]
 },
 {
 "name": "LotContainer_Explosives5",
@@ -629,11 +757,14 @@
 "y": 15214.969,
 "z": 69.05936,
 "yaw": -33.668533,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | Between the river and the small cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives5.webp"
+]
 },
 {
 "name": "LotContainer_Explosives6",
@@ -642,11 +773,14 @@
 "y": 41561.77,
 "z": 35.83706,
 "yaw": -90.29443,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In a small cutout in the rocks near the river | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives6.webp"
+]
 },
 {
 "name": "LotContainer_Explosives7",
@@ -655,11 +789,14 @@
 "y": 31777.15,
 "z": 2371.1643,
 "yaw": -90.29444,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | On top of the hill near a grass patch | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives7.webp"
+]
 },
 {
 "name": "LotContainer_Explosives8",
@@ -667,11 +804,14 @@
 "x": -19177.586,
 "y": 16731.436,
 "z": 121.929214,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | In the cave | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives8.webp"
+]
 },
 {
 "name": "LotContainer_Explosives9",
@@ -680,11 +820,14 @@
 "y": 14285.74,
 "z": 431.03735,
 "yaw": -17.166424,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"info": "Red Crate | At the cave's entrance | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "7.3 %"
-}
+},
+"shots": [
+"shots/island__crate_red__LotContainer_Explosives9.webp"
+]
 },
 {
 "name": "CrateSpawner_Explosives_C_68",
@@ -693,10 +836,13 @@
 "y": -14169.186,
 "z": 7500.0,
 "yaw": -49.599888,
-"info": "Red Crate | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"info": "Red Crate | In the corner near the recycler | Spawn Chance: {chance}",
 "chance": {
 "normal": "5.6 %",
 "lightning": "not used in this mode"
-}
+},
+"shots": [
+"shots/island__crate_red__CrateSpawner_Explosives_C_68.webp"
+]
 }
 ]

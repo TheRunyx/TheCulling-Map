@@ -97,7 +97,7 @@ def build(slug, folder):
         if not os.path.exists(path):
             continue
         pool = "early" if level in early else "late" if level in late else "not in the pool (debug)"
-        lines = [title, "Level: " + level]
+        lines = [title]
         img = logo(logo_name, lslug)
         found = actors(path, cls)
         for q in found:

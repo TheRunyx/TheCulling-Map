@@ -6,7 +6,7 @@
 "y": -2165.0,
 "z": 2420.0,
 "yaw": 94.23428,
-"info": "Three Crate Monte | Level: Event1_TripleBox",
+"info": "Three Crate Monte",
 "logo": "icons/event_three_crate_monte.png"
 },
 {
@@ -16,7 +16,7 @@
 "y": 1200.0,
 "z": 2340.0,
 "yaw": -142.77946,
-"info": "Three Crate Monte | Level: Event1_TripleBox",
+"info": "Three Crate Monte",
 "logo": "icons/event_three_crate_monte.png"
 },
 {
@@ -26,7 +26,7 @@
 "y": 915.0,
 "z": 2345.0,
 "yaw": -25.579937,
-"info": "Three Crate Monte | Level: Event1_TripleBox",
+"info": "Three Crate Monte",
 "logo": "icons/event_three_crate_monte.png"
 }
 ]

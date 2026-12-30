@@ -9,7 +9,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In a south room of the sewer tunnels | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC53.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC31",
@@ -22,7 +25,10 @@
 "normal": "26.8 %",
 "lightning": "not used in this mode"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the second building | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC31.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC2",
@@ -34,7 +40,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the middle of the bridge near the airdrop pad | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC2.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC48",
@@ -47,7 +56,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the middle of the bridge near the airdrop pad | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC48.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC5",
@@ -60,7 +72,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the middle of the bridge near the airdrop pad | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC5.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC",
@@ -72,7 +87,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the airport | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC10",
@@ -85,7 +103,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "At the top with the satellite | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC10.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC12_1584",
@@ -97,7 +118,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rocky cliff edge | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC12_1584.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC13_2009",
@@ -109,7 +133,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "At the edge of the cliff near Old Barracks | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC13_2009.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC14",
@@ -121,7 +148,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the concrete balcony | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC14.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC15",
@@ -133,7 +163,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the gas station roof. You need to jump to this platform. | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC15.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC16",
@@ -145,7 +178,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the topmost level of the building | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC16.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC17",
@@ -157,7 +193,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the hill near a large rock formation | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC17.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC18",
@@ -169,7 +208,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the cliff just down from the spawn pod | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC18.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC19",
@@ -182,7 +224,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "Beside the building, on the rocky cliff | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC19.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC20",
@@ -195,7 +240,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the cliff edge | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC20.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC21",
@@ -207,7 +255,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the middle of the bridge | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC21.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC22",
@@ -220,7 +271,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the bridge | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC22.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC23",
@@ -232,7 +286,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rocky edge near the Radio Tower | This particular location is well hidden due to the rock's elevation. | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC23.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC24",
@@ -244,7 +301,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the lower cliff overlooking the valley | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC24.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC25",
@@ -257,7 +317,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the rock | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC25.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC26",
@@ -269,7 +332,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rock near the arena | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC26.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC27",
@@ -282,7 +348,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On a small rock; jump over the river | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC27.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC28",
@@ -294,7 +363,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "Near the airdrop pad in the river | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC28.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC29",
@@ -306,7 +378,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the rock | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC29.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC3",
@@ -318,7 +393,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the building | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC3.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC30",
@@ -331,7 +409,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the dirt patch of the hill | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC30.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC32",
@@ -343,7 +424,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the rock | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC32.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC33",
@@ -356,7 +440,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the building, in the corner. This FUNC barrel can be collected from inside the building by looking up at the corner near the large lockers. | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC33.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC34",
@@ -369,7 +456,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rocky cliff | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC34.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC35",
@@ -382,7 +472,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rocky cliff | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC35.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC36",
@@ -395,7 +488,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "At the top with the satellite | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC36.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC37",
@@ -408,7 +504,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the edge of the small lower cliff | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC37.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC38",
@@ -421,7 +520,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the cliff near the drop pad | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC38.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC39",
@@ -434,7 +536,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "Close to the airdrop pad on the rock | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC39.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC4",
@@ -446,7 +551,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the middle of the bridge near the airdrop pad | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC4.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC40",
@@ -459,7 +567,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the edge of the cliff | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC40.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC41",
@@ -472,7 +583,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the building. You need to jump from the south cliffs to get this barrel. | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC41.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC42",
@@ -485,7 +599,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rocky cliffs, near Weather and Observation | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC42.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC43",
@@ -498,7 +615,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the small cliff under the building | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC43.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC44",
@@ -511,7 +631,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the cliff overlooking the valley | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC44.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC45",
@@ -524,7 +647,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the rock, above the cave | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC45.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC46",
@@ -537,7 +663,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the corner, near the rails | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC46.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC47",
@@ -550,7 +679,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "Top passageway, in the corner | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC47.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC49",
@@ -562,7 +694,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the cliff above mini sewers | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC49.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC50",
@@ -574,7 +709,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "Near the edge of the map, on a rocky cliff | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC50.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC51",
@@ -586,7 +724,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In the river on a small berm | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC51.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC52",
@@ -598,7 +739,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In a north room of the sewer tunnels | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC52.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC6",
@@ -610,7 +754,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the Old Barracks, near the edge. | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC6.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC7",
@@ -622,7 +769,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On the passageway | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC7.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC8_2098",
@@ -634,7 +784,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "Across the river, on the rock, near Satcom | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC8_2098.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC9",
@@ -646,7 +799,10 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "On top of the gas station roof | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC9.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC11",
@@ -658,6 +814,54 @@
 "normal": "26.8 %",
 "lightning": "27.3 %"
 },
-"info": "Spawn Chance: {chance}"
+"info": "In between the recycler and the health machine in the sewer tunnels | Spawn Chance: {chance}",
+"shots": [
+"shots/island__containers_func__CrateSpawner_FUNC11.webp"
+]
+},
+{
+"name": "Hazard_ExplodingBarrel53",
+"class": "CrateSpawner_FUNC_C",
+"x": 11589.0,
+"y": -5540.0,
+"z": 762.3717,
+"info": "At the start of the large cave | Spawn Chance: {chance}",
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"shots": [
+"shots/island__containers_func__Hazard_ExplodingBarrel53.webp"
+]
+},
+{
+"name": "Hazard_ExplodingBarrel67",
+"class": "CrateSpawner_FUNC_C",
+"x": 36443.0,
+"y": 40828.0,
+"z": 1818.9084,
+"info": "On the cliff overlooking the river | Spawn Chance: {chance}",
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"shots": [
+"shots/island__containers_func__Hazard_ExplodingBarrel67.webp"
+]
+},
+{
+"name": "Hazard_ExplodingBarrel75",
+"class": "CrateSpawner_FUNC_C",
+"x": 21807.244,
+"y": -30279.508,
+"z": 5339.5293,
+"info": "Spawn Chance: {chance}",
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"shots": [
+"shots/island__containers_func__Hazard_ExplodingBarrel75.webp"
+]
 }
 ]

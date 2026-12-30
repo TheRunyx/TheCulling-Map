@@ -6,11 +6,14 @@
 "y": 22328.73,
 "z": 125.863525,
 "yaw": -0.0003967285,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate10.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate11",
@@ -19,11 +22,14 @@
 "y": 1510.0219,
 "z": 0.2864132,
 "yaw": -150.00035,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate11.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate12",
@@ -32,11 +38,14 @@
 "y": -14837.008,
 "z": 7700.0,
 "yaw": 89.99942,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate12.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate13",
@@ -45,11 +54,14 @@
 "y": 10477.631,
 "z": 100.0,
 "yaw": -90.000725,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate13.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate14",
@@ -58,11 +70,14 @@
 "y": -25800.732,
 "z": 1100.0,
 "yaw": -90.000725,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate14.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate15",
@@ -71,11 +86,14 @@
 "y": -26824.078,
 "z": 3200.0,
 "yaw": 139.99933,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate15.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate16",
@@ -84,11 +102,14 @@
 "y": -26343.762,
 "z": 4700.0,
 "yaw": 19.998997,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate16.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate17",
@@ -97,11 +118,14 @@
 "y": -4409.0,
 "z": 19.583029,
 "yaw": -90.00131,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate17.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate18",
@@ -110,11 +134,14 @@
 "y": 35.0,
 "z": 16.207634,
 "yaw": -0.0010986328,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate18.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate19",
@@ -123,11 +150,14 @@
 "y": 4626.0,
 "z": -1.4358673,
 "yaw": 89.99896,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate19.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate2",
@@ -136,11 +166,14 @@
 "y": -9800.0,
 "z": 2050.0,
 "yaw": -90.00005,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate2.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate20",
@@ -149,11 +182,14 @@
 "y": 226.0,
 "z": 35.78386,
 "yaw": 159.9993,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate20.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate21_10733",
@@ -162,11 +198,14 @@
 "y": 25702.377,
 "z": 3539.7466,
 "yaw": -90.00024,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate21_10733.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate22_11860",
@@ -175,11 +214,14 @@
 "y": 2582.9082,
 "z": 4236.685,
 "yaw": -90.00024,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate22_11860.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate23",
@@ -188,11 +230,14 @@
 "y": 28019.758,
 "z": 588.76056,
 "yaw": 89.99966,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate23.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate24",
@@ -201,11 +246,14 @@
 "y": -12786.681,
 "z": 1003.95496,
 "yaw": -135.25069,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate24.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate3",
@@ -214,11 +262,14 @@
 "y": -4990.0,
 "z": 349.62793,
 "yaw": 89.99988,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate3.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate4",
@@ -227,11 +278,14 @@
 "y": 12807.892,
 "z": 600.15564,
 "yaw": -90.00027,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate4.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate5",
@@ -240,11 +294,14 @@
 "y": 27124.0,
 "z": 349.1169,
 "yaw": 179.9998,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate5.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate6",
@@ -253,11 +310,14 @@
 "y": 9649.168,
 "z": 2750.0,
 "yaw": 139.99965,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate6.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate7",
@@ -266,11 +326,14 @@
 "y": -8085.029,
 "z": 3200.0,
 "yaw": -90.00067,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate7.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate8",
@@ -279,11 +342,14 @@
 "y": -26610.0,
 "z": 5400.0,
 "yaw": -0.0003967285,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate8.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate9",
@@ -292,11 +358,14 @@
 "y": -41231.0,
 "z": 2936.0293,
 "yaw": -0.0003967285,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate9.webp"
+]
 },
 {
 "name": "CrateSpawner_BlueCrate_137",
@@ -305,10 +374,13 @@
 "y": 20427.82,
 "z": 3450.0,
 "yaw": 60.000088,
-"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Pickups_New",
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50",
 "chance": {
 "normal": "100 %",
 "lightning": "100 %"
-}
+},
+"shots": [
+"shots/island__crate_blue__CrateSpawner_BlueCrate_137.webp"
+]
 }
 ]

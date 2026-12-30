@@ -7,7 +7,7 @@
 "z": 4954.194,
 "yaw": -175.00864,
 "group": "A",
-"info": "Tags: SpawnsDecentral, A | Group: A"
+"info": "Group: A"
 },
 {
 "name": "Spawns_Central10_19",
@@ -17,7 +17,7 @@
 "z": 2420.0266,
 "yaw": -4.7501984,
 "group": "B",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, B | Group: B"
+"info": "Group: B"
 },
 {
 "name": "Spawns_Central11_21",
@@ -27,7 +27,7 @@
 "z": 3656.647,
 "yaw": -42.24429,
 "group": "C",
-"info": "Tags: SpawnsDecentral, C | Group: C"
+"info": "Group: C"
 },
 {
 "name": "Spawns_Central12_23",
@@ -37,7 +37,7 @@
 "z": 3464.454,
 "yaw": 75.18992,
 "group": "D",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, D | Group: D"
+"info": "Group: D"
 },
 {
 "name": "Spawns_Central13",
@@ -47,7 +47,7 @@
 "z": 5495.372,
 "yaw": 3.4346359,
 "group": "E",
-"info": "Tags: SpawnsDecentral, E | Group: E"
+"info": "Group: E"
 },
 {
 "name": "Spawns_Central14_26",
@@ -57,7 +57,7 @@
 "z": 3281.4207,
 "yaw": 149.48839,
 "group": "F",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, F | Group: F"
+"info": "Group: F"
 },
 {
 "name": "Spawns_Central15",
@@ -67,7 +67,7 @@
 "z": 5286.451,
 "yaw": 138.72684,
 "group": "G",
-"info": "Tags: SpawnsDecentral, G | Group: G"
+"info": "Group: G"
 },
 {
 "name": "Spawns_Central16",
@@ -77,7 +77,7 @@
 "z": 4929.5854,
 "yaw": 144.39204,
 "group": "H",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, H | Group: H"
+"info": "Group: H"
 },
 {
 "name": "Spawns_Central2_3",
@@ -87,7 +87,7 @@
 "z": 4215.4526,
 "yaw": -159.28183,
 "group": "B",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, B | Group: B"
+"info": "Group: B"
 },
 {
 "name": "Spawns_Central3_5",
@@ -97,7 +97,7 @@
 "z": 2730.3938,
 "yaw": -130.09969,
 "group": "C",
-"info": "Tags: SpawnsDecentral, C | Group: C"
+"info": "Group: C"
 },
 {
 "name": "Spawns_Central4_7",
@@ -107,7 +107,7 @@
 "z": 3861.2695,
 "yaw": -105.53064,
 "group": "D",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, D | Group: D"
+"info": "Group: D"
 },
 {
 "name": "Spawns_Central5_9",
@@ -117,7 +117,7 @@
 "z": 2291.83,
 "yaw": -166.50352,
 "group": "E",
-"info": "Tags: SpawnsDecentral, E | Group: E"
+"info": "Group: E"
 },
 {
 "name": "Spawns_Central6_11",
@@ -127,7 +127,7 @@
 "z": 2048.4863,
 "yaw": -61.583004,
 "group": "F",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, F | Group: F"
+"info": "Group: F"
 },
 {
 "name": "Spawns_Central7_13",
@@ -137,7 +137,7 @@
 "z": 1798.8956,
 "yaw": -38.11482,
 "group": "G",
-"info": "Tags: SpawnsDecentral, G | Group: G"
+"info": "Group: G"
 },
 {
 "name": "Spawns_Central8_15",
@@ -147,7 +147,7 @@
 "z": 2265.3296,
 "yaw": -26.747704,
 "group": "H",
-"info": "Tags: SpawnsDecentral, SpawnsLightning, H | Group: H"
+"info": "Group: H"
 },
 {
 "name": "Spawns_Central9_17",
@@ -157,6 +157,6 @@
 "z": 591.4671,
 "yaw": 1.3214664,
 "group": "A",
-"info": "Tags: SpawnsDecentral, A | Group: A"
+"info": "Group: A"
 }
 ]
