@@ -101,6 +101,14 @@ the MapExporter mod (`tools/build_object_shotlist.py` writes its shot lists; F3 
 containers and exploding barrels get pictures (`LAYERS` in `build_shots.py`). Run it after `build_*_layers.py` /
 `add_crate_chances.py`, which rewrite the data files.
 
+**Descriptions** (finished: rerunning the script overwrites hand edits, so only use it to rebuild from scratch). The location text (and notes) of every green / red crate, exploding barrel and F.U.N.C. barrel of the Island is part
+of the point's `info` in `maps/island/data/*.json` (after the title, before `Spawn Chance:`), taken from the pins of
+[tc.womble.ro](https://tc.womble.ro/). `python3 -I tools/build_descriptions.py [saved page.html]` downloads the page, pairs every pin
+with the nearest point of its layer (one-to-one, Hungarian method), corrects spelling and grammar mistakes of the original (the
+corrections are listed in the script, `CORRECTIONS` / `GENERIC`, and printed on every run) and replaces the description lines of an
+earlier run. Run it after `build_*_layers.py` / `add_crate_chances.py`, which rewrite the info lines. Old community place names in the texts are replaced by the names of the game (`PLACES` in the script; a bare "Survival Station" becomes the North / South Survival Station or the Medical Station, whichever is nearest to the pin or to the line to the other place named). Blue crates are not on that site,
+so they get no text. The `info` lines no longer contain a `Level:` line.
+
 Note: FModel *level* exports where an actor's position sits in a parent-attached component are not resolved
 (only components without a same-actor parent are used).
 
