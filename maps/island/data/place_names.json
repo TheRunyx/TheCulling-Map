@@ -1,6 +1,6 @@
 [
 {
-"name": "Culcast Sat Com",
+"name": "Culcast Sat-Coms",
 "class": "PlaceName",
 "x": -5173.0,
 "y": -40946.0,
@@ -18,7 +18,7 @@
 "z": 0
 },
 {
-"name": "Long Corridor",
+"name": "Mountain Pass",
 "class": "PlaceName",
 "x": 34218.0,
 "y": -14505.5,
@@ -34,14 +34,14 @@
 "info": "Spans X 28735 / Y -14467 to X 39701 / Y -14544"
 },
 {
-"name": "Water Treatment North",
+"name": "North Water Treatment",
 "class": "PlaceName",
 "x": 18084.0,
 "y": -10501.0,
 "z": 0
 },
 {
-"name": "Water Treatment South",
+"name": "South Water Treatment",
 "class": "PlaceName",
 "x": 15579.0,
 "y": 1111.0,
@@ -68,28 +68,28 @@
 "info": "Spans X 30475 / Y 2495 to X 53278 / Y 1393"
 },
 {
-"name": "Culcast Weather and Observation",
+"name": "Culco Weather and Observation",
 "class": "PlaceName",
 "x": 33014.0,
 "y": 10512.0,
 "z": 0
 },
 {
-"name": "Culco Gas East",
+"name": "South Gas Station",
 "class": "PlaceName",
 "x": 36266.0,
 "y": 26905.0,
 "z": 0
 },
 {
-"name": "Outpost",
+"name": "New Barracks",
 "class": "PlaceName",
 "x": 53245.0,
 "y": 25702.0,
 "z": 0
 },
 {
-"name": "Pump House",
+"name": "South Survival Station",
 "class": "PlaceName",
 "x": 5821.0,
 "y": 11910.0,
@@ -103,49 +103,49 @@
 "z": 0
 },
 {
-"name": "Culcast Radio",
+"name": "Radio Tower",
 "class": "PlaceName",
 "x": -31292.0,
 "y": 20725.0,
 "z": 0
 },
 {
-"name": "Swamp House",
+"name": "Old Barracks",
 "class": "PlaceName",
 "x": -32463.0,
 "y": 9601.0,
 "z": 0
 },
 {
-"name": "Culco Labs",
+"name": "Cul-Tech Labs",
 "class": "PlaceName",
 "x": -39586.0,
 "y": -5361.0,
 "z": 0
 },
 {
-"name": "Survival Station",
+"name": "Medical Station",
 "class": "PlaceName",
 "x": -11971.0,
 "y": -3898.0,
 "z": 0
 },
 {
-"name": "Culco Rec",
+"name": "Culcast Recreation",
 "class": "PlaceName",
 "x": -42497.0,
 "y": -26651.0,
 "z": 0
 },
 {
-"name": "Bath House",
+"name": "North Survival Station",
 "class": "PlaceName",
 "x": -32111.0,
 "y": -26168.0,
 "z": 0
 },
 {
-"name": "Culco Gas North",
+"name": "North Gas Station",
 "class": "PlaceName",
 "x": -14410.0,
 "y": -25918.0,
@@ -161,5 +161,12 @@
 0,
 -10
 ]
+},
+{
+"name": "Mini Sewers",
+"class": "PlaceName",
+"x": -43456.0,
+"y": 29388.0,
+"z": 0
 }
 ]
