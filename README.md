@@ -129,6 +129,7 @@ The viewer tries to match the game's menus as exactly as possible.
 The repository root is this folder; in the repository settings set Pages → Source = "GitHub Actions".
 The job runs `tools/check_site.py` (JSON parses, every map has tiles, every layer file and icon exists) and uploads only what the
 page needs via `tools/build_site.sh` (no `tools/`, `serve.*`, README, `patch.json`); about 213 MB / 10 600 files.
+All its `.json` files are minified (`tools/minify_json.py`; the sources stay readable and the content is checked to be identical).
 That copy is the **production build**: `index.html` gets `data-build="production"`, which removes everything marked `data-dev`
 (IMPORT LAYER, drag and drop, the go-to X/Y fields). `./serve-prod.sh [port]` builds the same copy into `_site/` and serves it
 at http://localhost:8001 (plain static server, like Pages) — use it to check the deployed version before pushing.
