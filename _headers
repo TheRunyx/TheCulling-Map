@@ -1,0 +1,2 @@
+/maps/:map/tiles/*
+  Cache-Control: public, max-age=43200
