@@ -1,0 +1,106 @@
+[
+{
+"name": "Gas_Pylon_10",
+"class": "PylonSpawner_Gas_C",
+"x": 11044.997,
+"y": 20435.0,
+"z": 2783.0723,
+"yaw": 147.23978
+},
+{
+"name": "Gas_Pylon_11",
+"class": "PylonSpawner_Gas_C",
+"x": -7260.0,
+"y": 10430.0,
+"z": 2683.1758,
+"yaw": -135.0
+},
+{
+"name": "Gas_Pylon_12",
+"class": "PylonSpawner_Gas_C",
+"x": -11474.982,
+"y": 17982.62,
+"z": 2617.1406,
+"yaw": 90.00001
+},
+{
+"name": "Gas_Pylon_13",
+"class": "PylonSpawner_Gas_C",
+"x": -25920.0,
+"y": 12795.0,
+"z": 3454.7786,
+"yaw": -135.0
+},
+{
+"name": "Gas_Pylon_14",
+"class": "PylonSpawner_Gas_C",
+"x": -23906.807,
+"y": -5363.054,
+"z": 4241.4775,
+"yaw": -83.33142
+},
+{
+"name": "Gas_Pylon_15",
+"class": "PylonSpawner_Gas_C",
+"x": -12445.613,
+"y": -19187.803,
+"z": 3455.747,
+"yaw": -89.99999
+},
+{
+"name": "Gas_Pylon_17",
+"class": "PylonSpawner_Gas_C",
+"x": 7540.0,
+"y": -23540.0,
+"z": 4048.2031,
+"yaw": 145.6602
+},
+{
+"name": "Gas_Pylon_18",
+"class": "PylonSpawner_Gas_C",
+"x": -3100.3884,
+"y": 24527.207,
+"z": 2268.756,
+"yaw": -25.056221
+},
+{
+"name": "Gas_Pylon_19",
+"class": "PylonSpawner_Gas_C",
+"x": 18780.02,
+"y": -9908.893,
+"z": 3319.6929,
+"yaw": -135.0
+},
+{
+"name": "Gas_Pylon_4",
+"class": "PylonSpawner_Gas_C",
+"x": -11270.001,
+"y": -4589.998,
+"z": 2644.1196,
+"yaw": -90.000145
+},
+{
+"name": "Gas_Pylon_7",
+"class": "PylonSpawner_Gas_C",
+"x": -2290.367,
+"y": -16178.948,
+"z": 3047.0,
+"yaw": -135.0
+},
+{
+"name": "Gas_Pylon_8",
+"class": "PylonSpawner_Gas_C",
+"x": 26544.275,
+"y": -3369.4087,
+"z": 2993.3228,
+"yaw": -90.974236
+},
+{
+"name": "Gas_Pylon_9",
+"class": "PylonSpawner_Gas_C",
+"x": 18291.975,
+"y": 4343.7476,
+"z": 2755.32,
+"yaw": -135.0
+}
+]

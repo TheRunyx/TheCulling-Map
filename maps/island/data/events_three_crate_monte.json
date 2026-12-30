@@ -1,0 +1,32 @@
+[
+{
+"name": "CrateSpawner_RandoAirDrop11",
+"class": "CrateSpawner_RandoCenterRing_C",
+"x": 1060.4738,
+"y": -2949.021,
+"z": 54.11377,
+"yaw": 106.69119,
+"info": "Three Crate Monte | Level: Event1_TripleBox",
+"logo": "icons/event_three_crate_monte.png"
+},
+{
+"name": "CrateSpawner_RandoAirDrop12",
+"class": "CrateSpawner_RandoCenterRing_C",
+"x": -2472.106,
+"y": 941.7614,
+"z": 53.81333,
+"yaw": -20.470636,
+"info": "Three Crate Monte | Level: Event1_TripleBox",
+"logo": "icons/event_three_crate_monte.png"
+},
+{
+"name": "CrateSpawner_RandoAirDrop13",
+"class": "CrateSpawner_RandoCenterRing_C",
+"x": 1401.1307,
+"y": 2226.3716,
+"z": 53.571564,
+"yaw": -122.16885,
+"info": "Three Crate Monte | Level: Event1_TripleBox",
+"logo": "icons/event_three_crate_monte.png"
+}
+]

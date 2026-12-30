@@ -1,0 +1,230 @@
+[
+{
+"name": "MedicineCabinet_LeftHinge22_91",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -26193.049,
+"y": -14689.209,
+"z": 2507.5332,
+"yaw": 125.419304
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge10",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -14036.836,
+"y": 20263.588,
+"z": 620.06885,
+"yaw": 44.99994
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge11",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -9496.711,
+"y": -9969.99,
+"z": 2190.0688,
+"yaw": -44.999847
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge12",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -10330.706,
+"y": -9850.164,
+"z": 2190.0688,
+"yaw": 135.00026
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge13",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -10014.3955,
+"y": -9533.851,
+"z": 2190.0688,
+"yaw": 135.00026
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge14",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 10593.193,
+"y": -11077.742,
+"z": 2183.4175,
+"yaw": -134.99974
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge15",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -3863.5984,
+"y": -12634.532,
+"z": 2725.3938,
+"yaw": 90.00021
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge16",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -9982.052,
+"y": 13433.21,
+"z": 2737.687,
+"yaw": 90.00021
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge17",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -10835.0,
+"y": 16145.0,
+"z": 2990.0,
+"yaw": 0.00023699993
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge18",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -3325.4585,
+"y": -3864.3733,
+"z": 2692.687,
+"yaw": -134.99995
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge19",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -3837.9111,
+"y": -3351.5217,
+"z": 2692.687,
+"yaw": -134.99995
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge2",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -4888.9224,
+"y": 4121.2876,
+"z": 2690.4382,
+"yaw": 134.99986
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge20",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 1775.3843,
+"y": -23888.883,
+"z": 3497.2817,
+"yaw": 1.8999996e-05
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge21",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 3863.2207,
+"y": -3325.1475,
+"z": 2689.7964,
+"yaw": -44.999996
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge22",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 3364.5667,
+"y": -3824.1748,
+"z": 2689.7964,
+"yaw": -44.999996
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge23",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -7976.4355,
+"y": 821.4364,
+"z": 2692.8652,
+"yaw": -89.99982
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge24",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -8030.182,
+"y": -820.3494,
+"z": 2692.8652,
+"yaw": 90.00023
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge25",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 7976.3516,
+"y": -821.43176,
+"z": 2691.3809,
+"yaw": 90.00021
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge26",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 8057.5615,
+"y": 821.5098,
+"z": 2672.687,
+"yaw": -89.99975
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge27",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -23309.762,
+"y": -3159.0037,
+"z": 4257.2817,
+"yaw": -179.99995
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge28_3412",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -16023.248,
+"y": 16280.15,
+"z": 4838.629,
+"yaw": 9.390754
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge3_438",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 2817.607,
+"y": 12604.599,
+"z": 3107.2817
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge4",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -3113.2249,
+"y": 12707.463,
+"z": 3107.2817
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge5_3432",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 16486.475,
+"y": -22969.598,
+"z": 2422.2573,
+"yaw": -170.61044
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge6",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 22584.39,
+"y": 13497.97,
+"z": 2673.1313,
+"yaw": -55.00002
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge7",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 417.5633,
+"y": 15916.042,
+"z": 2432.4146
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge8",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 417.5633,
+"y": 16411.826,
+"z": 2432.4146
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge9",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -206.07234,
+"y": 19959.867,
+"z": 2422.7878,
+"yaw": 89.99993
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge_572",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 4972.3853,
+"y": 4041.3362,
+"z": 2691.0723,
+"yaw": 44.99994
+}
+]

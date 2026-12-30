@@ -1,0 +1,300 @@
+[
+{
+"name": "CrateSpawner_BlueCrate10",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -5844.636,
+"y": -10683.211,
+"z": 2600.0,
+"yaw": -90.00005,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate11",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -3915.4846,
+"y": -3963.3103,
+"z": 3120.011,
+"yaw": -140.00002,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate12",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 4012.642,
+"y": -3982.69,
+"z": 3120.1912,
+"yaw": -50.0001,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate13",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 3131.571,
+"y": -23915.994,
+"z": 3375.0,
+"yaw": -130.00002,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate14",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 1460.2427,
+"y": 16086.675,
+"z": 2368.275,
+"yaw": -179.99992,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate15",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -13339.746,
+"y": 20698.48,
+"z": 552.2749,
+"yaw": -179.9999,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate16",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 10124.554,
+"y": -11806.328,
+"z": 2118.6743,
+"yaw": 39.99942,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate17",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -24633.672,
+"y": -2992.4453,
+"z": 4140.0,
+"yaw": 9.2506365e-05,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate18",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -15223.168,
+"y": 16667.395,
+"z": 4716.1943,
+"yaw": -169.99991,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate19",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -25708.441,
+"y": -14298.885,
+"z": 2385.62,
+"yaw": 169.99991,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate2",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 11469.846,
+"y": -74.92999,
+"z": 2569.9714,
+"yaw": -179.99992,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate20",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -12530.548,
+"y": -22077.707,
+"z": 5000.0005,
+"yaw": -79.999626,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate21",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 21410.984,
+"y": -3017.4207,
+"z": 4503.379,
+"yaw": 19.999746,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate22",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 12877.706,
+"y": 22308.389,
+"z": 4458.908,
+"yaw": 109.99971,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate23",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -22915.207,
+"y": 9373.75,
+"z": 5020.001,
+"yaw": -169.99991,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate3",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 5684.8784,
+"y": 4692.0596,
+"z": 2569.9995,
+"yaw": -119.99986,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate4",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -5820.817,
+"y": 5158.984,
+"z": 2569.9995,
+"yaw": -69.99963,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate5",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -2270.022,
+"y": 13434.451,
+"z": 3003.913,
+"yaw": -129.99997,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate6",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 3584.4639,
+"y": 12267.356,
+"z": 3000.001,
+"yaw": 140.00012,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate7",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 23170.541,
+"y": 13282.05,
+"z": 2550.0,
+"yaw": -169.99991,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate8",
+"class": "CrateSpawner_BlueCrate_C",
+"x": 16152.927,
+"y": -23755.768,
+"z": 2300.0002,
+"yaw": 150.00008,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate9",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -9093.87,
+"y": 15251.308,
+"z": 2615.0144,
+"yaw": -89.99996,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+},
+{
+"name": "CrateSpawner_BlueCrate_297",
+"class": "CrateSpawner_BlueCrate_C",
+"x": -12235.708,
+"y": 57.957954,
+"z": 2570.0637,
+"info": "Blue Crate | Spawn Chance: {chance} | F.U.N.C. requirement: 50 | Level: Containers",
+"chance": {
+"normal": "100 %",
+"lightning": "100 %"
+}
+}
+]

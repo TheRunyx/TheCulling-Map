@@ -1,0 +1,162 @@
+[
+{
+"name": "Spawns_Central",
+"class": "PlayerStart",
+"x": 4.248047,
+"y": -30005.94,
+"z": 4954.194,
+"yaw": -175.00864,
+"group": "A",
+"info": "Tags: SpawnsDecentral, A | Group: A"
+},
+{
+"name": "Spawns_Central10_19",
+"class": "PlayerStart",
+"x": -11486.607,
+"y": 27720.309,
+"z": 2420.0266,
+"yaw": -4.7501984,
+"group": "B",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, B | Group: B"
+},
+{
+"name": "Spawns_Central11_21",
+"class": "PlayerStart",
+"x": -21220.332,
+"y": 21214.49,
+"z": 3656.647,
+"yaw": -42.24429,
+"group": "C",
+"info": "Tags: SpawnsDecentral, C | Group: C"
+},
+{
+"name": "Spawns_Central12_23",
+"class": "PlayerStart",
+"x": -27723.453,
+"y": 11478.968,
+"z": 3464.454,
+"yaw": 75.18992,
+"group": "D",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, D | Group: D"
+},
+{
+"name": "Spawns_Central13",
+"class": "PlayerStart",
+"x": -30005.934,
+"y": -4.120117,
+"z": 5495.372,
+"yaw": 3.4346359,
+"group": "E",
+"info": "Tags: SpawnsDecentral, E | Group: E"
+},
+{
+"name": "Spawns_Central14_26",
+"class": "PlayerStart",
+"x": -27720.285,
+"y": -11486.577,
+"z": 3281.4207,
+"yaw": 149.48839,
+"group": "F",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, F | Group: F"
+},
+{
+"name": "Spawns_Central15",
+"class": "PlayerStart",
+"x": -21214.479,
+"y": -21220.307,
+"z": 5286.451,
+"yaw": 138.72684,
+"group": "G",
+"info": "Tags: SpawnsDecentral, G | Group: G"
+},
+{
+"name": "Spawns_Central16",
+"class": "PlayerStart",
+"x": -11478.962,
+"y": -27723.438,
+"z": 4929.5854,
+"yaw": 144.39204,
+"group": "H",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, H | Group: H"
+},
+{
+"name": "Spawns_Central2_3",
+"class": "PlayerStart",
+"x": 11486.7,
+"y": -27720.256,
+"z": 4215.4526,
+"yaw": -159.28183,
+"group": "B",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, B | Group: B"
+},
+{
+"name": "Spawns_Central3_5",
+"class": "PlayerStart",
+"x": 21220.41,
+"y": -21214.418,
+"z": 2730.3938,
+"yaw": -130.09969,
+"group": "C",
+"info": "Tags: SpawnsDecentral, C | Group: C"
+},
+{
+"name": "Spawns_Central4_7",
+"class": "PlayerStart",
+"x": 27723.512,
+"y": -11478.878,
+"z": 3861.2695,
+"yaw": -105.53064,
+"group": "D",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, D | Group: D"
+},
+{
+"name": "Spawns_Central5_9",
+"class": "PlayerStart",
+"x": 30005.969,
+"y": 4.2148438,
+"z": 2291.83,
+"yaw": -166.50352,
+"group": "E",
+"info": "Tags: SpawnsDecentral, E | Group: E"
+},
+{
+"name": "Spawns_Central6_11",
+"class": "PlayerStart",
+"x": 28779.775,
+"y": 11731.88,
+"z": 2048.4863,
+"yaw": -61.583004,
+"group": "F",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, F | Group: F"
+},
+{
+"name": "Spawns_Central7_13",
+"class": "PlayerStart",
+"x": 21214.47,
+"y": 21220.387,
+"z": 1798.8956,
+"yaw": -38.11482,
+"group": "G",
+"info": "Tags: SpawnsDecentral, G | Group: G"
+},
+{
+"name": "Spawns_Central8_15",
+"class": "PlayerStart",
+"x": 11478.94,
+"y": 27723.5,
+"z": 2265.3296,
+"yaw": -26.747704,
+"group": "H",
+"info": "Tags: SpawnsDecentral, SpawnsLightning, H | Group: H"
+},
+{
+"name": "Spawns_Central9_17",
+"class": "PlayerStart",
+"x": -4.151367,
+"y": 30005.969,
+"z": 591.4671,
+"yaw": 1.3214664,
+"group": "A",
+"info": "Tags: SpawnsDecentral, A | Group: A"
+}
+]

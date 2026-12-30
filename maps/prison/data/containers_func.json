@@ -1,0 +1,210 @@
+[
+{
+"name": "CrateSpawner_FUNC10",
+"class": "CrateSpawner_FUNC_C",
+"x": 12660.736,
+"y": 23032.986,
+"z": 2808.9075,
+"yaw": -135.0,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC11",
+"class": "CrateSpawner_FUNC_C",
+"x": 26115.0,
+"y": 11225.0,
+"z": 2529.9998,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC12",
+"class": "CrateSpawner_FUNC_C",
+"x": 22919.041,
+"y": -3050.6345,
+"z": 4500.315,
+"yaw": 179.99995,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC17",
+"class": "CrateSpawner_FUNC_C",
+"x": -9845.0,
+"y": 4060.0,
+"z": 2542.9678,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC18_20",
+"class": "CrateSpawner_FUNC_C",
+"x": -12603.242,
+"y": -21423.518,
+"z": 3350.0,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC19",
+"class": "CrateSpawner_FUNC_C",
+"x": -17685.0,
+"y": -9045.0,
+"z": 3150.0,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC20",
+"class": "CrateSpawner_FUNC_C",
+"x": -895.5787,
+"y": 16050.0,
+"z": 2372.23,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC3_100",
+"class": "CrateSpawner_FUNC_C",
+"x": 29710.0,
+"y": -19845.0,
+"z": 2360.0,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC4",
+"class": "CrateSpawner_FUNC_C",
+"x": 12170.0,
+"y": -10389.0,
+"z": 2118.351,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC49",
+"class": "CrateSpawner_FUNC_C",
+"x": -9576.003,
+"y": 1160.0,
+"z": 2569.6968,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC5",
+"class": "CrateSpawner_FUNC_C",
+"x": 5630.0,
+"y": 35.0,
+"z": 2969.2751,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC50",
+"class": "CrateSpawner_FUNC_C",
+"x": -6980.0,
+"y": 535.0,
+"z": 2970.0,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC7",
+"class": "CrateSpawner_FUNC_C",
+"x": 5419.7944,
+"y": 8643.4375,
+"z": 3276.164,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC71",
+"class": "CrateSpawner_FUNC_C",
+"x": -13605.0,
+"y": 20470.0,
+"z": 507.10416,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC8",
+"class": "CrateSpawner_FUNC_C",
+"x": -6542.7627,
+"y": 9541.68,
+"z": 3136.055,
+"yaw": 0.0,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC9",
+"class": "CrateSpawner_FUNC_C",
+"x": -22971.06,
+"y": 7967.9463,
+"z": 5020.0,
+"yaw": -89.99999,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+},
+{
+"name": "CrateSpawner_FUNC_965",
+"class": "CrateSpawner_FUNC_C",
+"x": 110.0,
+"y": 6802.9663,
+"z": 3099.9995,
+"info": "Spawn Chance: {chance} | Level: Containers",
+"chance": {
+"normal": "88.2 %",
+"lightning": "88.2 %"
+}
+}
+]

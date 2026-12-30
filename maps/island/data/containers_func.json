@@ -1,0 +1,663 @@
+[
+{
+"name": "CrateSpawner_FUNC53",
+"class": "CrateSpawner_FUNC_C",
+"x": 33560.0,
+"y": 1980.0,
+"z": 4191.3164,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC31",
+"class": "CrateSpawner_FUNC_C",
+"x": -38625.848,
+"y": -2974.6243,
+"z": 3599.9517,
+"yaw": -131.9364,
+"chance": {
+"normal": "26.8 %",
+"lightning": "not used in this mode"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC2",
+"class": "CrateSpawner_FUNC_C",
+"x": 20682.79,
+"y": 7272.8203,
+"z": 3433.1284,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC48",
+"class": "CrateSpawner_FUNC_C",
+"x": -28700.62,
+"y": 11019.435,
+"z": 3138.2917,
+"yaw": 99.999146,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC5",
+"class": "CrateSpawner_FUNC_C",
+"x": -28877.332,
+"y": 9247.727,
+"z": 3138.0354,
+"yaw": 99.999146,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC",
+"class": "CrateSpawner_FUNC_C",
+"x": -2788.4487,
+"y": 23117.201,
+"z": 1731.2793,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC10",
+"class": "CrateSpawner_FUNC_C",
+"x": -3539.5166,
+"y": -39418.523,
+"z": 2935.6743,
+"yaw": -148.34903,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC12_1584",
+"class": "CrateSpawner_FUNC_C",
+"x": -22493.389,
+"y": -3263.7737,
+"z": 2946.728,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC13_2009",
+"class": "CrateSpawner_FUNC_C",
+"x": -40491.0,
+"y": 15581.322,
+"z": 1832.6648,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC14",
+"class": "CrateSpawner_FUNC_C",
+"x": 16940.0,
+"y": -10855.0,
+"z": 2051.7114,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC15",
+"class": "CrateSpawner_FUNC_C",
+"x": 34750.344,
+"y": 30336.03,
+"z": 1045.2784,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC16",
+"class": "CrateSpawner_FUNC_C",
+"x": 33918.62,
+"y": 9629.772,
+"z": 4350.2383,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC17",
+"class": "CrateSpawner_FUNC_C",
+"x": 47070.082,
+"y": 26565.75,
+"z": 2869.8506,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC18",
+"class": "CrateSpawner_FUNC_C",
+"x": 51965.0,
+"y": -5205.0,
+"z": 6190.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC19",
+"class": "CrateSpawner_FUNC_C",
+"x": 40885.0,
+"y": -14205.0,
+"z": 7735.0,
+"yaw": 1.3388145,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC20",
+"class": "CrateSpawner_FUNC_C",
+"x": 21550.195,
+"y": -16504.756,
+"z": 4180.1606,
+"yaw": -0.045562744,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC21",
+"class": "CrateSpawner_FUNC_C",
+"x": -3488.907,
+"y": -23765.0,
+"z": 902.3654,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC22",
+"class": "CrateSpawner_FUNC_C",
+"x": -20035.0,
+"y": 39833.24,
+"z": 700.5257,
+"yaw": 0.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC23",
+"class": "CrateSpawner_FUNC_C",
+"x": -25310.0,
+"y": 22939.852,
+"z": 3177.8533,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC24",
+"class": "CrateSpawner_FUNC_C",
+"x": -21520.0,
+"y": -9705.0,
+"z": 1961.9952,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC25",
+"class": "CrateSpawner_FUNC_C",
+"x": -18369.467,
+"y": -27570.527,
+"z": 3148.892,
+"yaw": 0.9882852,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC26",
+"class": "CrateSpawner_FUNC_C",
+"x": 6995.292,
+"y": 5113.7554,
+"z": 356.21545,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC27",
+"class": "CrateSpawner_FUNC_C",
+"x": -9430.0,
+"y": -11992.0,
+"z": 547.93677,
+"yaw": 0.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC28",
+"class": "CrateSpawner_FUNC_C",
+"x": 10767.9375,
+"y": -12995.675,
+"z": 159.03423,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC29",
+"class": "CrateSpawner_FUNC_C",
+"x": 9541.258,
+"y": -34789.355,
+"z": 4078.3035,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC3",
+"class": "CrateSpawner_FUNC_C",
+"x": -11385.0,
+"y": -4570.0,
+"z": 1149.1879,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC30",
+"class": "CrateSpawner_FUNC_C",
+"x": 16325.343,
+"y": 17226.205,
+"z": 3051.5667,
+"yaw": 0.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC32",
+"class": "CrateSpawner_FUNC_C",
+"x": -19776.578,
+"y": -15925.908,
+"z": 3891.1562,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC33",
+"class": "CrateSpawner_FUNC_C",
+"x": -15884.302,
+"y": -27366.443,
+"z": 1899.9994,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC34",
+"class": "CrateSpawner_FUNC_C",
+"x": -19662.768,
+"y": -37181.285,
+"z": 2644.6653,
+"yaw": 46.58234,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC35",
+"class": "CrateSpawner_FUNC_C",
+"x": -14938.623,
+"y": -40588.09,
+"z": 2205.2522,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC36",
+"class": "CrateSpawner_FUNC_C",
+"x": -6784.241,
+"y": -39470.613,
+"z": 2935.6736,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC37",
+"class": "CrateSpawner_FUNC_C",
+"x": 10945.744,
+"y": -36833.21,
+"z": 2149.21,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC38",
+"class": "CrateSpawner_FUNC_C",
+"x": 16901.41,
+"y": -37691.363,
+"z": 2954.5718,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC39",
+"class": "CrateSpawner_FUNC_C",
+"x": 20233.893,
+"y": -40505.258,
+"z": 2930.7756,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC4",
+"class": "CrateSpawner_FUNC_C",
+"x": 20347.182,
+"y": 5531.6426,
+"z": 3433.0466,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC40",
+"class": "CrateSpawner_FUNC_C",
+"x": 14697.707,
+"y": -19119.73,
+"z": 2152.7605,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC41",
+"class": "CrateSpawner_FUNC_C",
+"x": 18604.074,
+"y": -11885.685,
+"z": 2612.6077,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC42",
+"class": "CrateSpawner_FUNC_C",
+"x": 25633.123,
+"y": 5472.4775,
+"z": 1471.5376,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC43",
+"class": "CrateSpawner_FUNC_C",
+"x": 30652.125,
+"y": 10834.065,
+"z": 2556.4731,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC44",
+"class": "CrateSpawner_FUNC_C",
+"x": 31333.084,
+"y": 15984.516,
+"z": 2047.4514,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC45",
+"class": "CrateSpawner_FUNC_C",
+"x": -19652.826,
+"y": 16492.146,
+"z": 1402.9489,
+"yaw": 46.659893,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC46",
+"class": "CrateSpawner_FUNC_C",
+"x": -2794.2683,
+"y": -39143.098,
+"z": 1700.0005,
+"yaw": -148.34903,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC47",
+"class": "CrateSpawner_FUNC_C",
+"x": 34622.17,
+"y": -28856.658,
+"z": 5899.9995,
+"yaw": -148.34903,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC49",
+"class": "CrateSpawner_FUNC_C",
+"x": -45865.0,
+"y": 30540.0,
+"z": 1910.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC50",
+"class": "CrateSpawner_FUNC_C",
+"x": -46860.0,
+"y": 24515.0,
+"z": 2505.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC51",
+"class": "CrateSpawner_FUNC_C",
+"x": 28650.0,
+"y": 36515.0,
+"z": 53.055935,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC52",
+"class": "CrateSpawner_FUNC_C",
+"x": 41037.832,
+"y": 778.52295,
+"z": 4191.1367,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC6",
+"class": "CrateSpawner_FUNC_C",
+"x": -31445.0,
+"y": 9810.0,
+"z": 900.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC7",
+"class": "CrateSpawner_FUNC_C",
+"x": -41881.89,
+"y": -8286.291,
+"z": 3600.0,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC8_2098",
+"class": "CrateSpawner_FUNC_C",
+"x": 256.75366,
+"y": -36351.96,
+"z": 213.58968,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC9",
+"class": "CrateSpawner_FUNC_C",
+"x": -12904.395,
+"y": -23241.105,
+"z": 1780.07,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+},
+{
+"name": "CrateSpawner_FUNC11",
+"class": "CrateSpawner_FUNC_C",
+"x": 51039.54,
+"y": 1380.5137,
+"z": 4168.027,
+"chance": {
+"normal": "26.8 %",
+"lightning": "27.3 %"
+},
+"info": "Spawn Chance: {chance}"
+}
+]

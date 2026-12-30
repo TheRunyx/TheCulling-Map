@@ -1,0 +1,20 @@
+#!/bin/sh
+# Assemble the production site (what GitHub Pages serves) into a folder, default _site/.
+# Used by .github/workflows/pages.yml and by ./serve-prod.sh, so the local prod build is the deployed one.
+#   - copies only the files the page needs (no tools/, serve scripts, README, patch.json, git/editor folders)
+#   - marks index.html as data-build="production": the page then removes its dev-only tools (layer import, go-to X/Y)
+# Re-runs are incremental (rsync --delete), so only changed files are copied after the first build.
+set -eu
+cd "$(dirname "$0")/.."
+OUT="${1:-_site}"
+mkdir -p "$OUT"
+rsync -a --delete ./ "$OUT/" \
+  --exclude '.git' --exclude '.github' --exclude '.gitignore' --exclude '.hallmark' --exclude '.openchamber' \
+  --exclude 'tools/' --exclude 'serve.py' --exclude 'serve.sh' --exclude 'serve-prod.sh' --exclude 'README.md' \
+  --exclude '__pycache__' --exclude '_site' \
+  --exclude 'maps/*/patch.json'
+# fail loudly if the marker is gone, instead of silently deploying the dev tools
+grep -q 'data-build="dev"' "$OUT/index.html"
+sed -i 's/data-build="dev"/data-build="production"/' "$OUT/index.html"
+du -sh "$OUT"
+find "$OUT" -type f | wc -l

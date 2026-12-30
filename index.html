@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-build="dev"><!-- tools/build_site.sh sets data-build="production" in the deployed copy: elements marked data-dev (layer import, go-to X/Y) are removed there -->
+<head>
+<meta charset="utf-8">
+<title>TheCulling - Interactive Map</title>
+<link rel="icon" type="image/svg+xml" href="icons/gas_pylon_color.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock"><!-- the page is dark already; stops the Dark Reader extension from repainting it (it flattens the gradients into hard boxes) -->
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wip-watermark" aria-hidden="true"></div><style>.wip-watermark{position:fixed;inset:0;z-index:5000;pointer-events:none;overflow:hidden;opacity:.1;user-select:none}.wip-watermark::before{content:var(--wip);position:absolute;inset:-60%;transform:rotate(-30deg);color:var(--color-ink);font:700 var(--text-xl)/1 var(--font-display);letter-spacing:.08em;word-spacing:3.5em;line-height:4.5;text-align:center;overflow:hidden}</style><script>document.querySelector(".wip-watermark").style.setProperty("--wip", JSON.stringify("WIP ".repeat(1500)))</script><!-- WIP watermark: delete this line to remove it -->
+<h1 class="sr-only">TheCulling - Interactive Map</h1>
+<div id="map" aria-label="Map"></div>
+<aside id="panel" aria-label="Map controls">
+  <img class="logo" src="ui/cullinglogo.png" alt="The Culling">
+  <div class="cyc" id="cycMap" role="group" aria-labelledby="cycMapLab"><span class="lab" id="cycMapLab">MAP</span><button type="button" data-d="-1" aria-label="Previous map">❮</button><span class="val"></span><button type="button" data-d="1" aria-label="Next map">❯</button><select id="selMap" aria-label="Map"></select></div>
+  <div class="cyc" id="cycMode" role="group" aria-labelledby="cycModeLab"><span class="lab" id="cycModeLab">MODE</span><button type="button" data-d="-1" aria-label="Previous mode">❮</button><span class="val"></span><button type="button" data-d="1" aria-label="Next mode">❯</button><select id="selMode" aria-label="Mode"></select></div>
+  <div class="cyc" id="cycIcons" role="group" aria-labelledby="cycIconsLab"><span class="lab" id="cycIconsLab">ICONS</span><button type="button" data-d="-1" aria-label="Previous icon style">❮</button><span class="val"></span><button type="button" data-d="1" aria-label="Next icon style">❯</button><select id="selIcons" aria-label="Icons"><option value="white">White</option><option value="color">Colored</option></select></div>
+  <div class="title"><h2>LAYERS</h2><span class="acts"><button class="key plain" id="showAll" type="button">SHOW ALL</button><button class="key plain" id="hideAll" type="button">HIDE ALL</button></span></div>
+  <div class="stripe"></div>
+  <div class="scroll"><div id="layers"></div></div>
+  <div class="foot">
+    <div class="msg" id="status" role="status"></div>
+    <div class="import" data-dev><button class="key" type="button" onclick="document.getElementById('file').click()"><b>+</b>IMPORT LAYER</button> <span class="hint">or drop files on the map</span></div>
+    <input id="file" data-dev type="file" accept=".json,application/json" multiple hidden>
+    <form class="goto" id="gotoForm" data-dev novalidate><span>X</span><input id="gx" type="text" inputmode="text" pattern="-?[0-9]*([.][0-9]+)?" placeholder="-12000" aria-label="Go to X" aria-describedby="gotoErr"><span>Y</span><input id="gy" type="text" inputmode="text" pattern="-?[0-9]*([.][0-9]+)?" placeholder="8500" aria-label="Go to Y" aria-describedby="gotoErr"><button class="key plain" id="go" type="submit">GO</button></form>
+    <div class="msg" id="gotoErr" data-dev role="alert"></div>
+  </div>
+</aside>
+<div class="compass" aria-hidden="true"><span class="n"><b>N</b></span><span class="e"><b>E</b></span><span class="s"><b>S</b></span><span class="w"><b>W</b></span></div>
+<div id="notice" role="status"></div>
+<div id="coords"><button type="button" class="key" id="coordsBtn" title="Copy coordinates"><b>XY</b><span id="coordsVal">– / –</span></button><span class="coords-status" id="coordsStatus" aria-live="polite"></span></div>
+<div id="drop" data-dev>DROP JSON FILES TO ADD LAYERS</div>
+<script src="vendor/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

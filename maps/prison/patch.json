@@ -1,0 +1,12 @@
+[
+ {"cx": -16816, "cy": 30584, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x-16816_y30584.png"},
+ {"cx": 12909, "cy": 22337, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x12909_y22337.png"},
+ {"cx": -22997, "cy": 9454, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x-22997_y9454.png"},
+ {"cx": -12535, "cy": -22137, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x-12535_y-22137.png"},
+ {"cx": 24874, "cy": 13379, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x24874_y13379.png"},
+ {"cx": 3465, "cy": 20313, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x3465_y20313.png"},
+ {"cx": -9333, "cy": 14817, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x-9333_y14817.png"},
+ {"cx": -20514, "cy": 21040, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x-20514_y21040.png"},
+ {"cx": -29934, "cy": 261, "radius": 3600, "feather": 1200, "shots": "output_prison/top/top_x-29934_y261.png"},
+ {"cx": 0, "cy": 0, "radius": 4000, "feather": 700, "shots": "output_prison/top/top_x0_y0.png"}
+]

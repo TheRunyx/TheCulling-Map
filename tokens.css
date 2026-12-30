@@ -1,0 +1,73 @@
+@font-face { font-family: "Bebas Neue"; src: url("ui/free/BebasNeue-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }   /* SIL OFL, ui/free/OFL-BebasNeue.txt */
+
+:root {
+  --color-void:      oklch(0% 0 0);
+  --color-paper:     oklch(16.5% 0 0);
+  --color-paper-2:   oklch(21% 0 0);
+  --color-paper-3:   oklch(27% 0 0);
+  --color-scrim:     oklch(16.5% 0 0 / 0.94);
+  --color-scrim-0:   oklch(16.5% 0 0 / 0);
+  --color-ink:       oklch(100% 0 0);
+  --color-ink-2:     oklch(89.5% 0 0);
+  --color-ink-3:     oklch(64% 0 0);
+  --color-rule:      oklch(36% 0 0);
+  --color-accent:    oklch(52.6% 0.214 29);
+  --color-accent-hi: oklch(60% 0.23 29);
+  --color-accent-text: oklch(64% 0.2 29);
+  --color-accent-lo: oklch(52.6% 0.214 29 / 0.32);
+  --color-accent-0:  oklch(52.6% 0.214 29 / 0);
+  --color-focus:     oklch(100% 0 0);
+  --color-drop:      oklch(16.5% 0 0 / 0.8);
+
+  /* type */
+  --font-display: "Bebas Neue", Impact, "Arial Black", sans-serif;
+  --font-body:    "Segoe UI", Arial, sans-serif;
+  --font-hud:     "Bebas Neue", Impact, sans-serif;
+  --color-hud:    oklch(100% 0 0 / 0.8);
+  --color-halo:   oklch(0% 0 0 / 0.9);
+  --color-halo-0: oklch(0% 0 0 / 0);
+  /* map data colours */
+  --color-line: #000000;
+  --color-line-light: #ffffff;
+  --color-data-default: #2979ff;
+  --color-data-1: #ff5252;
+  --color-data-2: #40c4ff;
+  --color-data-3: #69f0ae;
+  --color-data-4: #ffd740;
+  --color-data-5: #e040fb;
+  --color-data-6: #ff9100;
+  --color-data-7: #18ffff;
+  --color-data-8: #b2ff59;
+  --color-data-9: #ff80ab;
+  --color-data-10: #82b1ff;
+  --color-data-11: #ffff00;
+  --color-data-12: #ffffff;
+
+  --text-xs:   0.75rem;
+  --text-sm:   0.8125rem;
+  --text-base: 0.9375rem;
+  --text-lg:   1.125rem;
+  --text-xl:   1.75rem;
+  --text-2xl:  2.5rem;
+
+  /* space — 4 pt */
+  --space-2xs: 2px;
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  12px;
+  --space-lg:  16px;
+  --space-xl:  24px;
+  --space-2xl: 32px;
+
+  --rule-thin:  1px;
+  --rule-key:   2px;
+  --radius-none: 0;
+
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in:     cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+
+  --panel-w: 330px;
+}

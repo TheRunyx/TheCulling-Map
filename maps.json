@@ -1,0 +1,10 @@
+{
+  "maps": [
+    { "id": "island", "name": "The Island" },
+    { "id": "prison", "name": "The Prison" }
+  ],
+  "modes": [
+    { "id": "normal", "name": "Normal" },
+    { "id": "lightning", "name": "Lightning" }
+  ]
+}

@@ -1,0 +1,753 @@
+[
+{
+"name": "FenceJunction_C_64",
+"class": "FenceJunction_C",
+"x": -43689.953,
+"y": 24.55118,
+"z": 2943.312,
+"yaw": -84.725426
+},
+{
+"name": "Fence_Relay_C_53",
+"class": "Fence_Relay_C",
+"x": -44672.31,
+"y": -2534.892,
+"z": 3199.1694
+},
+{
+"name": "Fence_Relay_C_52",
+"class": "Fence_Relay_C",
+"x": -46533.703,
+"y": -4473.733,
+"z": 4275.9185
+},
+{
+"name": "Fence_Relay_C_51",
+"class": "Fence_Relay_C",
+"x": -48104.082,
+"y": -5927.7705,
+"z": 4931.58
+},
+{
+"name": "FenceJunction_C_71",
+"class": "FenceJunction_C",
+"x": -49930.273,
+"y": -8201.358,
+"z": 5062.412,
+"yaw": -113.217415
+},
+{
+"name": "Fence_Relay_C_50",
+"class": "Fence_Relay_C",
+"x": -50958.26,
+"y": -12234.0,
+"z": 5118.9766
+},
+{
+"name": "Fence_Relay_C_49",
+"class": "Fence_Relay_C",
+"x": -51200.707,
+"y": -14711.769,
+"z": 4870.353
+},
+{
+"name": "Fence_Relay_C_48",
+"class": "Fence_Relay_C",
+"x": -51084.242,
+"y": -16964.236,
+"z": 4799.5015
+},
+{
+"name": "FenceJunction_C_73",
+"class": "FenceJunction_C",
+"x": -50024.36,
+"y": -19836.35,
+"z": 5272.9653,
+"yaw": -57.057255
+},
+{
+"name": "Fence_Relay_C_47",
+"class": "Fence_Relay_C",
+"x": -48341.527,
+"y": -22548.371,
+"z": 4963.7095
+},
+{
+"name": "Fence_Relay_C_46",
+"class": "Fence_Relay_C",
+"x": -47618.066,
+"y": -24879.012,
+"z": 4677.9404
+},
+{
+"name": "FenceJunction_C_63",
+"class": "FenceJunction_C",
+"x": -47372.742,
+"y": -27934.264,
+"z": 5041.2217,
+"yaw": -89.535065
+},
+{
+"name": "Fence_Relay_C_45",
+"class": "Fence_Relay_C",
+"x": -46830.08,
+"y": -30963.422,
+"z": 5341.277
+},
+{
+"name": "Fence_Relay_C_43",
+"class": "Fence_Relay_C",
+"x": -45460.887,
+"y": -33955.77,
+"z": 5556.886
+},
+{
+"name": "FenceJunction_C_40",
+"class": "FenceJunction_C",
+"x": -43268.945,
+"y": -37092.98,
+"z": 5670.8022,
+"yaw": -46.95565
+},
+{
+"name": "Fence_Relay_C_42",
+"class": "Fence_Relay_C",
+"x": -40372.824,
+"y": -39733.766,
+"z": 5939.05
+},
+{
+"name": "Fence_Relay_C_41",
+"class": "Fence_Relay_C",
+"x": -37685.426,
+"y": -41808.074,
+"z": 5784.224
+},
+{
+"name": "Fence_Relay_C_40",
+"class": "Fence_Relay_C",
+"x": -34577.684,
+"y": -44043.215,
+"z": 4835.9575
+},
+{
+"name": "Fence_Relay_C_39",
+"class": "Fence_Relay_C",
+"x": -31914.713,
+"y": -45821.77,
+"z": 4416.659
+},
+{
+"name": "FenceJunction_C_57",
+"class": "FenceJunction_C",
+"x": -29985.994,
+"y": -46939.125,
+"z": 4375.609,
+"yaw": -28.785181
+},
+{
+"name": "FenceJunction_C_69",
+"class": "FenceJunction_C",
+"x": -26622.346,
+"y": -49914.14,
+"z": 5893.0967,
+"yaw": -34.31355
+},
+{
+"name": "Fence_Relay_C_38",
+"class": "Fence_Relay_C",
+"x": -20350.623,
+"y": -50485.68,
+"z": 5829.5117
+},
+{
+"name": "Fence_Relay_C_36",
+"class": "Fence_Relay_C",
+"x": -1235.0044,
+"y": -48201.48,
+"z": 1897.892
+},
+{
+"name": "FenceJunction_C_51",
+"class": "FenceJunction_C",
+"x": 1842.5094,
+"y": -46357.93,
+"z": 1350.6848,
+"yaw": 51.995663
+},
+{
+"name": "Fence_Relay_C_35",
+"class": "Fence_Relay_C",
+"x": 2875.8489,
+"y": -44221.145,
+"z": 1023.3176
+},
+{
+"name": "FenceJunction_C_50",
+"class": "FenceJunction_C",
+"x": 3757.329,
+"y": -42361.562,
+"z": 160.0,
+"yaw": 10.000704
+},
+{
+"name": "Fence_Relay_C_34",
+"class": "Fence_Relay_C",
+"x": 6630.239,
+"y": -43624.164,
+"z": 64.04872
+},
+{
+"name": "FenceJunction_C_61",
+"class": "FenceJunction_C",
+"x": 9961.474,
+"y": -45510.195,
+"z": 165.51868,
+"yaw": -15.08559
+},
+{
+"name": "ShieldRelay40",
+"class": "Fence_Relay_Busted_C",
+"x": 14767.239,
+"y": -45682.46,
+"z": 29.284103
+},
+{
+"name": "Fence_Relay_C_31",
+"class": "Fence_Relay_C",
+"x": 17331.318,
+"y": -44990.668,
+"z": 293.7551
+},
+{
+"name": "Fence_Relay_C_30",
+"class": "Fence_Relay_C",
+"x": 20352.502,
+"y": -43442.76,
+"z": 1100.7191
+},
+{
+"name": "FenceJunction_C_49",
+"class": "FenceJunction_C",
+"x": 22831.107,
+"y": -41041.97,
+"z": 2315.0,
+"yaw": 48.333477
+},
+{
+"name": "Fence_Relay_C_29",
+"class": "Fence_Relay_C",
+"x": 24748.75,
+"y": -38291.297,
+"z": 2506.174
+},
+{
+"name": "Fence_Relay_C_28",
+"class": "Fence_Relay_C",
+"x": 25772.047,
+"y": -37041.984,
+"z": 2706.5286
+},
+{
+"name": "FenceJunction_C_60",
+"class": "FenceJunction_C",
+"x": 27591.307,
+"y": -35588.305,
+"z": 3040.2327,
+"yaw": 27.151934
+},
+{
+"name": "Fence_Relay_C_27",
+"class": "Fence_Relay_C",
+"x": 31499.562,
+"y": -35247.992,
+"z": 3196.6663
+},
+{
+"name": "Fence_Relay_C_26",
+"class": "Fence_Relay_C",
+"x": 34417.78,
+"y": -35655.0,
+"z": 3918.8857
+},
+{
+"name": "FenceJunction_C_48",
+"class": "FenceJunction_C",
+"x": 38136.49,
+"y": -34950.406,
+"z": 4763.844,
+"yaw": 26.7408
+},
+{
+"name": "Fence_Relay_C_25",
+"class": "Fence_Relay_C",
+"x": 40732.066,
+"y": -33099.84,
+"z": 4929.942
+},
+{
+"name": "FenceJunction_C_59",
+"class": "FenceJunction_C",
+"x": 43436.52,
+"y": -31443.818,
+"z": 5528.839,
+"yaw": 21.792522
+},
+{
+"name": "Fence_Relay_C_24",
+"class": "Fence_Relay_C",
+"x": 46108.023,
+"y": -29820.059,
+"z": 6110.331
+},
+{
+"name": "Fence_Relay_C_23",
+"class": "Fence_Relay_C",
+"x": 48738.035,
+"y": -27237.785,
+"z": 7303.041
+},
+{
+"name": "FenceJunction_C_74",
+"class": "FenceJunction_C",
+"x": 50419.934,
+"y": -24851.2,
+"z": 7548.31,
+"yaw": 53.119705
+},
+{
+"name": "Fence_Relay_C_21",
+"class": "Fence_Relay_C",
+"x": 52207.29,
+"y": -22132.633,
+"z": 7558.007
+},
+{
+"name": "Fence_Relay_C_20",
+"class": "Fence_Relay_C",
+"x": 53837.504,
+"y": -19954.74,
+"z": 7544.455
+},
+{
+"name": "FenceJunction_C_58",
+"class": "FenceJunction_C",
+"x": 55677.426,
+"y": -16972.537,
+"z": 7809.721,
+"yaw": 68.85153
+},
+{
+"name": "Fence_Relay_C_19",
+"class": "Fence_Relay_C",
+"x": 57020.996,
+"y": -13110.8,
+"z": 8143.9775
+},
+{
+"name": "FenceJunction_C_70",
+"class": "FenceJunction_C",
+"x": 57971.81,
+"y": -9168.425,
+"z": 6773.7183,
+"yaw": 79.29386
+},
+{
+"name": "Fence_Relay_C_18",
+"class": "Fence_Relay_C",
+"x": 58765.74,
+"y": -5517.051,
+"z": 5438.284
+},
+{
+"name": "Fence_Relay_C_17",
+"class": "Fence_Relay_C",
+"x": 61906.66,
+"y": 2809.6694,
+"z": 3754.7754
+},
+{
+"name": "FenceJunction_C_56",
+"class": "FenceJunction_C",
+"x": 63195.254,
+"y": 5561.6147,
+"z": 3863.214,
+"yaw": 68.67059
+},
+{
+"name": "Fence_Relay_C_16",
+"class": "Fence_Relay_C",
+"x": 64206.926,
+"y": 8553.67,
+"z": 3931.876
+},
+{
+"name": "Fence_Relay_C_15",
+"class": "Fence_Relay_C",
+"x": 64391.508,
+"y": 10658.546,
+"z": 3624.4622
+},
+{
+"name": "FenceJunction_C_62",
+"class": "FenceJunction_C",
+"x": 63766.79,
+"y": 14164.272,
+"z": 3738.99,
+"yaw": 103.79566
+},
+{
+"name": "Fence_Relay_C_14",
+"class": "Fence_Relay_C",
+"x": 63226.594,
+"y": 16909.178,
+"z": 3482.9202
+},
+{
+"name": "FenceJunction_C_55",
+"class": "FenceJunction_C",
+"x": 62239.98,
+"y": 19696.955,
+"z": 3721.2234,
+"yaw": 128.27061
+},
+{
+"name": "Fence_Relay_C_13",
+"class": "Fence_Relay_C",
+"x": 60472.74,
+"y": 21150.771,
+"z": 3546.8303
+},
+{
+"name": "Fence_Relay_C_12",
+"class": "Fence_Relay_C",
+"x": 58482.555,
+"y": 22494.822,
+"z": 3524.477
+},
+{
+"name": "FenceJunction_C_52",
+"class": "FenceJunction_C",
+"x": 56413.258,
+"y": 24907.684,
+"z": 3672.7917,
+"yaw": 108.775314
+},
+{
+"name": "FenceJunction_C_54",
+"class": "FenceJunction_C",
+"x": 55360.207,
+"y": 32206.07,
+"z": 150.0,
+"yaw": 88.75764
+},
+{
+"name": "Fence_Relay_C_10",
+"class": "Fence_Relay_C",
+"x": 54794.605,
+"y": 36857.797,
+"z": 236.8612
+},
+{
+"name": "Fence_Relay_C_9",
+"class": "Fence_Relay_C",
+"x": 53256.383,
+"y": 39177.066,
+"z": 1163.8964
+},
+{
+"name": "FenceJunction_C_42",
+"class": "FenceJunction_C",
+"x": 50741.574,
+"y": 40797.65,
+"z": 1789.264,
+"yaw": 148.12328
+},
+{
+"name": "Fence_Relay_C_8",
+"class": "Fence_Relay_C",
+"x": 47651.273,
+"y": 42774.617,
+"z": 2346.8801
+},
+{
+"name": "Fence_Relay_C_7",
+"class": "Fence_Relay_C",
+"x": 44877.594,
+"y": 45016.887,
+"z": 2359.8572
+},
+{
+"name": "FenceJunction_C_41",
+"class": "FenceJunction_C",
+"x": 41542.88,
+"y": 45535.32,
+"z": 2272.0247,
+"yaw": -173.93631
+},
+{
+"name": "Fence_Relay_C_6",
+"class": "Fence_Relay_C",
+"x": 37216.09,
+"y": 45071.777,
+"z": 1898.5441
+},
+{
+"name": "Fence_Relay_C_5",
+"class": "Fence_Relay_C",
+"x": 34356.137,
+"y": 44791.77,
+"z": 1808.8806
+},
+{
+"name": "FenceJunction_C_53",
+"class": "FenceJunction_C",
+"x": 30463.238,
+"y": 43791.723,
+"z": 1574.4187,
+"yaw": -152.81163
+},
+{
+"name": "Fence_Relay_C_4",
+"class": "Fence_Relay_C",
+"x": 27082.727,
+"y": 41367.38,
+"z": 1006.3988
+},
+{
+"name": "Fence_Relay_C_3",
+"class": "Fence_Relay_C",
+"x": 25091.316,
+"y": 40160.754,
+"z": 797.0034
+},
+{
+"name": "FenceJunction_C_45",
+"class": "FenceJunction_C",
+"x": 22067.37,
+"y": 39335.594,
+"z": 558.211,
+"yaw": 179.19913
+},
+{
+"name": "Fence_Relay_C_66",
+"class": "Fence_Relay_C",
+"x": 19318.957,
+"y": 40393.547,
+"z": 299.19592
+},
+{
+"name": "Fence_Relay_C_55",
+"class": "Fence_Relay_C",
+"x": 16927.13,
+"y": 42087.246,
+"z": 453.57498
+},
+{
+"name": "Fence_Relay_C_44",
+"class": "Fence_Relay_C",
+"x": 14654.211,
+"y": 43354.0,
+"z": 161.8869
+},
+{
+"name": "FenceJunction_C_44",
+"class": "FenceJunction_C",
+"x": 11735.0,
+"y": 43914.895,
+"z": 286.47876,
+"yaw": -179.99995
+},
+{
+"name": "Fence_Relay_C_33",
+"class": "Fence_Relay_C",
+"x": 7861.3687,
+"y": 43259.965,
+"z": 89.54329
+},
+{
+"name": "Fence_Relay_C_22",
+"class": "Fence_Relay_C",
+"x": 5520.646,
+"y": 42443.098,
+"z": 85.76474
+},
+{
+"name": "FenceJunction_C_47",
+"class": "FenceJunction_C",
+"x": 55.326904,
+"y": 40853.38,
+"z": 306.1036,
+"yaw": -179.49263
+},
+{
+"name": "Fence_Relay_C_11",
+"class": "Fence_Relay_C",
+"x": -3954.5134,
+"y": 42218.395,
+"z": 92.213455
+},
+{
+"name": "Fence_Relay_C_2",
+"class": "Fence_Relay_C",
+"x": -6037.659,
+"y": 43763.094,
+"z": 89.51099
+},
+{
+"name": "FenceJunction_C_43",
+"class": "FenceJunction_C",
+"x": -8937.523,
+"y": 46083.16,
+"z": 301.6812,
+"yaw": 143.17444
+},
+{
+"name": "Fence_Relay_C_1",
+"class": "Fence_Relay_C",
+"x": -12209.108,
+"y": 47308.434,
+"z": 96.17514
+},
+{
+"name": "Fence_Relay_C_0",
+"class": "Fence_Relay_C",
+"x": -16380.76,
+"y": 47177.61,
+"z": 94.99826
+},
+{
+"name": "FenceJunction_C_39",
+"class": "FenceJunction_C",
+"x": -20206.445,
+"y": 45892.33,
+"z": 281.87457,
+"yaw": -146.76431
+},
+{
+"name": "FenceJunction_C_68",
+"class": "FenceJunction_C",
+"x": -22166.465,
+"y": 42072.223,
+"z": 150.0,
+"yaw": -118.85803
+},
+{
+"name": "Fence_Relay_C_65",
+"class": "Fence_Relay_C",
+"x": -25535.281,
+"y": 39280.312,
+"z": 61.23581
+},
+{
+"name": "Fence_Relay_C_64",
+"class": "Fence_Relay_C",
+"x": -28063.264,
+"y": 38351.17,
+"z": 63.87256
+},
+{
+"name": "FenceJunction_C_67",
+"class": "FenceJunction_C",
+"x": -31032.703,
+"y": 37637.547,
+"z": 340.19266,
+"yaw": -168.85794
+},
+{
+"name": "Fence_Relay_C_63",
+"class": "Fence_Relay_C",
+"x": -35719.246,
+"y": 36949.043,
+"z": 84.7999
+},
+{
+"name": "Fence_Relay_C_62",
+"class": "Fence_Relay_C",
+"x": -39147.85,
+"y": 36485.812,
+"z": 64.69968
+},
+{
+"name": "FenceJunction_C_66",
+"class": "FenceJunction_C",
+"x": -43481.082,
+"y": 35583.742,
+"z": 368.2866,
+"yaw": -163.85782
+},
+{
+"name": "Fence_Relay_C_61",
+"class": "Fence_Relay_C",
+"x": -49403.773,
+"y": 32666.285,
+"z": 465.70206
+},
+{
+"name": "FenceJunction_C_29",
+"class": "FenceJunction_C",
+"x": -51223.887,
+"y": 30499.662,
+"z": 831.22864,
+"yaw": -124.563354
+},
+{
+"name": "Fence_Relay_C_60",
+"class": "Fence_Relay_C",
+"x": -53214.35,
+"y": 26059.834,
+"z": 983.4724
+},
+{
+"name": "Fence_Relay_C_59",
+"class": "Fence_Relay_C",
+"x": -53807.156,
+"y": 22939.873,
+"z": 2209.053
+},
+{
+"name": "Fence_Relay_C_58",
+"class": "Fence_Relay_C",
+"x": -53974.246,
+"y": 20674.34,
+"z": 2915.9197
+},
+{
+"name": "FenceJunction_C_76",
+"class": "FenceJunction_C",
+"x": -53557.984,
+"y": 16242.931,
+"z": 2925.9487,
+"yaw": -72.36693
+},
+{
+"name": "Fence_Relay_C_57",
+"class": "Fence_Relay_C",
+"x": -52503.83,
+"y": 13744.446,
+"z": 2911.6377
+},
+{
+"name": "FenceJunction_C_65",
+"class": "FenceJunction_C",
+"x": -49581.29,
+"y": 11337.466,
+"z": 2305.4932,
+"yaw": -18.24015
+},
+{
+"name": "Fence_Relay_C_56",
+"class": "Fence_Relay_C",
+"x": -46840.055,
+"y": 10838.072,
+"z": 690.29193
+},
+{
+"name": "FenceJunction_C_72",
+"class": "FenceJunction_C",
+"x": -44208.37,
+"y": 9782.248,
+"z": 363.25067,
+"yaw": -79.03105
+}
+]

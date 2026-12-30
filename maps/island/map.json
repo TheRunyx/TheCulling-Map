@@ -1,0 +1,26 @@
+{
+ "tileSize": 256,
+ "minZoom": 0,
+ "maxZoom": 7,
+ "imageWidth": 22177,
+ "imageHeight": 18599,
+ "unitsPerPixel": 5.75,
+ "pixelsPerUnit": 0.17391304347826086,
+ "ext": "jpg",
+ "worldBounds": {
+  "minX": -58549.5,
+  "maxX": 68968.25,
+  "minY": -55062.5,
+  "maxY": 51881.75
+ },
+ "note": "px = affine[0]*X + affine[1]*Y + affine[2] ; py = affine[3]*X + affine[4]*Y + affine[5]  (pixels at maxZoom, origin top-left)",
+ "affine": [
+  0.17391304347826086,
+  0,
+  10182.521739130436,
+  0,
+  0.17391304347826086,
+  9576.086956521738
+ ],
+ "tilesVersion": 1
+}

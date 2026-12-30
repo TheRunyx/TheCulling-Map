@@ -1,0 +1,165 @@
+[
+{
+"name": "Culcast Sat Com",
+"class": "PlaceName",
+"x": -5173.0,
+"y": -40946.0,
+"z": 0,
+"labelOffset": [
+0,
+10
+]
+},
+{
+"name": "Culpepper Outfitters",
+"class": "PlaceName",
+"x": 32656.0,
+"y": -26699.0,
+"z": 0
+},
+{
+"name": "Long Corridor",
+"class": "PlaceName",
+"x": 34218.0,
+"y": -14505.5,
+"z": 0,
+"from": [
+28735.0,
+-14467.0
+],
+"to": [
+39701.0,
+-14544.0
+],
+"info": "Spans X 28735 / Y -14467 to X 39701 / Y -14544"
+},
+{
+"name": "Water Treatment North",
+"class": "PlaceName",
+"x": 18084.0,
+"y": -10501.0,
+"z": 0
+},
+{
+"name": "Water Treatment South",
+"class": "PlaceName",
+"x": 15579.0,
+"y": 1111.0,
+"z": 0,
+"labelOffset": [
+0,
+10
+]
+},
+{
+"name": "Sewers",
+"class": "PlaceName",
+"x": 41876.5,
+"y": 1944.0,
+"z": 0,
+"from": [
+30475.0,
+2495.0
+],
+"to": [
+53278.0,
+1393.0
+],
+"info": "Spans X 30475 / Y 2495 to X 53278 / Y 1393"
+},
+{
+"name": "Culcast Weather and Observation",
+"class": "PlaceName",
+"x": 33014.0,
+"y": 10512.0,
+"z": 0
+},
+{
+"name": "Culco Gas East",
+"class": "PlaceName",
+"x": 36266.0,
+"y": 26905.0,
+"z": 0
+},
+{
+"name": "Outpost",
+"class": "PlaceName",
+"x": 53245.0,
+"y": 25702.0,
+"z": 0
+},
+{
+"name": "Pump House",
+"class": "PlaceName",
+"x": 5821.0,
+"y": 11910.0,
+"z": 0
+},
+{
+"name": "Culco Airport",
+"class": "PlaceName",
+"x": -131.0,
+"y": 23327.0,
+"z": 0
+},
+{
+"name": "Culcast Radio",
+"class": "PlaceName",
+"x": -31292.0,
+"y": 20725.0,
+"z": 0
+},
+{
+"name": "Swamp House",
+"class": "PlaceName",
+"x": -32463.0,
+"y": 9601.0,
+"z": 0
+},
+{
+"name": "Culco Labs",
+"class": "PlaceName",
+"x": -39586.0,
+"y": -5361.0,
+"z": 0
+},
+{
+"name": "Survival Station",
+"class": "PlaceName",
+"x": -11971.0,
+"y": -3898.0,
+"z": 0
+},
+{
+"name": "Culco Rec",
+"class": "PlaceName",
+"x": -42497.0,
+"y": -26651.0,
+"z": 0
+},
+{
+"name": "Bath House",
+"class": "PlaceName",
+"x": -32111.0,
+"y": -26168.0,
+"z": 0
+},
+{
+"name": "Culco Gas North",
+"class": "PlaceName",
+"x": -14410.0,
+"y": -25918.0,
+"z": 0
+},
+{
+"name": "The Culmination",
+"class": "PlaceName",
+"x": 0.0,
+"y": 0.0,
+"z": 0,
+"labelOffset": [
+0,
+-10
+]
+}
+]

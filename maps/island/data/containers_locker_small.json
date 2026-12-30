@@ -1,0 +1,1839 @@
+[
+{
+"name": "CabinetLarge_DualHinge30",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31419.342,
+"y": 20755.219,
+"z": 3449.775,
+"info": "Tags: Storage, Tier1, SW1v1",
+"yaw": 179.99995
+},
+{
+"name": "CabinetLarge_DualHinge31",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31419.342,
+"y": 20874.602,
+"z": 3449.775,
+"info": "Tags: Storage, Tier1, SW1v1",
+"yaw": 179.99995
+},
+{
+"name": "CabinetLarge_DualHinge40",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31419.342,
+"y": 21000.488,
+"z": 3449.775,
+"info": "Tags: Storage, Tier1, SW1v1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -11247.1875,
+"y": -3194.4338,
+"z": 347.95068,
+"info": "Tags: Storage, Tier1, W1V1",
+"yaw": -90.00002
+},
+{
+"name": "Locker_LeftHinge10",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -6640.0,
+"y": -41097.387,
+"z": 1700.0,
+"info": "Tags: Storage, Tier1, N1V1"
+},
+{
+"name": "Locker_LeftHinge100",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40210.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge101",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40310.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge102",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40410.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge103",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40510.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge104",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40276.43,
+"y": -6983.3887,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": 89.99982
+},
+{
+"name": "Locker_LeftHinge105",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40182.93,
+"y": -6983.386,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": 89.99982
+},
+{
+"name": "Locker_LeftHinge106",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40082.355,
+"y": -6983.389,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": 89.99982
+},
+{
+"name": "Locker_LeftHinge107",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40560.465,
+"y": -6983.388,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": 89.99982
+},
+{
+"name": "Locker_LeftHinge108",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40467.83,
+"y": -6983.385,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": 89.99982
+},
+{
+"name": "Locker_LeftHinge109",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33167.027,
+"y": 10642.459,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge110",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33067.027,
+"y": 10642.459,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge111",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33436.332,
+"y": 10007.686,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -90.00018
+},
+{
+"name": "Locker_LeftHinge112",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33335.16,
+"y": 10006.901,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -90.00018
+},
+{
+"name": "Locker_LeftHinge113",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32700.977,
+"y": 10006.216,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -90.00018
+},
+{
+"name": "Locker_LeftHinge114",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32600.959,
+"y": 10006.211,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -90.00018
+},
+{
+"name": "Locker_LeftHinge115",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32967.027,
+"y": 10642.459,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge116",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32867.027,
+"y": 10642.459,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge117",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32767.977,
+"y": 10642.935,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge118",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32667.977,
+"y": 10642.935,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge119_3321",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 54100.004,
+"y": 24910.004,
+"z": 3540.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge11_6899",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40065.367,
+"y": -5890.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge12",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4615.023,
+"y": -40971.867,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge120",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -3896.765,
+"y": -40838.156,
+"z": 149.99997,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge121",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 54100.0,
+"y": 25045.0,
+"z": 3540.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge122",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -3899.6543,
+"y": -40447.74,
+"z": 150.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge123",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -3899.6543,
+"y": -40351.965,
+"z": 150.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge124",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -3899.6543,
+"y": -40251.965,
+"z": 150.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge125",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 34100.89,
+"y": -27071.312,
+"z": 5900.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -179.99994
+},
+{
+"name": "Locker_LeftHinge126",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 34100.89,
+"y": -27223.406,
+"z": 5900.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -179.99994
+},
+{
+"name": "Locker_LeftHinge127",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 34100.89,
+"y": -26366.816,
+"z": 5900.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -179.99994
+},
+{
+"name": "Locker_LeftHinge128",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 34100.89,
+"y": -26505.73,
+"z": 5900.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -179.99994
+},
+{
+"name": "Locker_LeftHinge129_2268",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43804.746,
+"y": 27590.254,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": 44.99991
+},
+{
+"name": "Locker_LeftHinge13",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32801.11,
+"y": 9644.335,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 90.00024
+},
+{
+"name": "Locker_LeftHinge130",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43702.227,
+"y": 27487.73,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": 44.99991
+},
+{
+"name": "Locker_LeftHinge131",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43603.24,
+"y": 27388.734,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": 44.99991
+},
+{
+"name": "Locker_LeftHinge132",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43493.64,
+"y": 27279.135,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": 44.99991
+},
+{
+"name": "Locker_LeftHinge133",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43118.887,
+"y": 27583.191,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": -134.99995
+},
+{
+"name": "Locker_LeftHinge134",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43221.414,
+"y": 27685.719,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": -134.99995
+},
+{
+"name": "Locker_LeftHinge135",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43316.867,
+"y": 27781.178,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": -134.99995
+},
+{
+"name": "Locker_LeftHinge136",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -43405.25,
+"y": 27869.564,
+"z": 610.0,
+"info": "Tags: Storage, Tier1, SW3",
+"yaw": -134.99995
+},
+{
+"name": "Locker_LeftHinge137",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 54099.996,
+"y": 25179.998,
+"z": 3540.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge138",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 54100.0,
+"y": 25305.0,
+"z": 3540.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge139",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52285.004,
+"y": 26509.996,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge140",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52285.0,
+"y": 26375.0,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge141",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52284.996,
+"y": 26240.002,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge142",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52285.0,
+"y": 25687.81,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge143",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52285.0,
+"y": 24885.562,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge144",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52285.0,
+"y": 25187.18,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge145",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 52285.0,
+"y": 25037.18,
+"z": 3940.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge146",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 54100.0,
+"y": 25425.0,
+"z": 3540.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge147",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 54100.0,
+"y": 25545.0,
+"z": 3540.0,
+"info": "Tags: Storage, Tier1, E2",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge148",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": 315.0,
+"z": 4236.514,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge149",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": 185.0,
+"z": 4236.514,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge14_5808",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33979.62,
+"y": -28400.086,
+"z": 5900.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": 89.99991
+},
+{
+"name": "Locker_LeftHinge150",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": 44.999966,
+"z": 4236.514,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge151",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": -105.0,
+"z": 4236.514,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge152_1285",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33147.74,
+"y": 11460.0,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge153",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": 2145.0,
+"z": 4191.191,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge154",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": 2005.0,
+"z": 4191.191,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge155",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 50897.5,
+"y": 1855.0,
+"z": 4191.191,
+"info": "Tags: Storage, Tier1, TunnelRoomEast",
+"yaw": -9.1552734e-05
+},
+{
+"name": "Locker_LeftHinge156_1308",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33094.617,
+"y": 9642.224,
+"z": 3150.237,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99962
+},
+{
+"name": "Locker_LeftHinge157",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33195.785,
+"y": 9643.006,
+"z": 3150.237,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99962
+},
+{
+"name": "Locker_LeftHinge158",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32910.89,
+"y": 9644.336,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 90.00024
+},
+{
+"name": "Locker_LeftHinge159",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4984.7744,
+"y": -40922.242,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 0.0003767013
+},
+{
+"name": "Locker_LeftHinge15_6010",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -3896.765,
+"y": -41038.156,
+"z": 149.99997,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge160",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -37556.004,
+"y": -2390.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge161",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -37236.95,
+"y": -2390.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge162",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -42234.43,
+"y": -27824.307,
+"z": 4699.8203,
+"info": "Tags: Storage, Tier1, PowerRelay",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge163",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -42134.43,
+"y": -27824.307,
+"z": 4699.8203,
+"info": "Tags: Storage, Tier1, PowerRelay",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge164",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -42034.43,
+"y": -27824.307,
+"z": 4699.8203,
+"info": "Tags: Storage, Tier1, PowerRelay",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge165",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -41934.43,
+"y": -27824.307,
+"z": 4699.8203,
+"info": "Tags: Storage, Tier1, PowerRelay",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge166",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35480.0,
+"y": -14809.999,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge167",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35610.0,
+"y": -14809.999,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge168",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35740.0,
+"y": -14809.999,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge169",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35870.0,
+"y": -14809.999,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge16_6033",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -3896.765,
+"y": -40938.156,
+"z": 149.99997,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge170",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 36000.0,
+"y": -14809.999,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge171",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 36130.0,
+"y": -14809.999,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge172",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 31870.0,
+"y": -14189.996,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge173",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 31999.998,
+"y": -14189.998,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge174",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32130.0,
+"y": -14189.997,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge175",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32260.0,
+"y": -14189.997,
+"z": 7700.0,
+"info": "Tags: Storage, Tier1, VistaBunker",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge176",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 6755.0005,
+"y": 12183.734,
+"z": 200.0,
+"info": "Tags: Storage, Tier1, S1V1",
+"yaw": 179.99986
+},
+{
+"name": "Locker_LeftHinge177",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 6754.9956,
+"y": 12088.586,
+"z": 200.0,
+"info": "Tags: Storage, Tier1, S1V1",
+"yaw": 179.99986
+},
+{
+"name": "Locker_LeftHinge178",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 6755.0005,
+"y": 12282.352,
+"z": 200.0,
+"info": "Tags: Storage, Tier1, S1V1",
+"yaw": 179.99986
+},
+{
+"name": "Locker_LeftHinge179",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -14835.179,
+"y": -25910.0,
+"z": 1500.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge17_1174",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32690.785,
+"y": 9644.335,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 90.00024
+},
+{
+"name": "Locker_LeftHinge18",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32328.064,
+"y": -27549.27,
+"z": 5400.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge180",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -14703.703,
+"y": -25910.0,
+"z": 1500.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge181",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -14561.349,
+"y": -25910.0,
+"z": 1500.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge182",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -13949.998,
+"y": -25654.502,
+"z": 1100.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 0.00060799986
+},
+{
+"name": "Locker_LeftHinge183",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31490.0,
+"y": 10208.539,
+"z": 100.0,
+"info": "Tags: Storage, Tier1, W2V1",
+"yaw": 179.99994
+},
+{
+"name": "Locker_LeftHinge184",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31490.0,
+"y": 9866.288,
+"z": 100.0,
+"info": "Tags: Storage, Tier1, W2V1",
+"yaw": 179.99994
+},
+{
+"name": "Locker_LeftHinge185",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31490.0,
+"y": 9978.111,
+"z": 100.0,
+"info": "Tags: Storage, Tier1, W2V1",
+"yaw": 179.99994
+},
+{
+"name": "Locker_LeftHinge186",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31490.0,
+"y": 10093.915,
+"z": 100.0,
+"info": "Tags: Storage, Tier1, W2V1",
+"yaw": 179.99994
+},
+{
+"name": "Locker_LeftHinge187",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -32111.754,
+"y": -25490.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, W3V1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge188",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -32261.746,
+"y": -25490.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, W3V1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge189",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31828.176,
+"y": -25490.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, W3V1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge19",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4895.0,
+"y": -41818.215,
+"z": 1300.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge2",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -12755.0,
+"y": -4662.7803,
+"z": 347.95068,
+"info": "Tags: Storage, Tier1, W1V1"
+},
+{
+"name": "Locker_LeftHinge20",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4895.0,
+"y": -41922.773,
+"z": 1300.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge21",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4895.0,
+"y": -41609.734,
+"z": 1300.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge22",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4895.0,
+"y": -41711.02,
+"z": 1300.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge23",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4895.0,
+"y": -41508.305,
+"z": 1300.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge24",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4895.0,
+"y": -41402.344,
+"z": 1300.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge25",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4984.3774,
+"y": -41191.19,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": -0.00045776367
+},
+{
+"name": "Locker_LeftHinge26_6276",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4615.024,
+"y": -41240.863,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge27_6299",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -6640.0,
+"y": -41189.51,
+"z": 1700.0,
+"info": "Tags: Storage, Tier1, N1V1"
+},
+{
+"name": "Locker_LeftHinge28_6322",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -6640.0,
+"y": -41389.105,
+"z": 1700.0,
+"info": "Tags: Storage, Tier1, N1V1"
+},
+{
+"name": "Locker_LeftHinge29_7054",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 36142.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge3",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -12755.0,
+"y": -4803.773,
+"z": 347.95068,
+"info": "Tags: Storage, Tier1, W1V1"
+},
+{
+"name": "Locker_LeftHinge30_7077",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35276.0,
+"y": 26220.0,
+"z": 348.55466,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge31_7958",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -37343.758,
+"y": -2390.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge32_4001",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -6640.0,
+"y": -41288.875,
+"z": 1700.0,
+"info": "Tags: Storage, Tier1, N1V1"
+},
+{
+"name": "Locker_LeftHinge33_4024",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -6640.0,
+"y": -41686.14,
+"z": 1700.0,
+"info": "Tags: Storage, Tier1, N1V1"
+},
+{
+"name": "Locker_LeftHinge34",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33267.027,
+"y": 10642.459,
+"z": 2750.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge35",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33365.113,
+"y": 11460.0,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge36",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33255.33,
+"y": 11460.0,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge37_5853",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 31970.943,
+"y": -27549.273,
+"z": 5400.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge38_5876",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32121.17,
+"y": -27549.273,
+"z": 5400.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge39_5899",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 32481.514,
+"y": -27549.273,
+"z": 5400.0,
+"info": "Tags: Storage, Tier1, HotelV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge4",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -31966.107,
+"y": -25490.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, W3V1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge40_6389",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -6640.0,
+"y": -41592.31,
+"z": 1700.0,
+"info": "Tags: Storage, Tier1, N1V1"
+},
+{
+"name": "Locker_LeftHinge41",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 33042.09,
+"y": 11460.0,
+"z": 3950.0,
+"info": "Tags: Storage, Tier1, E1v1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge42_6412",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4984.774,
+"y": -41056.758,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 0.0003767013
+},
+{
+"name": "Locker_LeftHinge43_6435",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4983.995,
+"y": -39691.723,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": -89.99984
+},
+{
+"name": "Locker_LeftHinge44_6458",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4627.8857,
+"y": -39691.72,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": -89.99984
+},
+{
+"name": "Locker_LeftHinge45_7981",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -37450.26,
+"y": -2390.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge46",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -1594.7875,
+"y": 24163.508,
+"z": 125.73584,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 179.99988
+},
+{
+"name": "Locker_LeftHinge47",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40370.62,
+"y": -6983.389,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": 89.99982
+},
+{
+"name": "Locker_LeftHinge48",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40165.367,
+"y": -5890.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge49",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40265.367,
+"y": -5890.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge5",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -15175.684,
+"y": -26243.035,
+"z": 1100.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 0.00060799986
+},
+{
+"name": "Locker_LeftHinge50",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40365.367,
+"y": -5890.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge51",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40465.367,
+"y": -5890.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge52",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40565.367,
+"y": -5890.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge53",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -39910.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge54",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2845.9219,
+"y": 23605.0,
+"z": 125.6225,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge55",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2958.2756,
+"y": 23605.0,
+"z": 125.6225,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge56",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2944.8474,
+"y": 20745.0,
+"z": 125.874725,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge57",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2844.8474,
+"y": 20745.0,
+"z": 125.874725,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge58",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2701.5127,
+"y": 20745.0,
+"z": 125.874725,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge59",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2224.3386,
+"y": 20745.0,
+"z": 125.874725,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge6",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -13949.996,
+"y": -25835.545,
+"z": 1100.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 0.00060799986
+},
+{
+"name": "Locker_LeftHinge60",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2124.3386,
+"y": 20745.0,
+"z": 125.874725,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge61",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2746.3833,
+"y": 23605.0,
+"z": 125.6225,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge62",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -38490.0,
+"y": -3472.4917,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge63",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -38490.0,
+"y": -3349.999,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge64",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -38490.0,
+"y": -3243.8677,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge65",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -38490.0,
+"y": -3577.815,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabOutBuildingsV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge66",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18606.31,
+"y": -10843.516,
+"z": 2052.101,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge67",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18606.31,
+"y": -10727.235,
+"z": 2052.101,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge68",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18606.027,
+"y": -10609.252,
+"z": 2052.101,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge69",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18605.176,
+"y": -10492.972,
+"z": 2052.101,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge7",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -13950.001,
+"y": -25744.904,
+"z": 1100.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 0.00060799986
+},
+{
+"name": "Locker_LeftHinge70",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18605.176,
+"y": -10366.873,
+"z": 2052.101,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge71",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18605.176,
+"y": -10244.941,
+"z": 2052.101,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Locker_LeftHinge72",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17606.492,
+"y": -10623.22,
+"z": 1551.7123,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.9999
+},
+{
+"name": "Locker_LeftHinge73",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17604.082,
+"y": -10736.246,
+"z": 1551.7858,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.9999
+},
+{
+"name": "Locker_LeftHinge74",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17603.9,
+"y": -10846.917,
+"z": 1551.7858,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": -179.9999
+},
+{
+"name": "Locker_LeftHinge75",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17604.082,
+"y": -10958.954,
+"z": 1553.2217,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 179.9999
+},
+{
+"name": "Locker_LeftHinge76",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18083.508,
+"y": -8055.3525,
+"z": 1550.0,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge77",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18083.51,
+"y": -7941.9897,
+"z": 1550.0,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge78",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 18083.508,
+"y": -7830.157,
+"z": 1550.0,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 179.99976
+},
+{
+"name": "Locker_LeftHinge79",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17590.29,
+"y": -8357.835,
+"z": 1550.0,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge8",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -14972.084,
+"y": -25910.0,
+"z": 1500.0,
+"info": "Tags: Storage, Tier1, NW1V1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge80",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17705.414,
+"y": -8357.835,
+"z": 1550.0,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge81",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17818.777,
+"y": -8357.835,
+"z": 1550.0,
+"info": "Tags: Storage, Tier1, E1BunkerV1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge82",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2644.0684,
+"y": 23605.0,
+"z": 125.6225,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge83",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2539.0583,
+"y": 23605.0,
+"z": 125.6225,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge84",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -2432.8206,
+"y": 23605.0,
+"z": 125.6225,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": -89.99999
+},
+{
+"name": "Locker_LeftHinge85",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -1594.7875,
+"y": 24044.059,
+"z": 125.73584,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 179.99988
+},
+{
+"name": "Locker_LeftHinge86",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -1594.7863,
+"y": 23929.213,
+"z": 125.73584,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 179.99988
+},
+{
+"name": "Locker_LeftHinge87",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -1594.7877,
+"y": 23794.348,
+"z": 125.73584,
+"info": "Tags: Storage, Tier1, AirportV1",
+"yaw": 179.99988
+},
+{
+"name": "Locker_LeftHinge88",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35376.0,
+"y": 26220.0,
+"z": 348.55466,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge89",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35476.0,
+"y": 26220.0,
+"z": 348.55466,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge9",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -4615.0234,
+"y": -41106.348,
+"z": 900.0,
+"info": "Tags: Storage, Tier1, N1V1",
+"yaw": 179.99995
+},
+{
+"name": "Locker_LeftHinge90",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35576.0,
+"y": 26220.0,
+"z": 348.55466,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": 89.99994
+},
+{
+"name": "Locker_LeftHinge91",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 36042.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge92",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35942.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge93",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35842.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge94",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35642.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge95",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35542.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge96",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35442.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge97",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 35342.0,
+"y": 28305.0,
+"z": 348.55484,
+"info": "Tags: Storage, Tier1, SE1v1",
+"yaw": -90.00005
+},
+{
+"name": "Locker_LeftHinge98",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40010.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Locker_LeftHinge99",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -40110.0,
+"y": -7115.0,
+"z": 3200.0,
+"info": "Tags: Storage, Tier1, LabV1",
+"yaw": -90.000114
+},
+{
+"name": "Storage_Locker_LeftHinge",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16794.113,
+"y": 3161.4893,
+"z": 500.0,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -0.0002746582
+},
+{
+"name": "Storage_Locker_LeftHinge10",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16654.23,
+"y": 2255.3086,
+"z": -2.839355,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -89.99988
+},
+{
+"name": "Storage_Locker_LeftHinge11_2312",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -16415.701,
+"y": -13245.263,
+"z": 1008.0097,
+"info": "Tags: Storage, Tier1, RedDoor",
+"yaw": -179.99992
+},
+{
+"name": "Storage_Locker_LeftHinge12",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -16415.701,
+"y": -13119.454,
+"z": 1008.0097,
+"info": "Tags: RedDoor",
+"yaw": -179.99992
+},
+{
+"name": "Storage_Locker_LeftHinge13",
+"class": "Storage_Locker_LeftHinge_C",
+"x": -16415.701,
+"y": -12993.426,
+"z": 1008.0097,
+"info": "Tags: RedDoor",
+"yaw": -179.99992
+},
+{
+"name": "Storage_Locker_LeftHinge2",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16792.768,
+"y": 2635.3281,
+"z": 500.0,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -0.00021362303
+},
+{
+"name": "Storage_Locker_LeftHinge3",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17604.873,
+"y": 2496.6184,
+"z": 500.0,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Storage_Locker_LeftHinge4",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17604.873,
+"y": 2633.3445,
+"z": 500.0,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Storage_Locker_LeftHinge5",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 17604.873,
+"y": 2365.7185,
+"z": 500.0,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -179.99995
+},
+{
+"name": "Storage_Locker_LeftHinge6",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16122.159,
+"y": 2255.3088,
+"z": -2.839355,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -89.99988
+},
+{
+"name": "Storage_Locker_LeftHinge7",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16246.112,
+"y": 2255.3083,
+"z": -2.839355,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -89.99988
+},
+{
+"name": "Storage_Locker_LeftHinge8",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16377.476,
+"y": 2255.3083,
+"z": -2.839355,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -89.99988
+},
+{
+"name": "Storage_Locker_LeftHinge9",
+"class": "Storage_Locker_LeftHinge_C",
+"x": 16518.09,
+"y": 2255.3083,
+"z": -2.839355,
+"info": "Tags: Storage, Tier1, E2BunkerV1",
+"yaw": -89.99988
+}
+]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<path fill="#7d766e" fill-rule="evenodd" stroke="#232528" stroke-width="6" stroke-linejoin="round" d="M201.0 16.0 L311.0 16.0 L314.2 17.1 L315.9 20.0 L316.0 491.0 L314.9 494.2 L312.0 495.9 L201.0 496.0 L197.8 494.9 L196.1 492.0 L196.0 21.0 L197.5 17.5Z"/>
+<path fill="#8f8a83" fill-rule="evenodd" stroke="#232528" stroke-width="4" stroke-linejoin="round" d="M206.0 26.0 L206.0 486.0 L305.0 486.0 L305.0 26.0Z"/>
+<path fill="#c9ccce" fill-rule="evenodd" stroke="#232528" stroke-width="3" stroke-linejoin="round" d="M261.0 31.0 L261.0 57.0 L274.0 69.0 L300.0 69.0 L300.0 31.0ZM292.0 61.0 L277.0 61.0 L269.0 54.0 L269.0 39.0 L292.0 39.0Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M227.0 92.0 L287.3 92.0 L288.9 92.7 L289.8 93.9 L290.0 99.3 L288.9 101.3 L287.0 102.0 L226.7 102.0 L225.1 101.3 L224.2 100.1 L224.0 95.0 L224.9 92.9Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M227.0 109.0 L287.3 109.0 L288.9 109.7 L289.8 110.9 L290.0 116.3 L288.9 118.3 L287.0 119.0 L226.7 119.0 L225.1 118.3 L224.2 117.1 L224.0 112.0 L224.9 109.9Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M227.0 126.0 L287.3 126.0 L288.9 126.7 L289.8 127.9 L290.0 133.3 L288.9 135.3 L287.0 136.0 L226.7 136.0 L225.1 135.3 L224.2 134.1 L224.0 129.0 L224.9 126.9Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M227.0 143.0 L287.3 143.0 L288.9 143.7 L289.8 144.9 L290.0 150.3 L288.9 152.3 L287.0 153.0 L226.7 153.0 L225.1 152.3 L224.2 151.1 L224.0 146.0 L224.9 143.9Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M223.0 436.0 L287.3 436.0 L288.9 436.7 L289.8 437.9 L290.0 443.3 L289.1 445.1 L287.0 446.0 L222.7 446.0 L221.1 445.3 L220.2 444.1 L220.0 439.0 L220.9 436.9Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M223.0 453.0 L287.3 453.0 L288.9 453.7 L289.8 454.9 L290.0 460.3 L289.1 462.1 L287.0 463.0 L222.7 463.0 L221.1 462.3 L220.2 461.1 L220.0 456.0 L220.9 453.9Z"/>
+<path fill="#3a3b3d" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M223.0 470.0 L287.3 470.0 L288.9 470.7 L289.8 471.9 L290.0 477.3 L289.1 479.1 L287.0 480.0 L222.7 480.0 L221.1 479.3 L220.2 478.1 L220.0 473.0 L220.9 470.9Z"/>
+<path fill="#c2c5c8" fill-rule="evenodd" stroke="#232528" stroke-width="4" stroke-linejoin="round" d="M296.0 227.0 L253.0 227.0 L253.0 267.0 L261.0 275.0 L296.0 275.0Z"/>
+<path fill="#4a4d51" fill-rule="evenodd" stroke="#232528" stroke-width="2" stroke-linejoin="round" d="M260.0 256.0 L286.3 256.0 L287.0 256.9 L287.0 264.3 L286.0 265.0 L259.7 265.0 L259.0 264.1 L259.0 257.0Z"/>
+<path fill="#c9ccce" fill-rule="evenodd" stroke="#232528" stroke-width="3" stroke-linejoin="round" d="M206.7 42.5 L212.6 42.1 L214.0 43.8 L214.0 74.2 L213.4 75.4 L212.2 76.0 L207.4 75.9 L206.0 74.2 L206.0 43.8Z"/>
+<path fill="#c9ccce" fill-rule="evenodd" stroke="#232528" stroke-width="3" stroke-linejoin="round" d="M206.7 238.5 L212.6 238.1 L214.0 239.6 L214.0 264.2 L212.4 266.0 L207.6 266.0 L206.0 264.4 L206.0 239.8Z"/>
+<path fill="#c9ccce" fill-rule="evenodd" stroke="#232528" stroke-width="3" stroke-linejoin="round" d="M208.0 440.0 L212.6 440.1 L214.0 441.8 L214.0 468.2 L213.4 469.4 L212.2 470.0 L207.4 469.9 L206.0 468.2 L206.0 441.8 L206.6 440.6Z"/>
+
+</svg>

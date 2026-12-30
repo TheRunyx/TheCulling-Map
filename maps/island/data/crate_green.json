@@ -1,0 +1,2351 @@
+[
+{
+"name": "CrateSpawner_Exterior42",
+"class": "CrateSpawner_Exterior_C",
+"x": 33480.0,
+"y": 2560.0,
+"z": 4236.362,
+"yaw": 90.00001,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior10",
+"class": "CrateSpawner_Exterior_C",
+"x": -6791.6387,
+"y": -28772.723,
+"z": 59.057617,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior11",
+"class": "CrateSpawner_Exterior_C",
+"x": -948.7657,
+"y": -38168.227,
+"z": 46.402283,
+"yaw": 165.30234,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior12",
+"class": "CrateSpawner_Exterior_C",
+"x": 5467.7812,
+"y": -39136.133,
+"z": 41.562115,
+"yaw": -129.98366,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior13",
+"class": "CrateSpawner_Exterior_C",
+"x": 15728.716,
+"y": -38562.145,
+"z": 1917.6227,
+"yaw": 70.7435,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior14",
+"class": "CrateSpawner_Exterior_C",
+"x": 21391.947,
+"y": -36330.746,
+"z": 3193.3164,
+"yaw": 164.66425,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior15",
+"class": "CrateSpawner_Exterior_C",
+"x": 12536.667,
+"y": -35240.027,
+"z": 4090.5256,
+"yaw": 67.761986,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior16",
+"class": "CrateSpawner_Exterior_C",
+"x": 13255.328,
+"y": -16110.939,
+"z": 505.86584,
+"yaw": 22.763988,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior17",
+"class": "CrateSpawner_Exterior_C",
+"x": 120.46405,
+"y": -17488.828,
+"z": 338.54907,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior18",
+"class": "CrateSpawner_Exterior_C",
+"x": -16973.746,
+"y": -12054.064,
+"z": 2918.3296,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior19",
+"class": "CrateSpawner_Exterior_C",
+"x": -23124.006,
+"y": 2362.0005,
+"z": 3225.0713,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior2",
+"class": "CrateSpawner_Exterior_C",
+"x": -37464.184,
+"y": -34618.996,
+"z": 4791.475,
+"yaw": 136.65457,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior20",
+"class": "CrateSpawner_Exterior_C",
+"x": -20125.484,
+"y": 15030.547,
+"z": 1316.0217,
+"yaw": 156.2491,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior21",
+"class": "CrateSpawner_Exterior_C",
+"x": -16094.686,
+"y": 20667.469,
+"z": 61.62036,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior22",
+"class": "CrateSpawner_Exterior_C",
+"x": -2960.0742,
+"y": 24515.873,
+"z": 1739.6794,
+"yaw": -86.38867,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior23",
+"class": "CrateSpawner_Exterior_C",
+"x": 3149.7737,
+"y": 16739.479,
+"z": 957.8337,
+"yaw": -86.38831,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior24",
+"class": "CrateSpawner_Exterior_C",
+"x": 15357.783,
+"y": 10303.125,
+"z": 2450.9639,
+"yaw": 116.202385,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior25",
+"class": "CrateSpawner_Exterior_C",
+"x": 17718.914,
+"y": 8006.9604,
+"z": 251.01515,
+"yaw": -78.12016,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior26",
+"class": "CrateSpawner_Exterior_C",
+"x": 16984.504,
+"y": 3420.048,
+"z": 1181.6818,
+"yaw": -86.38867,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior27",
+"class": "CrateSpawner_Exterior_C",
+"x": 27104.658,
+"y": 7072.299,
+"z": 1507.6494,
+"yaw": -86.38867,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior28",
+"class": "CrateSpawner_Exterior_C",
+"x": 22577.865,
+"y": 14560.119,
+"z": 411.1824,
+"yaw": -51.919632,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior29",
+"class": "CrateSpawner_Exterior_C",
+"x": 41085.54,
+"y": 41409.492,
+"z": 54.260605,
+"yaw": -109.88223,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior30",
+"class": "CrateSpawner_Exterior_C",
+"x": 42722.73,
+"y": 33677.203,
+"z": 2102.2935,
+"yaw": 104.684525,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior31",
+"class": "CrateSpawner_Exterior_C",
+"x": 45259.293,
+"y": 30812.766,
+"z": 2553.9321,
+"yaw": 139.48228,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior32",
+"class": "CrateSpawner_Exterior_C",
+"x": 12599.94,
+"y": 8122.963,
+"z": 47.420044,
+"yaw": 101.87518,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior33",
+"class": "CrateSpawner_Exterior_C",
+"x": -9936.146,
+"y": 10276.436,
+"z": 390.9751,
+"yaw": 165.85367,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior34",
+"class": "CrateSpawner_Exterior_C",
+"x": -18839.398,
+"y": 17205.87,
+"z": 86.543625,
+"yaw": -58.606857,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior35",
+"class": "CrateSpawner_Exterior_C",
+"x": -35655.113,
+"y": 14890.311,
+"z": 441.38675,
+"yaw": -152.0408,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior36",
+"class": "CrateSpawner_Exterior_C",
+"x": -39740.0,
+"y": 21015.0,
+"z": 2420.0,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior37",
+"class": "CrateSpawner_Exterior_C",
+"x": -38560.0,
+"y": 30875.0,
+"z": 145.0,
+"yaw": -84.99993,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior39",
+"class": "CrateSpawner_Exterior_C",
+"x": -1591.4076,
+"y": -39218.95,
+"z": 208.17941,
+"yaw": -96.250275,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior40",
+"class": "CrateSpawner_Exterior_C",
+"x": -48745.0,
+"y": 23635.0,
+"z": 2350.0,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior41",
+"class": "CrateSpawner_Exterior_C",
+"x": 26184.469,
+"y": 36834.113,
+"z": 650.0,
+"yaw": 124.99992,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior5",
+"class": "CrateSpawner_Exterior_C",
+"x": -16298.565,
+"y": -42356.637,
+"z": 3152.5403,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior6",
+"class": "CrateSpawner_Exterior_C",
+"x": -28932.873,
+"y": -43128.69,
+"z": 4634.909,
+"yaw": -11.47615,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior9",
+"class": "CrateSpawner_Exterior_C",
+"x": -28889.863,
+"y": -33183.016,
+"z": 2927.845,
+"yaw": 0.22366716,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_10",
+"class": "CrateSpawner_Exterior_C",
+"x": -30647.564,
+"y": -20017.82,
+"z": 2234.1956,
+"yaw": 0.0,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_11",
+"class": "CrateSpawner_Exterior_C",
+"x": -28512.666,
+"y": -26618.797,
+"z": 3061.5986,
+"yaw": -129.64813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_12",
+"class": "CrateSpawner_Exterior_C",
+"x": -19487.871,
+"y": -30414.291,
+"z": 1990.0502,
+"yaw": 29.599108,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_13",
+"class": "CrateSpawner_Exterior_C",
+"x": 41475.0,
+"y": 32145.0,
+"z": 226.1733,
+"yaw": -172.03813,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_14",
+"class": "CrateSpawner_Exterior_C",
+"x": -4979.593,
+"y": -32916.39,
+"z": 46.62298,
+"yaw": 179.89583,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_15",
+"class": "CrateSpawner_Exterior_C",
+"x": -1741.7778,
+"y": -29507.281,
+"z": 193.5568,
+"yaw": 0.0,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_16",
+"class": "CrateSpawner_Exterior_C",
+"x": 3779.7837,
+"y": -30692.592,
+"z": 1095.4832,
+"yaw": 44.99984,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_17",
+"class": "CrateSpawner_Exterior_C",
+"x": 8542.576,
+"y": -28243.549,
+"z": 1463.1877,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_18",
+"class": "CrateSpawner_Exterior_C",
+"x": 25172.762,
+"y": -19094.02,
+"z": 4364.2217,
+"yaw": -44.999996,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_2",
+"class": "CrateSpawner_Exterior_C",
+"x": 30286.947,
+"y": 1660.5591,
+"z": 4170.0,
+"yaw": -44.999996,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_20",
+"class": "CrateSpawner_Exterior_C",
+"x": 21001.588,
+"y": -7161.0117,
+"z": 4820.5806,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_21",
+"class": "CrateSpawner_Exterior_C",
+"x": -41713.035,
+"y": 17855.428,
+"z": 301.7677,
+"yaw": -32.673748,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_22",
+"class": "CrateSpawner_Exterior_C",
+"x": 46152.57,
+"y": 35946.555,
+"z": 89.10443,
+"yaw": -72.20495,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_23",
+"class": "CrateSpawner_Exterior_C",
+"x": -35527.676,
+"y": 26652.041,
+"z": 587.90753,
+"yaw": 123.63655,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_24",
+"class": "CrateSpawner_Exterior_C",
+"x": 9204.309,
+"y": -33810.867,
+"z": 1845.782,
+"yaw": 106.94078,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_26",
+"class": "CrateSpawner_Exterior_C",
+"x": 17495.049,
+"y": -19624.586,
+"z": 1663.5367,
+"yaw": 87.59367,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_27",
+"class": "CrateSpawner_Exterior_C",
+"x": -20000.0,
+"y": 41144.36,
+"z": 64.98314,
+"yaw": 179.99995,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_28",
+"class": "CrateSpawner_Exterior_C",
+"x": 7474.333,
+"y": -1680.8838,
+"z": 31.451477,
+"yaw": -179.9999,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_3",
+"class": "CrateSpawner_Exterior_C",
+"x": -29761.023,
+"y": 34792.066,
+"z": -0.2526245,
+"yaw": -7.4764175,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_30",
+"class": "CrateSpawner_Exterior_C",
+"x": 14958.871,
+"y": -5901.622,
+"z": 694.8806,
+"yaw": 173.70224,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_31",
+"class": "CrateSpawner_Exterior_C",
+"x": 14913.966,
+"y": -5187.3716,
+"z": 709.09064,
+"yaw": -108.64567,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_32",
+"class": "CrateSpawner_Exterior_C",
+"x": 53521.207,
+"y": 22481.07,
+"z": 3222.3406,
+"yaw": -135.0,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_33",
+"class": "CrateSpawner_Exterior_C",
+"x": 14780.883,
+"y": 15574.113,
+"z": 2210.0757,
+"yaw": -178.56635,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_4",
+"class": "CrateSpawner_Exterior_C",
+"x": 426.26794,
+"y": 39094.973,
+"z": 112.01053,
+"yaw": -78.48614,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_5",
+"class": "CrateSpawner_Exterior_C",
+"x": -18126.572,
+"y": 25780.525,
+"z": 113.50139,
+"yaw": 44.99984,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_6",
+"class": "CrateSpawner_Exterior_C",
+"x": -15863.694,
+"y": 16204.696,
+"z": 32.0,
+"yaw": 134.89641,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_7",
+"class": "CrateSpawner_Exterior_C",
+"x": -39466.523,
+"y": 5593.991,
+"z": 288.4643,
+"yaw": -0.17471309,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_8",
+"class": "CrateSpawner_Exterior_C",
+"x": -21106.227,
+"y": 10203.065,
+"z": 140.05989,
+"yaw": 27.79533,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Exterior_C_9",
+"class": "CrateSpawner_Exterior_C",
+"x": -34475.266,
+"y": 752.0786,
+"z": 3163.2927,
+"yaw": -134.99998,
+"info": "Green Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (18.5 % if only exterior spawners count)",
+"lightning": "9.4 % (18.5 % if only exterior spawners count)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_170",
+"class": "CrateSpawner_Bunkers_C",
+"x": -2604.1,
+"y": 23985.1,
+"z": 125.8,
+"yaw": 33.3,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_171",
+"class": "CrateSpawner_Bunkers_C",
+"x": -4171.3,
+"y": 23578.2,
+"z": 925.8,
+"yaw": -85.0,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_173",
+"class": "CrateSpawner_Bunkers_C",
+"x": -3282.0,
+"y": 24547.6,
+"z": 525.8,
+"yaw": -40.0,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_174",
+"class": "CrateSpawner_Bunkers_C",
+"x": -4363.1,
+"y": 21551.3,
+"z": 125.9,
+"yaw": -20.0,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_177",
+"class": "CrateSpawner_Bunkers_C",
+"x": -2950.5,
+"y": 23946.5,
+"z": 925.8,
+"yaw": 145.5,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_178",
+"class": "CrateSpawner_Bunkers_C",
+"x": -1725.0,
+"y": 23735.0,
+"z": 525.8,
+"yaw": 135.0,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_179",
+"class": "CrateSpawner_Bunkers_C",
+"x": -3723.9,
+"y": 23855.2,
+"z": 125.8,
+"yaw": 33.3,
+"info": "Green Crate | Tags: BunkerBox AirportV1 | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_190",
+"class": "CrateSpawner_Bunkers_C",
+"x": -2104.3,
+"y": 31054.4,
+"z": 125.5,
+"yaw": -172.2,
+"info": "Green Crate | Tags: BunkerBox AirportOutBuildings | Spawn Chance: {chance} | Level: Dynamic_AirportOutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_191",
+"class": "CrateSpawner_Bunkers_C",
+"x": -1835.0,
+"y": 30244.6,
+"z": 136.8,
+"yaw": -0.6,
+"info": "Green Crate | Tags: BunkerBox AirportOutBuildings | Spawn Chance: {chance} | Level: Dynamic_AirportOutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_192",
+"class": "CrateSpawner_Bunkers_C",
+"x": -2074.2,
+"y": 29831.6,
+"z": 346.2,
+"yaw": -90.2,
+"info": "Green Crate | Tags: BunkerBox AirportOutBuildings | Spawn Chance: {chance} | Level: Dynamic_AirportOutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_43",
+"class": "CrateSpawner_Bunkers_C",
+"x": 31852.7,
+"y": 10502.9,
+"z": 3950.0,
+"yaw": 177.0,
+"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_44",
+"class": "CrateSpawner_Bunkers_C",
+"x": 33902.2,
+"y": 11386.1,
+"z": 3950.0,
+"yaw": -135.6,
+"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_45",
+"class": "CrateSpawner_Bunkers_C",
+"x": 33894.0,
+"y": 11379.5,
+"z": 3550.0,
+"yaw": -145.6,
+"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_46",
+"class": "CrateSpawner_Bunkers_C",
+"x": 33889.6,
+"y": 9643.1,
+"z": 3150.0,
+"yaw": 177.0,
+"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_47",
+"class": "CrateSpawner_Bunkers_C",
+"x": 32136.8,
+"y": 11423.0,
+"z": 2750.0,
+"yaw": -3.0,
+"info": "Green Crate | Tags: BunkerBox E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers76",
+"class": "CrateSpawner_Bunkers_C",
+"x": 33555.5,
+"y": 10013.8,
+"z": 4335.5,
+"yaw": 134.4,
+"info": "Green Crate | Tags: E1V1 | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_32",
+"class": "CrateSpawner_Bunkers_C",
+"x": 16783.8,
+"y": -8301.6,
+"z": 1550.0,
+"yaw": 45.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_36",
+"class": "CrateSpawner_Bunkers_C",
+"x": 17512.6,
+"y": -6861.1,
+"z": 1050.0,
+"yaw": -92.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_37",
+"class": "CrateSpawner_Bunkers_C",
+"x": 16954.5,
+"y": -6633.7,
+"z": 1050.0,
+"yaw": -50.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_38",
+"class": "CrateSpawner_Bunkers_C",
+"x": 18024.6,
+"y": -8353.3,
+"z": 1050.0,
+"yaw": 135.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_39",
+"class": "CrateSpawner_Bunkers_C",
+"x": 16913.3,
+"y": -11859.0,
+"z": 2050.0,
+"yaw": 90.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_40",
+"class": "CrateSpawner_Bunkers_C",
+"x": 17045.3,
+"y": -9659.4,
+"z": 2050.0,
+"yaw": -90.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_41",
+"class": "CrateSpawner_Bunkers_C",
+"x": 18604.5,
+"y": -10115.6,
+"z": 2050.0,
+"yaw": -135.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_42",
+"class": "CrateSpawner_Bunkers_C",
+"x": 17299.4,
+"y": -11787.4,
+"z": 2050.0,
+"yaw": 45.0,
+"info": "Green Crate | Tags: BunkerBox E1BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers14",
+"class": "CrateSpawner_Bunkers_C",
+"x": 52416.8,
+"y": 25691.2,
+"z": 4300.0,
+"yaw": -16.9,
+"info": "Green Crate | Tags: BunkerBox E2 | Spawn Chance: {chance} | Level: Dynamic_E2",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers68",
+"class": "CrateSpawner_Bunkers_C",
+"x": 54029.8,
+"y": 24740.1,
+"z": 3940.0,
+"yaw": 128.1,
+"info": "Green Crate | Tags: BunkerBox E2 | Spawn Chance: {chance} | Level: Dynamic_E2",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers69",
+"class": "CrateSpawner_Bunkers_C",
+"x": 53646.0,
+"y": 26066.6,
+"z": 3540.0,
+"yaw": -136.9,
+"info": "Green Crate | Tags: BunkerBox E2 | Spawn Chance: {chance} | Level: Dynamic_E2",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_15",
+"class": "CrateSpawner_Bunkers_C",
+"x": 17713.9,
+"y": 1478.7,
+"z": 0.8,
+"yaw": 45.0,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_16",
+"class": "CrateSpawner_Bunkers_C",
+"x": 17522.3,
+"y": 1491.5,
+"z": -4.7,
+"yaw": 135.0,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_26",
+"class": "CrateSpawner_Bunkers_C",
+"x": 12860.3,
+"y": 1247.8,
+"z": 1.4,
+"yaw": -44.0,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_27",
+"class": "CrateSpawner_Bunkers_C",
+"x": 13497.6,
+"y": -540.3,
+"z": 0.0,
+"yaw": 137.1,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_28",
+"class": "CrateSpawner_Bunkers_C",
+"x": 16973.4,
+"y": 1405.0,
+"z": 500.0,
+"yaw": 89.6,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_29",
+"class": "CrateSpawner_Bunkers_C",
+"x": 15374.6,
+"y": 2268.3,
+"z": 75.0,
+"yaw": -45.0,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_30",
+"class": "CrateSpawner_Bunkers_C",
+"x": 15273.9,
+"y": 1478.7,
+"z": 74.4,
+"yaw": 45.0,
+"info": "Green Crate | Tags: BunkerBox E2BunkerV1 | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_140",
+"class": "CrateSpawner_Bunkers_C",
+"x": -4586.5,
+"y": -40209.1,
+"z": 2935.8,
+"yaw": -146.4,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_141",
+"class": "CrateSpawner_Bunkers_C",
+"x": -3701.0,
+"y": -41000.0,
+"z": 1700.0,
+"yaw": 0.0,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_142",
+"class": "CrateSpawner_Bunkers_C",
+"x": -5226.0,
+"y": -40915.2,
+"z": 1700.0,
+"yaw": 0.0,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_143",
+"class": "CrateSpawner_Bunkers_C",
+"x": -4826.8,
+"y": -41032.9,
+"z": 150.0,
+"yaw": 76.8,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_144",
+"class": "CrateSpawner_Bunkers_C",
+"x": -4841.7,
+"y": -42036.9,
+"z": 900.0,
+"yaw": 94.0,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_145",
+"class": "CrateSpawner_Bunkers_C",
+"x": -6296.3,
+"y": -40513.7,
+"z": 900.0,
+"yaw": 43.9,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_146",
+"class": "CrateSpawner_Bunkers_C",
+"x": -6285.2,
+"y": -42252.6,
+"z": 905.0,
+"yaw": 65.0,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_147",
+"class": "CrateSpawner_Bunkers_C",
+"x": -6510.2,
+"y": -42074.0,
+"z": 1300.0,
+"yaw": 6.9,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers29",
+"class": "CrateSpawner_Bunkers_C",
+"x": -5381.5,
+"y": -39859.1,
+"z": 2936.1,
+"yaw": -51.4,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers86",
+"class": "CrateSpawner_Bunkers_C",
+"x": -4641.6,
+"y": -41800.9,
+"z": 150.0,
+"yaw": -0.9,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers87",
+"class": "CrateSpawner_Bunkers_C",
+"x": -3909.5,
+"y": -41916.1,
+"z": 150.0,
+"yaw": 177.6,
+"info": "Green Crate | Tags: BunkerBox N1V1 | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_112",
+"class": "CrateSpawner_Bunkers_C",
+"x": -15127.6,
+"y": -26797.4,
+"z": 1100.1,
+"yaw": -42.1,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_113",
+"class": "CrateSpawner_Bunkers_C",
+"x": -15935.0,
+"y": -25415.0,
+"z": 1100.0,
+"yaw": 50.0,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_114",
+"class": "CrateSpawner_Bunkers_C",
+"x": -13966.3,
+"y": -25302.2,
+"z": 1500.0,
+"yaw": 1.1,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_115",
+"class": "CrateSpawner_Bunkers_C",
+"x": -15479.9,
+"y": -27390.1,
+"z": 1100.1,
+"yaw": 120.0,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_116",
+"class": "CrateSpawner_Bunkers_C",
+"x": -14921.2,
+"y": -27371.0,
+"z": 1500.0,
+"yaw": 50.5,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_117",
+"class": "CrateSpawner_Bunkers_C",
+"x": -14135.0,
+"y": -24745.0,
+"z": 1500.0,
+"yaw": -130.0,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers53",
+"class": "CrateSpawner_Bunkers_C",
+"x": -15841.1,
+"y": -24570.6,
+"z": 1900.0,
+"yaw": -42.5,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers54",
+"class": "CrateSpawner_Bunkers_C",
+"x": -14160.4,
+"y": -25932.0,
+"z": 1900.0,
+"yaw": 138.9,
+"info": "Green Crate | Tags: BunkerBox NW1V1 | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_76",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34633.5,
+"y": -24639.3,
+"z": 5900.0,
+"yaw": -137.0,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_77",
+"class": "CrateSpawner_Bunkers_C",
+"x": 31599.8,
+"y": -27410.1,
+"z": 4900.0,
+"yaw": 167.5,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_78",
+"class": "CrateSpawner_Bunkers_C",
+"x": 31161.9,
+"y": -26938.8,
+"z": 5900.0,
+"yaw": -180.0,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_79",
+"class": "CrateSpawner_Bunkers_C",
+"x": 33041.8,
+"y": -25135.2,
+"z": 5400.0,
+"yaw": 1.2,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_80",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34028.8,
+"y": -28230.1,
+"z": 5900.0,
+"yaw": 134.8,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_81",
+"class": "CrateSpawner_Bunkers_C",
+"x": 31286.7,
+"y": -28340.7,
+"z": 5400.0,
+"yaw": 37.7,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_82",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34020.8,
+"y": -28389.4,
+"z": 5400.0,
+"yaw": 131.5,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_83",
+"class": "CrateSpawner_Bunkers_C",
+"x": 32722.1,
+"y": -27444.3,
+"z": 4900.0,
+"yaw": 5.8,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers56",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34044.0,
+"y": -28477.1,
+"z": 6418.5,
+"yaw": 145.5,
+"info": "Green Crate | Tags: BunkerBox HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers55",
+"class": "CrateSpawner_Bunkers_C",
+"x": 31324.9,
+"y": -25163.4,
+"z": 6416.9,
+"yaw": -31.0,
+"info": "Green Crate | Tags: HotelV1 | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_71",
+"class": "CrateSpawner_Bunkers_C",
+"x": 6766.4,
+"y": 11846.5,
+"z": 600.1,
+"yaw": 179.6,
+"info": "Green Crate | Tags: BunkerBox S1V1 | Spawn Chance: {chance} | Level: Dynamic_S1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_72",
+"class": "CrateSpawner_Bunkers_C",
+"x": 5963.4,
+"y": 11849.4,
+"z": 957.6,
+"yaw": -135.4,
+"info": "Green Crate | Tags: BunkerBox S1V1 | Spawn Chance: {chance} | Level: Dynamic_S1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers51",
+"class": "CrateSpawner_Bunkers_C",
+"x": 4800.7,
+"y": 12180.9,
+"z": 609.3,
+"yaw": -90.4,
+"info": "Green Crate | Tags: BunkerBox S1V1 | Spawn Chance: {chance} | Level: Dynamic_S1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_53",
+"class": "CrateSpawner_Bunkers_C",
+"x": 37600.7,
+"y": 28252.3,
+"z": 348.4,
+"yaw": -129.6,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_54",
+"class": "CrateSpawner_Bunkers_C",
+"x": 37491.8,
+"y": 25460.8,
+"z": 1148.6,
+"yaw": 133.1,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_55",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34782.6,
+"y": 25546.3,
+"z": 748.8,
+"yaw": 60.0,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_56",
+"class": "CrateSpawner_Bunkers_C",
+"x": 37620.5,
+"y": 26747.3,
+"z": 748.1,
+"yaw": -137.4,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_57",
+"class": "CrateSpawner_Bunkers_C",
+"x": 37453.5,
+"y": 26469.8,
+"z": 348.8,
+"yaw": 118.6,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_58",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34799.0,
+"y": 26115.6,
+"z": 347.7,
+"yaw": -4.6,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_59",
+"class": "CrateSpawner_Bunkers_C",
+"x": 34812.0,
+"y": 26310.3,
+"z": 348.4,
+"yaw": 61.8,
+"info": "Green Crate | Tags: BunkerBox SE1V1 | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_77",
+"class": "CrateSpawner_Bunkers_C",
+"x": -31989.8,
+"y": 20850.2,
+"z": 3450.0,
+"yaw": -16.5,
+"info": "Green Crate | Tags: BunkerBox SW1V1 | Spawn Chance: {chance} | Level: Dynamic_SW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_79",
+"class": "CrateSpawner_Bunkers_C",
+"x": -32135.7,
+"y": 20596.8,
+"z": 3408.6,
+"yaw": 178.3,
+"info": "Green Crate | Tags: BunkerBox SW1V1 | Spawn Chance: {chance} | Level: Dynamic_SW1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers25_1020",
+"class": "CrateSpawner_Bunkers_C",
+"x": -43655.0,
+"y": 28140.0,
+"z": 590.0,
+"yaw": -175.2,
+"info": "Green Crate | Tags: BunkerBox | Spawn Chance: {chance} | Level: Dynamic_SW3",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers57",
+"class": "CrateSpawner_Bunkers_C",
+"x": -43195.0,
+"y": 27250.0,
+"z": 590.0,
+"yaw": 139.8,
+"info": "Green Crate | Tags: BunkerBox | Spawn Chance: {chance} | Level: Dynamic_SW3",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers59",
+"class": "CrateSpawner_Bunkers_C",
+"x": -47249.2,
+"y": 29580.0,
+"z": 342.1,
+"yaw": 135.0,
+"info": "Green Crate | Tags: BunkerBox | Spawn Chance: {chance} | Level: Dynamic_SW3",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_11",
+"class": "CrateSpawner_Bunkers_C",
+"x": 31584.1,
+"y": -14206.9,
+"z": 7700.0,
+"yaw": -93.6,
+"info": "Green Crate | Tags: BunkerBox VistaBunker | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_12",
+"class": "CrateSpawner_Bunkers_C",
+"x": 27825.7,
+"y": -14761.0,
+"z": 7500.0,
+"yaw": 35.6,
+"info": "Green Crate | Tags: BunkerBox VistaBunker | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_14",
+"class": "CrateSpawner_Bunkers_C",
+"x": 39688.8,
+"y": -15162.6,
+"z": 7683.1,
+"yaw": 34.8,
+"info": "Green Crate | Tags: BunkerBox VistaBunker | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers70",
+"class": "CrateSpawner_Bunkers_C",
+"x": 51496.8,
+"y": -238.9,
+"z": 4240.0,
+"yaw": 73.1,
+"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers73",
+"class": "CrateSpawner_Bunkers_C",
+"x": 48292.1,
+"y": 1152.1,
+"z": 4191.2,
+"yaw": 73.1,
+"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers74",
+"class": "CrateSpawner_Bunkers_C",
+"x": 49944.5,
+"y": 1671.3,
+"z": 4187.8,
+"yaw": -91.9,
+"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "LootContainer_Bunkers75",
+"class": "CrateSpawner_Bunkers_C",
+"x": 55259.7,
+"y": 1309.6,
+"z": 3689.3,
+"yaw": -31.9,
+"info": "Green Crate | Tags: BunkerBox TunnelRoomEast | Spawn Chance: {chance} | Level: Dynamic_TunnelRoomEast",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_83",
+"class": "CrateSpawner_Bunkers_C",
+"x": -11813.6,
+"y": -4982.1,
+"z": 62.4,
+"yaw": 86.7,
+"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_84",
+"class": "CrateSpawner_Bunkers_C",
+"x": -11534.2,
+"y": -3502.3,
+"z": 350.0,
+"yaw": 89.0,
+"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_85",
+"class": "CrateSpawner_Bunkers_C",
+"x": -12770.0,
+"y": -4460.0,
+"z": 750.0,
+"yaw": 43.0,
+"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_86",
+"class": "CrateSpawner_Bunkers_C",
+"x": -11735.0,
+"y": -4120.0,
+"z": 750.0,
+"yaw": -31.3,
+"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_87",
+"class": "CrateSpawner_Bunkers_C",
+"x": -10876.3,
+"y": -3124.1,
+"z": 750.0,
+"yaw": -88.6,
+"info": "Green Crate | Tags: BunkerBox W1V1 | Spawn Chance: {chance} | Level: Dynamic_W1_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_95",
+"class": "CrateSpawner_Bunkers_C",
+"x": -31512.9,
+"y": 10375.7,
+"z": 100.0,
+"yaw": -126.6,
+"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_96",
+"class": "CrateSpawner_Bunkers_C",
+"x": -31550.0,
+"y": 8670.0,
+"z": 500.0,
+"yaw": 129.3,
+"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_97",
+"class": "CrateSpawner_Bunkers_C",
+"x": -31460.0,
+"y": 10470.0,
+"z": 500.0,
+"yaw": -135.8,
+"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_98",
+"class": "CrateSpawner_Bunkers_C",
+"x": -32700.0,
+"y": 8720.0,
+"z": 900.0,
+"yaw": 90.0,
+"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_99",
+"class": "CrateSpawner_Bunkers_C",
+"x": -33219.1,
+"y": 10520.5,
+"z": 498.7,
+"yaw": -23.2,
+"info": "Green Crate | Tags: BunkerBox W2V1 | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "9.4 % (50 % if indoor crates use the 50 % extra-crate chance)"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_104",
+"class": "CrateSpawner_Bunkers_C",
+"x": -31710.8,
+"y": -26105.3,
+"z": 3198.1,
+"yaw": 150.0,
+"info": "Green Crate | Tags: BunkerBox W3V1 | Spawn Chance: {chance} | Level: Dynamic_W3_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_193",
+"class": "CrateSpawner_Bunkers_C",
+"x": -40500.0,
+"y": -7650.0,
+"z": 3600.0,
+"yaw": 130.0,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_194",
+"class": "CrateSpawner_Bunkers_C",
+"x": -41430.0,
+"y": -6370.0,
+"z": 3600.0,
+"yaw": -66.7,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_203",
+"class": "CrateSpawner_Bunkers_C",
+"x": -40180.0,
+"y": -7690.0,
+"z": 3600.0,
+"yaw": 53.4,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_204",
+"class": "CrateSpawner_Bunkers_C",
+"x": -39138.2,
+"y": -5967.3,
+"z": 3200.0,
+"yaw": -121.2,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_205",
+"class": "CrateSpawner_Bunkers_C",
+"x": -41545.5,
+"y": -8083.8,
+"z": 3200.0,
+"yaw": -33.9,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_206",
+"class": "CrateSpawner_Bunkers_C",
+"x": -39130.0,
+"y": -7670.0,
+"z": 3200.0,
+"yaw": -133.6,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_207",
+"class": "CrateSpawner_Bunkers_C",
+"x": -39148.8,
+"y": -7498.9,
+"z": 3200.0,
+"yaw": 128.1,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_208",
+"class": "CrateSpawner_Bunkers_C",
+"x": -41883.4,
+"y": -5325.5,
+"z": 3600.0,
+"yaw": 0.9,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_209",
+"class": "CrateSpawner_Bunkers_C",
+"x": -38920.0,
+"y": -6740.0,
+"z": 3600.0,
+"yaw": -2.4,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_210",
+"class": "CrateSpawner_Bunkers_C",
+"x": -40180.0,
+"y": -7840.0,
+"z": 3600.0,
+"yaw": -86.2,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_223",
+"class": "CrateSpawner_Bunkers_C",
+"x": -39430.0,
+"y": -3720.0,
+"z": 3200.0,
+"yaw": 93.3,
+"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_224",
+"class": "CrateSpawner_Bunkers_C",
+"x": -38480.0,
+"y": -2950.0,
+"z": 3200.0,
+"yaw": -124.9,
+"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_225",
+"class": "CrateSpawner_Bunkers_C",
+"x": -37161.0,
+"y": -2980.5,
+"z": 3200.0,
+"yaw": 125.3,
+"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_227",
+"class": "CrateSpawner_Bunkers_C",
+"x": -37880.0,
+"y": -3640.0,
+"z": 3200.0,
+"yaw": 40.0,
+"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Bunkers_C_228",
+"class": "CrateSpawner_Bunkers_C",
+"x": -39700.0,
+"y": -2950.0,
+"z": 3200.0,
+"yaw": -50.0,
+"info": "Green Crate | Tags: BunkerBox LabOutBuildingsV1 None | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers39",
+"class": "CrateSpawner_Bunkers_C",
+"x": -39844.8,
+"y": -3167.9,
+"z": 3600.0,
+"yaw": -2.4,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers40",
+"class": "CrateSpawner_Bunkers_C",
+"x": -37331.2,
+"y": -3793.8,
+"z": 3600.0,
+"yaw": 117.7,
+"info": "Green Crate | Tags: BunkerBox LabV1 | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers46",
+"class": "CrateSpawner_Bunkers_C",
+"x": -43122.5,
+"y": -28510.4,
+"z": 4700.0,
+"yaw": -0.0,
+"info": "Green Crate | Tags: BunkerBox PowerRelay | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers49",
+"class": "CrateSpawner_Bunkers_C",
+"x": -40832.8,
+"y": -24079.9,
+"z": 4700.0,
+"yaw": -130.0,
+"info": "Green Crate | Tags: BunkerBox PowerRelay | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers50",
+"class": "CrateSpawner_Bunkers_C",
+"x": -43993.6,
+"y": -24060.4,
+"z": 4700.0,
+"yaw": -50.0,
+"info": "Green Crate | Tags: BunkerBox PowerRelay | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"chance": {
+"normal": "6.6 % (50 % if indoor crates use the 50 % extra-crate chance)",
+"lightning": "not used in this mode"
+}
+}
+]

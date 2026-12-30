@@ -1,0 +1,190 @@
+[
+{
+"name": "dumpster10_15427",
+"class": "dumpster_C",
+"x": -6349.8403,
+"y": -12980.7295,
+"z": 2550.0,
+"yaw": -90.00005,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster11_17971",
+"class": "dumpster_C",
+"x": -7296.1777,
+"y": -8534.485,
+"z": 2570.0,
+"yaw": -45.00003,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster12_18317",
+"class": "dumpster_C",
+"x": -7222.543,
+"y": -8829.373,
+"z": 2570.0,
+"yaw": -90.00005,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster13_20357",
+"class": "dumpster_C",
+"x": 5837.188,
+"y": -9103.655,
+"z": 2570.0,
+"yaw": 15.001251,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster14_22495",
+"class": "dumpster_C",
+"x": -5188.4404,
+"y": 8157.917,
+"z": 2570.0,
+"yaw": 134.99997,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster15",
+"class": "dumpster_C",
+"x": -5432.426,
+"y": 8407.164,
+"z": 2570.0,
+"yaw": 144.99994,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster16_27024",
+"class": "dumpster_C",
+"x": -6032.5566,
+"y": 9005.435,
+"z": 2570.0,
+"yaw": 129.99985,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster17_30061",
+"class": "dumpster_C",
+"x": 5998.4434,
+"y": 9423.661,
+"z": 2563.838,
+"yaw": -129.9996,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster18_32584",
+"class": "dumpster_C",
+"x": 6329.6665,
+"y": 9310.369,
+"z": 2647.401,
+"yaw": -50.0001,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster19_36920",
+"class": "dumpster_C",
+"x": 6199.31,
+"y": 1227.1373,
+"z": 2570.0,
+"yaw": -89.99994,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster20_39653",
+"class": "dumpster_C",
+"x": 5450.8496,
+"y": -9118.853,
+"z": 2570.0,
+"yaw": -44.999996,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster21_41175",
+"class": "dumpster_C",
+"x": -8021.4087,
+"y": -5590.577,
+"z": 2570.0,
+"yaw": -139.99998,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster2_2266",
+"class": "dumpster_C",
+"x": 20615.947,
+"y": -2781.4546,
+"z": 2854.3792,
+"yaw": -149.99985,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster3_4047",
+"class": "dumpster_C",
+"x": 22187.543,
+"y": 13022.798,
+"z": 2549.9985,
+"yaw": -55.000046,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster4_5674",
+"class": "dumpster_C",
+"x": 13600.438,
+"y": 22827.646,
+"z": 2808.9075,
+"yaw": 154.99988,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster5_7602",
+"class": "dumpster_C",
+"x": 3590.1917,
+"y": 10326.334,
+"z": 2570.0002,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster6_9719",
+"class": "dumpster_C",
+"x": -3284.674,
+"y": 13394.38,
+"z": 3000.001,
+"yaw": -85.00002,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster7_10884",
+"class": "dumpster_C",
+"x": -7780.933,
+"y": 16097.252,
+"z": 2480.0005,
+"yaw": 105.000916,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster8",
+"class": "dumpster_C",
+"x": -7797.3853,
+"y": 15792.321,
+"z": 2480.0005,
+"yaw": 89.999954,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster9_13478",
+"class": "dumpster_C",
+"x": -22148.97,
+"y": 9634.462,
+"z": 3370.0,
+"yaw": 135.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+},
+{
+"name": "dumpster_93",
+"class": "dumpster_C",
+"x": -12341.172,
+"y": -21318.84,
+"z": 3350.0,
+"yaw": 135.00002,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the dumpster: 50 % per side (left and right) | Level: Containers"
+}
+]

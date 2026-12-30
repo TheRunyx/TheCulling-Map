@@ -1,0 +1,355 @@
+[
+{
+"name": "Hazard_ExplodingBarrel37_328",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 11401.0,
+"y": 536.0,
+"z": 2971.1619,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: CellBlock_E",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel31",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 5185.0,
+"y": -4725.0,
+"z": 2575.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: CellBlock_NE",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel32",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -6225.0,
+"y": -6360.0,
+"z": 2048.0117,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: CellBlock_NW",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel33",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -9770.0,
+"y": -15.0,
+"z": 2970.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: CellBlock_W",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel34",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -4735.041,
+"y": -7865.698,
+"z": 2048.0117,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Jungle2_P",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel28_5",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 7225.0,
+"y": 8038.9673,
+"z": 2649.3916,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel29",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 6985.0,
+"y": 11315.0,
+"z": 2557.3496,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel30",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 990.2588,
+"y": 5875.949,
+"z": 2303.4023,
+"yaw": 0.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel38_355",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 9134.254,
+"y": -113.17957,
+"z": 2570.1897,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel39",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 7342.737,
+"y": -7513.355,
+"z": 2050.3586,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel40",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 5500.0,
+"y": 7850.0,
+"z": 2649.3916,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel41",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -3200.0,
+"y": 7600.0,
+"z": 2499.832,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel42",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -5395.0,
+"y": 8785.0,
+"z": 2569.542,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel43",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -15.0,
+"y": 16715.0,
+"z": 3000.0156,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel44",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -11139.0,
+"y": 19512.0,
+"z": 2440.0862,
+"yaw": 0.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel45",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -21562.1,
+"y": 8301.195,
+"z": 3294.0237,
+"yaw": 4.889902e-07,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel47",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -16881.836,
+"y": -7161.832,
+"z": 2070.027,
+"yaw": 0.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel48",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -10181.444,
+"y": -8392.9375,
+"z": 2545.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel50",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 9078.134,
+"y": -6900.5957,
+"z": 2558.3638,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel51",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -5220.0,
+"y": 2610.0,
+"z": 2570.8333,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel53",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 11240.0,
+"y": 20256.738,
+"z": 2613.1494,
+"yaw": 0.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel54",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 26590.0,
+"y": 3625.0,
+"z": 2516.762,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel55",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 12360.0,
+"y": -10250.0,
+"z": 2857.612,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel56",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 13475.0,
+"y": 1836.0,
+"z": 2907.9377,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel57",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -10575.0,
+"y": -4330.0,
+"z": 2541.73,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel58",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -13908.457,
+"y": 1971.3296,
+"z": 2888.6096,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel59",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 21960.0,
+"y": 13895.0,
+"z": 2530.0,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel60",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": 16160.0,
+"y": -21920.0,
+"z": 2301.4658,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+},
+{
+"name": "Hazard_ExplodingBarrel62",
+"class": "CrateSpawner_ExplosveBarrel_C",
+"x": -13163.0,
+"y": 19487.0,
+"z": 470.41437,
+"info": "Exploding Barrel | Tags: Hazard, ExplosiveBarrel | Spawn Chance: {chance} | Level: Pickups",
+"chance": {
+"normal": "51.7 %",
+"lightning": "51.7 %"
+}
+}
+]

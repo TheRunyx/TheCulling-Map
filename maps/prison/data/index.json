@@ -1,0 +1,258 @@
+[
+ {
+  "file": "boundary.json",
+  "name": "Boundary",
+  "type": "line",
+  "closed": true,
+  "maxGap": 15000,
+  "dots": "Junction",
+  "color": "#2979ff",
+  "category": "Map",
+  "dotIcon": "icons/fence_junction.svg",
+  "dotIconSize": 22,
+  "fixed": true
+ },
+ {
+  "file": "place_names.json",
+  "name": "Place Names",
+  "type": "label",
+  "single": true,
+  "color": "#ffffff",
+  "category": "Map",
+  "fixed": true
+ },
+ {
+  "file": "spawns_normal.json",
+  "name": "Spawn Pod",
+  "single": true,
+  "color": "#ff9100",
+  "modes": [
+   "normal"
+  ],
+  "linkBy": "group",
+  "category": "Match",
+  "icon": "icons/spawn_pod.svg",
+  "iconColor": "icons/spawn_pod_color.svg"
+ },
+ {
+  "file": "spawns_lightning.json",
+  "name": "Spawn Pod",
+  "single": true,
+  "color": "#ffd740",
+  "modes": [
+   "lightning"
+  ],
+  "linkBy": "group",
+  "category": "Match",
+  "icon": "icons/spawn_pod.svg",
+  "iconColor": "icons/spawn_pod_color.svg"
+ },
+ {
+  "file": "airdrops_normal.json",
+  "name": "Airdrop Pad",
+  "single": true,
+  "color": "#00e5ff",
+  "modes": [
+   "normal"
+  ],
+  "category": "Match",
+  "icon": "icons/airdrop_pad.svg",
+  "iconColor": "icons/airdrop_pad_color.svg"
+ },
+ {
+  "file": "airdrops_lightning.json",
+  "name": "Airdrop Pad",
+  "single": true,
+  "color": "#84ffff",
+  "modes": [
+   "lightning"
+  ],
+  "category": "Match",
+  "icon": "icons/airdrop_pad.svg",
+  "iconColor": "icons/airdrop_pad_color.svg"
+ },
+ {
+  "file": "hazards_gas_pylons.json",
+  "name": "Gas Pylon",
+  "single": true,
+  "color": "#c6ff00",
+  "category": "Match",
+  "icon": "icons/gas_pylon.svg",
+  "iconColor": "icons/gas_pylon_color.svg"
+ },
+ {
+  "file": "events_loot_express.json",
+  "name": "Loot Express",
+  "single": true,
+  "color": "#fff000",
+  "category": "Events",
+  "icon": "icons/hud_objective.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "events_three_crate_monte.json",
+  "name": "Three Crate Monte",
+  "single": true,
+  "color": "#fff000",
+  "category": "Events",
+  "icon": "icons/hud_objective.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "events_loot_pinata.json",
+  "name": "Loot Pinata",
+  "single": true,
+  "color": "#fff000",
+  "category": "Events",
+  "icon": "icons/hud_objective.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "events_the_chokening.json",
+  "name": "The Chokening",
+  "single": true,
+  "color": "#fff000",
+  "category": "Events",
+  "icon": "icons/hud_objective.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "containers_fridge.json",
+  "name": "Fridge",
+  "single": true,
+  "color": "#e0e0e0",
+  "category": "Containers",
+  "icon": "icons/fridge.svg",
+  "iconSize": 26
+ },
+ {
+  "file": "containers_medicine.json",
+  "name": "Medicine Cabinet",
+  "single": true,
+  "color": "#ff5252",
+  "category": "Containers",
+  "icon": "icons/medicine_cabinet.svg",
+  "iconSize": 26,
+  "iconColor": "icons/medicine_cabinet_color.svg"
+ },
+ {
+  "file": "containers_locker_large.json",
+  "name": "Locker (large)",
+  "single": true,
+  "color": "#b388ff",
+  "category": "Containers",
+  "icon": "icons/locker_large.svg",
+  "iconSize": 26,
+  "iconColor": "icons/locker_large_color.svg"
+ },
+ {
+  "file": "containers_locker_small.json",
+  "name": "Locker (small)",
+  "single": true,
+  "color": "#69f0ae",
+  "category": "Containers",
+  "icon": "icons/locker_small.svg",
+  "iconSize": 26,
+  "iconColor": "icons/locker_small_color.svg"
+ },
+ {
+  "file": "toilets.json",
+  "name": "Toilet",
+  "single": true,
+  "color": "#8d6e63",
+  "category": "Containers",
+  "icon": "icons/toilet.svg",
+  "iconSize": 26,
+  "iconColor": "icons/toilet_color.svg"
+ },
+ {
+  "file": "containers_dumpster.json",
+  "name": "Dumpster",
+  "single": true,
+  "color": "#78909c",
+  "category": "Containers",
+  "icon": "icons/dumpster.svg",
+  "iconColor": "icons/dumpster_color.svg"
+ },
+ {
+  "file": "crate_blue.json",
+  "name": "Blue Crate",
+  "single": true,
+  "color": "#00154a",
+  "category": "Containers",
+  "icon": "icons/crate_blue_color.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "crate_green.json",
+  "name": "Green Crate",
+  "single": true,
+  "color": "#1e2916",
+  "category": "Containers",
+  "icon": "icons/crate_green_color.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "crate_red.json",
+  "name": "Red Crate",
+  "single": true,
+  "color": "#480a08",
+  "category": "Containers",
+  "icon": "icons/crate_red_color.svg",
+  "iconSize": 24
+ },
+ {
+  "file": "containers_func.json",
+  "name": "F.U.N.C. Container",
+  "single": true,
+  "color": "#ffea00",
+  "category": "Containers",
+  "icon": "icons/func_container.svg",
+  "iconColor": "icons/func_container_color.svg"
+ },
+ {
+  "file": "barrels_exploding.json",
+  "name": "Exploding Barrel",
+  "single": true,
+  "color": "#860A13",
+  "category": "Containers",
+  "icon": "icons/exploding_barrel.svg",
+  "iconColor": "icons/exploding_barrel_color.svg"
+ },
+ {
+  "file": "vending_recycler.json",
+  "name": "F.U.N.C. Recycler",
+  "single": true,
+  "color": "#ffab00",
+  "category": "Vending Machines",
+  "icon": "icons/func_recycler.png"
+ },
+ {
+  "file": "vending_medstation.json",
+  "name": "Med Station",
+  "single": true,
+  "color": "#ff4081",
+  "category": "Vending Machines",
+  "icon": "icons/med_station.png"
+ },
+ {
+  "file": "loot_func_in_the_world.json",
+  "name": "F.U.N.C. (former contestants)",
+  "single": true,
+  "color": "#e6dcc3",
+  "category": "Loot",
+  "icon": "icons/bone_pile.svg",
+  "iconColor": "icons/bone_pile_color.svg",
+  "iconSize": 28
+ },
+ {
+  "file": "misc_gameshow_camera.json",
+  "name": "Gameshow Camera",
+  "single": true,
+  "color": "#9e9e9e",
+  "category": "Misc",
+  "icon": "icons/gameshow_camera.svg",
+  "iconSize": 28,
+  "iconColor": "icons/gameshow_camera_color.svg"
+ }
+]

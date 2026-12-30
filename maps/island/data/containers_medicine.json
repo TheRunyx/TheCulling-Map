@@ -1,0 +1,228 @@
+[
+{
+"name": "MedicineCabinet_LeftHinge",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -30659.75,
+"y": 20770.0,
+"z": 3580.0,
+"yaw": 179.99995
+},
+{
+"name": "MedicineCabinet_LeftHinge10_456",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -44029.67,
+"y": 27646.674,
+"z": 710.0,
+"yaw": 134.99971
+},
+{
+"name": "MedicineCabinet_LeftHinge11",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 32490.186,
+"y": 10270.0,
+"z": 3680.0,
+"yaw": 179.99995
+},
+{
+"name": "MedicineCabinet_LeftHinge12",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 33510.066,
+"y": 10820.0,
+"z": 3280.0
+},
+{
+"name": "MedicineCabinet_LeftHinge13",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 32639.453,
+"y": -27269.248,
+"z": 5278.5483,
+"yaw": 179.99976
+},
+{
+"name": "MedicineCabinet_LeftHinge14",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -41490.24,
+"y": -6690.0,
+"z": 3330.0
+},
+{
+"name": "MedicineCabinet_LeftHinge15",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 5359.8525,
+"y": 12010.0,
+"z": 322.65152
+},
+{
+"name": "MedicineCabinet_LeftHinge16",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -37009.96,
+"y": -2830.0,
+"z": 3330.0,
+"yaw": 179.99995
+},
+{
+"name": "MedicineCabinet_LeftHinge17",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -12166.822,
+"y": -3648.4092,
+"z": 480.0,
+"yaw": -89.99999
+},
+{
+"name": "MedicineCabinet_LeftHinge18",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -33339.953,
+"y": 10130.0,
+"z": 230.0
+},
+{
+"name": "MedicineCabinet_LeftHinge19",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -31660.299,
+"y": -25930.0,
+"z": 3330.0,
+"yaw": 179.99995
+},
+{
+"name": "MedicineCabinet_LeftHinge2",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 34141.074,
+"y": -27050.0,
+"z": 5030.0,
+"yaw": 179.99976
+},
+{
+"name": "MedicineCabinet_LeftHinge20",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -15449.705,
+"y": -25390.0,
+"z": 1230.0
+},
+{
+"name": "MedicineCabinet_LeftHinge21",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -5650.5303,
+"y": -42539.69,
+"z": 295.0,
+"yaw": 89.99988
+},
+{
+"name": "MedicineCabinet_LeftHinge3",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 34135.613,
+"y": -26801.428,
+"z": 6030.0,
+"yaw": 179.99976
+},
+{
+"name": "MedicineCabinet_LeftHinge4",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 18639.58,
+"y": -11495.26,
+"z": 2162.9326,
+"yaw": -179.99995
+},
+{
+"name": "MedicineCabinet_LeftHinge5",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -2709.7832,
+"y": 24090.0,
+"z": 255.73578
+},
+{
+"name": "MedicineCabinet_LeftHinge6",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -4137.481,
+"y": 20710.123,
+"z": 500.93295,
+"yaw": 89.99994
+},
+{
+"name": "MedicineCabinet_LeftHinge7",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 18185.436,
+"y": -11698.862,
+"z": 1677.0635,
+"yaw": -179.99995
+},
+{
+"name": "MedicineCabinet_LeftHinge8",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 17194.436,
+"y": -6969.666,
+"z": 1171.7906,
+"yaw": -89.99999
+},
+{
+"name": "MedicineCabinet_LeftHinge9",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -41822.336,
+"y": -28352.523,
+"z": 4829.8203,
+"yaw": 179.99995
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 17199.512,
+"y": 1409.7153,
+"z": 605.6299,
+"yaw": 89.99994
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge2",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 17190.18,
+"y": 1244.3564,
+"z": 108.51196,
+"yaw": 179.9999
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge3",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 37402.574,
+"y": 25459.926,
+"z": 725.93176,
+"yaw": 90.00014
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge4_610",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": -16380.766,
+"y": -12876.755,
+"z": 1128.0388,
+"yaw": -179.9999
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge5_544",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 52249.953,
+"y": 26285.0,
+"z": 3660.0,
+"yaw": 0.000143
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge6",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 54635.0,
+"y": 25535.0,
+"z": 4410.0,
+"yaw": -179.99976
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge7",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 51557.5,
+"y": 1063.4545,
+"z": 4310.0,
+"yaw": -89.99984
+},
+{
+"name": "Storage_MedicineCabinet_LeftHinge8",
+"class": "Storage_MedicineCabinet_LeftHinge_C",
+"x": 52133.48,
+"y": 1745.0,
+"z": 4310.0,
+"yaw": 90.0002
+}
+]

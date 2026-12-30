@@ -1,0 +1,281 @@
+[
+{
+"name": "CargoDropTarget_Simple",
+"class": "CargoDropTarget_C",
+"x": -8305.819,
+"y": -23526.697,
+"z": 4060.4233,
+"yaw": -31.261475,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple10",
+"class": "CargoDropTarget_C",
+"x": 10510.0,
+"y": 16065.0,
+"z": 2750.0,
+"yaw": 32.887684,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple11",
+"class": "CargoDropTarget_C",
+"x": 23977.379,
+"y": -6565.5063,
+"z": 3465.1724,
+"yaw": -105.0,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple12",
+"class": "CargoDropTarget_C",
+"x": 15980.143,
+"y": -20694.807,
+"z": 2553.21,
+"yaw": -3.916744,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple13",
+"class": "CargoDropTarget_C",
+"x": 12295.0,
+"y": -9090.0,
+"z": 2890.0,
+"yaw": -110.03929,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple14",
+"class": "CargoDropTarget_C",
+"x": -25590.824,
+"y": -14510.104,
+"z": 3557.0947,
+"yaw": 154.11913,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple15",
+"class": "CargoDropTarget_C",
+"x": -12355.0,
+"y": 4674.9966,
+"z": 2745.8608,
+"yaw": -110.03929,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple16",
+"class": "CargoDropTarget_C",
+"x": -20536.447,
+"y": 18674.95,
+"z": 3686.5188,
+"yaw": -31.630007,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple17",
+"class": "CargoDropTarget_C",
+"x": 266.24283,
+"y": 20608.113,
+"z": 3540.699,
+"yaw": -168.92326,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple18",
+"class": "CargoDropTarget_C",
+"x": 79.42183,
+"y": 7510.6807,
+"z": 3298.154,
+"yaw": 132.12097,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple19",
+"class": "CargoDropTarget_C",
+"x": -8162.8706,
+"y": 3350.2126,
+"z": 2811.7449,
+"yaw": 32.887684,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple20",
+"class": "CargoDropTarget_C",
+"x": -8125.7827,
+"y": -3427.5957,
+"z": 2742.6306,
+"yaw": 76.649185,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple21",
+"class": "CargoDropTarget_C",
+"x": 18.486206,
+"y": -7519.0474,
+"z": 2742.6306,
+"yaw": 139.81285,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple22",
+"class": "CargoDropTarget_C",
+"x": 8172.4473,
+"y": -3439.0522,
+"z": 2742.6306,
+"yaw": -161.51344,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple23",
+"class": "CargoDropTarget_C",
+"x": 8236.358,
+"y": 3414.4502,
+"z": 2742.6306,
+"yaw": -115.98907,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple24",
+"class": "CargoDropTarget_C",
+"x": 3291.052,
+"y": -15736.513,
+"z": 2666.5032,
+"yaw": 90.737526,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple25",
+"class": "CargoDropTarget_C",
+"x": 2503.83,
+"y": 31048.695,
+"z": 609.39545,
+"yaw": 175.5074,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple26",
+"class": "CargoDropTarget_C",
+"x": 7794.3564,
+"y": 24980.879,
+"z": 2287.729,
+"yaw": -127.65614,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple27_2098",
+"class": "CargoDropTarget_C",
+"x": 28538.467,
+"y": 4730.6934,
+"z": 2715.6763,
+"yaw": -68.534584,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple28",
+"class": "CargoDropTarget_C",
+"x": 4498.518,
+"y": -29615.367,
+"z": 4123.2856,
+"yaw": 179.13768,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple29",
+"class": "CargoDropTarget_C",
+"x": 9804.104,
+"y": -22261.967,
+"z": 4575.3784,
+"yaw": -8.451936,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple2_116",
+"class": "CargoDropTarget_C",
+"x": -20665.0,
+"y": -16675.0,
+"z": 4080.0,
+"yaw": 142.13489,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple3",
+"class": "CargoDropTarget_C",
+"x": -28425.0,
+"y": -5125.0,
+"z": 4880.0,
+"yaw": -162.01837,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple30",
+"class": "CargoDropTarget_C",
+"x": 20476.104,
+"y": -13695.91,
+"z": 3441.6428,
+"yaw": -28.729246,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple31",
+"class": "CargoDropTarget_C",
+"x": 19262.041,
+"y": 19519.814,
+"z": 2247.209,
+"yaw": 74.75881,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple4",
+"class": "CargoDropTarget_C",
+"x": -30388.361,
+"y": 9950.949,
+"z": 3513.1848,
+"yaw": 68.83878,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple5",
+"class": "CargoDropTarget_C",
+"x": -14311.605,
+"y": 28266.588,
+"z": 2630.7275,
+"yaw": 5.882674,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple6",
+"class": "CargoDropTarget_C",
+"x": 16570.0,
+"y": 30680.0,
+"z": 1450.0,
+"yaw": -24.009726,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple7",
+"class": "CargoDropTarget_C",
+"x": 24557.057,
+"y": 9800.562,
+"z": 2144.1658,
+"yaw": -6.800672,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple8",
+"class": "CargoDropTarget_C",
+"x": 26985.0,
+"y": 18735.0,
+"z": 2660.0,
+"yaw": -95.44508,
+"info": "Tags: CanBeRandom, Classic"
+},
+{
+"name": "CargoDropTarget_Simple9",
+"class": "CargoDropTarget_C",
+"x": 13615.0,
+"y": 4905.0,
+"z": 2750.0,
+"yaw": 87.79043,
+"info": "Tags: CanBeRandom, Classic"
+}
+]

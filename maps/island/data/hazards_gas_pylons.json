@@ -1,0 +1,349 @@
+[
+{
+"name": "A31",
+"class": "PylonSpawner_Gas_C",
+"x": -37412.383,
+"y": -4957.4165,
+"z": 3232.6697,
+"yaw": -6.1035153e-05
+},
+{
+"name": "B24",
+"class": "PylonSpawner_Gas_C",
+"x": -41414.836,
+"y": -31654.717,
+"z": 4841.1724
+},
+{
+"name": "C22",
+"class": "PylonSpawner_Gas_C",
+"x": 33720.0,
+"y": 1400.0,
+"z": 4430.0,
+"yaw": 179.99995
+},
+{
+"name": "C24",
+"class": "PylonSpawner_Gas_C",
+"x": 41090.0,
+"y": 1380.0,
+"z": 4430.0,
+"yaw": 179.99995
+},
+{
+"name": "C25",
+"class": "PylonSpawner_Gas_C",
+"x": 46790.0,
+"y": 1380.0,
+"z": 4430.0,
+"yaw": 179.99995
+},
+{
+"name": "C26",
+"class": "PylonSpawner_Gas_C",
+"x": 53120.0,
+"y": 1390.0,
+"z": 4430.0,
+"yaw": 179.99995
+},
+{
+"name": "D10",
+"class": "PylonSpawner_Gas_C",
+"x": 8400.729,
+"y": -5025.8413,
+"z": 316.4133
+},
+{
+"name": "D11",
+"class": "PylonSpawner_Gas_C",
+"x": -8275.245,
+"y": -8991.971,
+"z": 167.49265
+},
+{
+"name": "D9",
+"class": "PylonSpawner_Gas_C",
+"x": 6173.9624,
+"y": 9085.079,
+"z": 55.402603
+},
+{
+"name": "PylonSpawner_Gas_C_44",
+"class": "PylonSpawner_Gas_C",
+"x": 55596.598,
+"y": 2773.833,
+"z": 3843.2615
+},
+{
+"name": "PylonSpawner_Gas_C_45",
+"class": "PylonSpawner_Gas_C",
+"x": 58609.15,
+"y": 13526.971,
+"z": 3689.2266
+},
+{
+"name": "PylonSpawner_Gas_C_46",
+"class": "PylonSpawner_Gas_C",
+"x": 13350.72,
+"y": -41533.0,
+"z": 320.33084
+},
+{
+"name": "PylonSpawner_Gas_C_47",
+"class": "PylonSpawner_Gas_C",
+"x": 29326.965,
+"y": -24026.86,
+"z": 4953.391
+},
+{
+"name": "PylonSpawner_Gas_C_48",
+"class": "PylonSpawner_Gas_C",
+"x": -19907.209,
+"y": -36771.0,
+"z": 2280.553
+},
+{
+"name": "PylonSpawner_Gas_C_49",
+"class": "PylonSpawner_Gas_C",
+"x": 34820.703,
+"y": 24085.504,
+"z": 479.8648
+},
+{
+"name": "PylonSpawner_Gas_C_50",
+"class": "PylonSpawner_Gas_C",
+"x": 24280.492,
+"y": 26622.75,
+"z": 61.47294
+},
+{
+"name": "PylonSpawner_Gas_C_51",
+"class": "PylonSpawner_Gas_C",
+"x": 9025.107,
+"y": 27588.715,
+"z": 618.05615
+},
+{
+"name": "PylonSpawner_Gas_C_52",
+"class": "PylonSpawner_Gas_C",
+"x": -857.06476,
+"y": 25370.87,
+"z": 273.25873
+},
+{
+"name": "PylonSpawner_Gas_C_53",
+"class": "PylonSpawner_Gas_C",
+"x": -29456.5,
+"y": 19602.408,
+"z": 3525.7617
+},
+{
+"name": "PylonSpawner_Gas_C_54",
+"class": "PylonSpawner_Gas_C",
+"x": -26688.102,
+"y": 7099.1064,
+"z": 1583.528,
+"yaw": -119.999886
+},
+{
+"name": "PylonSpawner_Gas_C_55",
+"class": "PylonSpawner_Gas_C",
+"x": -25275.887,
+"y": 75.398315,
+"z": 3337.5325
+},
+{
+"name": "PylonSpawner_Gas_C_56",
+"class": "PylonSpawner_Gas_C",
+"x": 47487.96,
+"y": 36550.18,
+"z": 77.204926
+},
+{
+"name": "PylonSpawner_Gas_C_57",
+"class": "PylonSpawner_Gas_C",
+"x": -31078.947,
+"y": -9592.52,
+"z": 2042.5118
+},
+{
+"name": "PylonSpawner_Gas_C_58",
+"class": "PylonSpawner_Gas_C",
+"x": -30186.09,
+"y": -26716.639,
+"z": 3218.4702
+},
+{
+"name": "PylonSpawner_Gas_C_59",
+"class": "PylonSpawner_Gas_C",
+"x": 6720.257,
+"y": -26714.172,
+"z": 1271.6261
+},
+{
+"name": "PylonSpawner_Gas_C_60",
+"class": "PylonSpawner_Gas_C",
+"x": 40425.473,
+"y": -13086.901,
+"z": 7836.0312,
+"yaw": -90.00005
+},
+{
+"name": "PylonSpawner_Gas_C_61",
+"class": "PylonSpawner_Gas_C",
+"x": -11150.659,
+"y": -25823.145,
+"z": 1014.51794
+},
+{
+"name": "PylonSpawner_Gas_C_62",
+"class": "PylonSpawner_Gas_C",
+"x": 34175.17,
+"y": 12810.622,
+"z": 2775.0327
+},
+{
+"name": "PylonSpawner_Gas_C_63",
+"class": "PylonSpawner_Gas_C",
+"x": -9906.199,
+"y": 15233.636,
+"z": 529.4669
+},
+{
+"name": "PylonSpawner_Gas_C_64",
+"class": "PylonSpawner_Gas_C",
+"x": -20871.102,
+"y": 14280.164,
+"z": 910.2617
+},
+{
+"name": "PylonSpawner_Gas_C_65",
+"class": "PylonSpawner_Gas_C",
+"x": -14000.447,
+"y": 4244.3906,
+"z": 705.5502
+},
+{
+"name": "PylonSpawner_Gas_C_66",
+"class": "PylonSpawner_Gas_C",
+"x": -18598.586,
+"y": -9730.9,
+"z": 832.5231
+},
+{
+"name": "PylonSpawner_Gas_C_67",
+"class": "PylonSpawner_Gas_C",
+"x": 31274.043,
+"y": 37781.734,
+"z": 112.783295
+},
+{
+"name": "PylonSpawner_Gas_C_68",
+"class": "PylonSpawner_Gas_C",
+"x": -22147.8,
+"y": -18747.54,
+"z": 3314.2424
+},
+{
+"name": "PylonSpawner_Gas_C_69",
+"class": "PylonSpawner_Gas_C",
+"x": 19602.115,
+"y": 8369.601,
+"z": 1767.5433,
+"yaw": 179.99995
+},
+{
+"name": "PylonSpawner_Gas_C_70",
+"class": "PylonSpawner_Gas_C",
+"x": -3559.1477,
+"y": -24563.68,
+"z": 75.76426
+},
+{
+"name": "PylonSpawner_Gas_C_71",
+"class": "PylonSpawner_Gas_C",
+"x": 15278.1045,
+"y": -15069.904,
+"z": 1015.31323
+},
+{
+"name": "PylonSpawner_Gas_C_72",
+"class": "PylonSpawner_Gas_C",
+"x": -12470.378,
+"y": -16644.705,
+"z": 368.9748
+},
+{
+"name": "PylonSpawner_Gas_C_73",
+"class": "PylonSpawner_Gas_C",
+"x": 26602.305,
+"y": 1249.2635,
+"z": 4313.1216
+},
+{
+"name": "PylonSpawner_Gas_C_75",
+"class": "PylonSpawner_Gas_C",
+"x": 524.1246,
+"y": -12209.017,
+"z": 211.70096
+},
+{
+"name": "PylonSpawner_Gas_C_78",
+"class": "PylonSpawner_Gas_C",
+"x": -19311.258,
+"y": 37778.57,
+"z": 72.14202,
+"yaw": -89.99999
+},
+{
+"name": "PylonSpawner_Gas_C_81",
+"class": "PylonSpawner_Gas_C",
+"x": -8071.07,
+"y": 8975.752,
+"z": 86.182144
+},
+{
+"name": "PylonSpawner_Gas_C_82",
+"class": "PylonSpawner_Gas_C",
+"x": -12317.991,
+"y": -89.7793,
+"z": 428.993
+},
+{
+"name": "PylonSpawner_Gas_C_83",
+"class": "PylonSpawner_Gas_C",
+"x": -37143.582,
+"y": 32210.26,
+"z": 180.46307
+},
+{
+"name": "PylonSpawner_Gas_C_84",
+"class": "PylonSpawner_Gas_C",
+"x": -47595.113,
+"y": 27740.426,
+"z": 1098.8751,
+"yaw": 47.704628
+},
+{
+"name": "PylonSpawner_Gas_C_85",
+"class": "PylonSpawner_Gas_C",
+"x": -47168.773,
+"y": 17735.148,
+"z": 315.20145
+},
+{
+"name": "PylonSpawner_Gas_C_86",
+"class": "PylonSpawner_Gas_C",
+"x": -39666.395,
+"y": -6701.398,
+"z": 3742.517,
+"yaw": 89.999954
+},
+{
+"name": "PylonSpawner_Gas_C_87",
+"class": "PylonSpawner_Gas_C",
+"x": -8472.832,
+"y": -41477.2,
+"z": 1776.54
+}
+]

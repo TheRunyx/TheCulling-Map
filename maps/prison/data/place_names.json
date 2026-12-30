@@ -1,0 +1,170 @@
+[
+{
+"name": "Culmination",
+"class": "PlaceName",
+"x": 0.0,
+"y": 0.0,
+"z": 741.9463,
+"marker": "MapRegionMarker"
+},
+{
+"name": "East Tower",
+"class": "PlaceName",
+"x": 21485.4,
+"y": -3019.1,
+"z": 1657.0381,
+"marker": "MapRegionMarker10_290"
+},
+{
+"name": "Northwest Tower",
+"class": "PlaceName",
+"x": -12583.9,
+"y": -22161.8,
+"z": 1749.0762,
+"marker": "MapRegionMarker11"
+},
+{
+"name": "West Tower",
+"class": "PlaceName",
+"x": -22908.6,
+"y": 9415.1,
+"z": 1798.1523,
+"marker": "MapRegionMarker12"
+},
+{
+"name": "3C Basketball Courts",
+"class": "PlaceName",
+"x": 360.0,
+"y": 12217.0,
+"z": 817.3606,
+"marker": "MapRegionMarker13"
+},
+{
+"name": "Milk Silo",
+"class": "PlaceName",
+"x": 9160.8,
+"y": 12187.6,
+"z": 585.0,
+"marker": "MapRegionMarker14"
+},
+{
+"name": "3C Garage",
+"class": "PlaceName",
+"x": -9376.0,
+"y": 14815.0,
+"z": -238.05371,
+"marker": "MapRegionMarker15"
+},
+{
+"name": "3C Water Tower",
+"class": "PlaceName",
+"x": -16617.0,
+"y": 30650.0,
+"z": 1131.9463,
+"marker": "MapRegionMarker16"
+},
+{
+"name": "East Gates",
+"class": "PlaceName",
+"x": 23487.9,
+"y": 14085.1,
+"z": 756.9463,
+"marker": "MapRegionMarker17"
+},
+{
+"name": "East Utilities",
+"class": "PlaceName",
+"x": 16123.0,
+"y": -23350.0,
+"z": 756.9463,
+"marker": "MapRegionMarker18"
+},
+{
+"name": "North Guard Shed",
+"class": "PlaceName",
+"x": 2485.0,
+"y": -24267.0,
+"z": 1116.9463,
+"marker": "MapRegionMarker19"
+},
+{
+"name": "West Block",
+"class": "PlaceName",
+"x": -9435.0,
+"y": -5.0,
+"z": -70.0,
+"marker": "MapRegionMarker2"
+},
+{
+"name": "West Guard Shed",
+"class": "PlaceName",
+"x": -24023.0,
+"y": -3209.0,
+"z": 1116.9463,
+"marker": "MapRegionMarker20"
+},
+{
+"name": "Prison Overlook",
+"class": "PlaceName",
+"x": -15682.0,
+"y": 16630.0,
+"z": 1956.9463,
+"marker": "MapRegionMarker21"
+},
+{
+"name": "East Block Wreckage",
+"class": "PlaceName",
+"x": 9450.0,
+"y": -5.0,
+"z": -70.0,
+"marker": "MapRegionMarker3_1653"
+},
+{
+"name": "3C Welcome Center",
+"class": "PlaceName",
+"x": -4681.0,
+"y": -11918.0,
+"z": -238.05371,
+"marker": "MapRegionMarker4"
+},
+{
+"name": "West Mess Hall",
+"class": "PlaceName",
+"x": -5815.0,
+"y": -5685.0,
+"z": -70.0,
+"marker": "MapRegionMarker5"
+},
+{
+"name": "East Mess Hall",
+"class": "PlaceName",
+"x": 5655.0,
+"y": -5820.0,
+"z": -70.0,
+"marker": "MapRegionMarker6"
+},
+{
+"name": "East Laundry",
+"class": "PlaceName",
+"x": 6945.1,
+"y": 5482.2,
+"z": 585.0,
+"marker": "MapRegionMarker7"
+},
+{
+"name": "West Warehouse",
+"class": "PlaceName",
+"x": -5928.0,
+"y": 6377.0,
+"z": 580.0,
+"marker": "MapRegionMarker8_230"
+},
+{
+"name": "Southeast Tower",
+"class": "PlaceName",
+"x": 12913.6,
+"y": 22328.1,
+"z": 1290.0,
+"marker": "MapRegionMarker9"
+}
+]

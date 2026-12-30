@@ -1,0 +1,330 @@
+[
+{
+"name": "Building_FenceJunction10",
+"class": "FenceJunction_C",
+"x": -37952.17,
+"y": -5490.537,
+"z": 6660.6357,
+"yaw": -81.187096
+},
+{
+"name": "Shield_Relay_2",
+"class": "Shield_Relay",
+"x": -37071.78,
+"y": -9845.255,
+"z": 6228.1333,
+"yaw": 12.649576
+},
+{
+"name": "Shield_Relay2",
+"class": "Shield_Relay",
+"x": -35305.41,
+"y": -15057.698,
+"z": 6245.519,
+"yaw": 25.344173
+},
+{
+"name": "Building_FenceJunction9",
+"class": "FenceJunction_C",
+"x": -33184.633,
+"y": -19229.426,
+"z": 5153.9766,
+"yaw": -60.186306
+},
+{
+"name": "Shield_Relay12_33",
+"class": "Shield_Relay",
+"x": -28707.818,
+"y": -25437.314,
+"z": 6126.3994,
+"yaw": -47.848507
+},
+{
+"name": "Building_FenceJunction8",
+"class": "FenceJunction_C",
+"x": -22678.512,
+"y": -30934.818,
+"z": 6572.894,
+"yaw": -37.04857
+},
+{
+"name": "Shield_Relay23_69",
+"class": "Shield_Relay",
+"x": -17690.547,
+"y": -34059.246,
+"z": 6650.739,
+"yaw": -26.033195
+},
+{
+"name": "Shield_Relay22_66",
+"class": "Shield_Relay",
+"x": -12520.4,
+"y": -36254.15,
+"z": 5357.054,
+"yaw": -20.467844
+},
+{
+"name": "Building_FenceJunction7",
+"class": "FenceJunction_C",
+"x": -7691.066,
+"y": -37577.938,
+"z": 6966.8857,
+"yaw": -13.418812
+},
+{
+"name": "Shield_Relay25_75",
+"class": "Shield_Relay",
+"x": -2818.6646,
+"y": -38261.53,
+"z": 5976.564,
+"yaw": -2.5668335
+},
+{
+"name": "Shield_Relay24_72",
+"class": "Shield_Relay",
+"x": 1745.2863,
+"y": -38314.035,
+"z": 4694.373,
+"yaw": 3.0059545
+},
+{
+"name": "Building_FenceJunction6",
+"class": "FenceJunction_C",
+"x": 6550.963,
+"y": -37788.93,
+"z": 4788.2725,
+"yaw": 9.825187
+},
+{
+"name": "Shield_Relay13_36",
+"class": "Shield_Relay",
+"x": 13596.701,
+"y": -35870.01,
+"z": 4000.8333,
+"yaw": 18.945417
+},
+{
+"name": "Building_FenceJunction4",
+"class": "FenceJunction_C",
+"x": 18783.77,
+"y": -33499.707,
+"z": 2328.0376,
+"yaw": 31.306068
+},
+{
+"name": "Shield_Relay3_6",
+"class": "Shield_Relay",
+"x": 23176.371,
+"y": -30562.225,
+"z": 1944.2878,
+"yaw": -52.631596
+},
+{
+"name": "Shield_Relay4_9",
+"class": "Shield_Relay",
+"x": 27256.61,
+"y": -27038.477,
+"z": 2079.6467,
+"yaw": 138.00296
+},
+{
+"name": "Building_FenceJunction3",
+"class": "FenceJunction_C",
+"x": 30211.537,
+"y": -23613.84,
+"z": 2347.6343,
+"yaw": 52.269073
+},
+{
+"name": "Shield_Relay15_42",
+"class": "Shield_Relay",
+"x": 32860.934,
+"y": -19779.47,
+"z": 1481.8245,
+"yaw": -29.491882
+},
+{
+"name": "Shield_Relay14_39",
+"class": "Shield_Relay",
+"x": 35721.758,
+"y": -14010.222,
+"z": 1940.8156,
+"yaw": -19.585375
+},
+{
+"name": "Building_FenceJunction2",
+"class": "FenceJunction_C",
+"x": 37406.918,
+"y": -8518.323,
+"z": 2227.056,
+"yaw": 77.83191
+},
+{
+"name": "Shield_Relay5_12",
+"class": "Shield_Relay",
+"x": 38243.38,
+"y": -3181.8882,
+"z": 1466.6439,
+"yaw": -3.0126648
+},
+{
+"name": "Building_FenceJunction",
+"class": "FenceJunction_C",
+"x": 38231.18,
+"y": 2857.8774,
+"z": 1878.1758,
+"yaw": 92.91332
+},
+{
+"name": "Shield_Relay17_48",
+"class": "Shield_Relay",
+"x": 37505.99,
+"y": 8112.6675,
+"z": 2169.4539,
+"yaw": 13.618133
+},
+{
+"name": "Shield_Relay16_45",
+"class": "Shield_Relay",
+"x": 35432.523,
+"y": 14789.9795,
+"z": 825.0276,
+"yaw": 25.402346
+},
+{
+"name": "Building_FenceJunction17",
+"class": "FenceJunction_C",
+"x": 33042.043,
+"y": 19498.328,
+"z": 2023.314,
+"yaw": 120.51686
+},
+{
+"name": "Shield_Relay6_15",
+"class": "Shield_Relay",
+"x": 29998.701,
+"y": 23937.3,
+"z": 1782.9783,
+"yaw": 37.691074
+},
+{
+"name": "Shield_Relay7_18",
+"class": "Shield_Relay",
+"x": 26521.367,
+"y": 27727.629,
+"z": 2016.4606,
+"yaw": -42.587822
+},
+{
+"name": "Building_FenceJunction16",
+"class": "FenceJunction_C",
+"x": 22824.02,
+"y": 30861.53,
+"z": 1827.6571,
+"yaw": 146.12299
+},
+{
+"name": "Shield_Relay18_51",
+"class": "Shield_Relay",
+"x": 17448.24,
+"y": 34174.625,
+"z": 1953.3223,
+"yaw": -25.860636
+},
+{
+"name": "Building_FenceJunction18",
+"class": "FenceJunction_C",
+"x": 10402.189,
+"y": 36955.332,
+"z": 1526.49,
+"yaw": 165.81032
+},
+{
+"name": "Shield_Relay20_57",
+"class": "Shield_Relay",
+"x": 2857.581,
+"y": 38259.832,
+"z": 1191.685,
+"yaw": -3.5538363
+},
+{
+"name": "Shield_Relay19_54",
+"class": "Shield_Relay",
+"x": -5870.3716,
+"y": 37902.336,
+"z": 932.52594,
+"yaw": -81.79553
+},
+{
+"name": "Building_FenceJunction19",
+"class": "FenceJunction_C",
+"x": -13095.082,
+"y": 36065.926,
+"z": 947.0591,
+"yaw": -157.62674
+},
+{
+"name": "Shield_Relay8_21",
+"class": "Shield_Relay",
+"x": -18127.004,
+"y": 33850.04,
+"z": 3170.3555,
+"yaw": 29.747671
+},
+{
+"name": "Building_FenceJunction13",
+"class": "FenceJunction_C",
+"x": -22319.143,
+"y": 31187.232,
+"z": 4462.0225,
+"yaw": -144.80019
+},
+{
+"name": "Shield_Relay9_24",
+"class": "Shield_Relay",
+"x": -27105.824,
+"y": 27195.574,
+"z": 3941.9006,
+"yaw": 42.918003
+},
+{
+"name": "Building_FenceJunction12",
+"class": "FenceJunction_C",
+"x": -30747.002,
+"y": 22896.203,
+"z": 4318.0786,
+"yaw": -126.7487
+},
+{
+"name": "Shield_Relay10_27",
+"class": "Shield_Relay",
+"x": -33657.555,
+"y": 18449.174,
+"z": 3960.7668,
+"yaw": -31.667648
+},
+{
+"name": "Shield_Relay11_30",
+"class": "Shield_Relay",
+"x": -35925.27,
+"y": 13441.6455,
+"z": 2512.8628,
+"yaw": -19.789843
+},
+{
+"name": "Building_FenceJunction11",
+"class": "FenceJunction_C",
+"x": -37297.25,
+"y": 8967.902,
+"z": 4237.24,
+"yaw": -103.20119
+},
+{
+"name": "Shield_Relay21_63",
+"class": "Shield_Relay",
+"x": -38329.805,
+"y": 1428.8569,
+"z": 5334.063,
+"yaw": -2.091753
+}
+]

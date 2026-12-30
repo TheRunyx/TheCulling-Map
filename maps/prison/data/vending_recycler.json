@@ -1,0 +1,162 @@
+[
+{
+"name": "MedStation10",
+"class": "FuncRecycler_C",
+"x": -2098.7866,
+"y": 13037.499,
+"z": 2998.2273,
+"yaw": -89.99999
+},
+{
+"name": "MedStation12",
+"class": "FuncRecycler_C",
+"x": 23745.197,
+"y": 13711.287,
+"z": 2549.3782,
+"yaw": -53.72376
+},
+{
+"name": "MedStation14",
+"class": "FuncRecycler_C",
+"x": 16738.674,
+"y": -23732.541,
+"z": 2252.1824,
+"yaw": -81.17314
+},
+{
+"name": "MedStation16",
+"class": "FuncRecycler_C",
+"x": 300.0,
+"y": 19590.0,
+"z": 2323.7437,
+"yaw": 90.00014
+},
+{
+"name": "MedStation20",
+"class": "FuncRecycler_C",
+"x": 13478.095,
+"y": 21838.447,
+"z": 2808.3909,
+"yaw": -115.83992
+},
+{
+"name": "MedStation22",
+"class": "FuncRecycler_C",
+"x": -22495.672,
+"y": 8868.981,
+"z": 3369.5845,
+"yaw": -133.71404
+},
+{
+"name": "MedStation24",
+"class": "FuncRecycler_C",
+"x": 8018.578,
+"y": 366.34894,
+"z": 2569.168,
+"yaw": 179.67166
+},
+{
+"name": "MedStation26",
+"class": "FuncRecycler_C",
+"x": -8008.2197,
+"y": 363.04904,
+"z": 2570.0554,
+"yaw": 177.36292
+},
+{
+"name": "MedStation28_299",
+"class": "FuncRecycler_C",
+"x": -8147.6855,
+"y": 13314.275,
+"z": 2519.9614,
+"yaw": -179.17717
+},
+{
+"name": "MedStation30_1172",
+"class": "FuncRecycler_C",
+"x": -4247.3726,
+"y": -10358.948,
+"z": 2548.8325,
+"yaw": -0.19973755
+},
+{
+"name": "MedStation33",
+"class": "FuncRecycler_C",
+"x": 4540.5737,
+"y": -4536.8096,
+"z": 2570.0,
+"yaw": -135.18648
+},
+{
+"name": "MedStation34",
+"class": "FuncRecycler_C",
+"x": -4567.105,
+"y": -4510.965,
+"z": 2568.7124,
+"yaw": 134.6504
+},
+{
+"name": "MedStation35",
+"class": "FuncRecycler_C",
+"x": -11797.487,
+"y": -21903.67,
+"z": 3349.2722,
+"yaw": -46.213413
+},
+{
+"name": "MedStation36",
+"class": "FuncRecycler_C",
+"x": 3036.678,
+"y": -23682.69,
+"z": 3312.4448,
+"yaw": -0.19982907
+},
+{
+"name": "MedStation39",
+"class": "FuncRecycler_C",
+"x": -23471.43,
+"y": -2615.1123,
+"z": 4114.702,
+"yaw": -0.19982907
+},
+{
+"name": "MedStation41_2433",
+"class": "FuncRecycler_C",
+"x": -16169.406,
+"y": 16356.892,
+"z": 4598.89,
+"yaw": 98.82698
+},
+{
+"name": "MedStation42",
+"class": "FuncRecycler_C",
+"x": 21321.135,
+"y": -2161.025,
+"z": 2853.411,
+"yaw": 43.524307
+},
+{
+"name": "MedStation44",
+"class": "FuncRecycler_C",
+"x": -3095.865,
+"y": 5708.78,
+"z": 2569.999,
+"yaw": -133.51978
+},
+{
+"name": "MedStation46",
+"class": "FuncRecycler_C",
+"x": 5621.0986,
+"y": 3534.8232,
+"z": 2569.9814,
+"yaw": -134.94601
+},
+{
+"name": "MedStation8_13",
+"class": "FuncRecycler_C",
+"x": 3830.88,
+"y": 12499.998,
+"z": 2999.4448,
+"yaw": -89.99999
+}
+]

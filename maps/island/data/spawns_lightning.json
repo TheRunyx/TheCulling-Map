@@ -1,0 +1,82 @@
+[
+{
+"name": "Spawns_Lightning01",
+"class": "PlayerStart",
+"x": 19963.764,
+"y": 6479.5317,
+"z": 171.04602,
+"group": "C",
+"info": "Tags: SpawnsLightning | Group: C",
+"yaw": -169.84367
+},
+{
+"name": "Spawns_Lightning02",
+"class": "PlayerStart",
+"x": 10405.054,
+"y": 19027.895,
+"z": 1534.5475,
+"group": "D",
+"info": "Tags: SpawnsLightning | Group: D",
+"yaw": -94.65436
+},
+{
+"name": "Spawns_Lightning03",
+"class": "PlayerStart",
+"x": -8533.431,
+"y": 17709.318,
+"z": 676.22925,
+"group": "A",
+"info": "Tags: SpawnsLightning | Group: A",
+"yaw": -94.65436
+},
+{
+"name": "Spawns_Lightning04",
+"class": "PlayerStart",
+"x": -19397.035,
+"y": 11909.394,
+"z": 309.14954,
+"group": "B",
+"info": "Tags: SpawnsLightning | Group: B",
+"yaw": -23.03286
+},
+{
+"name": "Spawns_Lightning05",
+"class": "PlayerStart",
+"x": -20834.854,
+"y": -7195.1997,
+"z": 760.761,
+"group": "C",
+"info": "Tags: SpawnsLightning | Group: C",
+"yaw": -10.689211
+},
+{
+"name": "Spawns_Lightning06",
+"class": "PlayerStart",
+"x": -11882.394,
+"y": -20550.293,
+"z": 970.37427,
+"group": "D",
+"info": "Tags: SpawnsLightning | Group: D",
+"yaw": 64.989815
+},
+{
+"name": "Spawns_Lightning07",
+"class": "PlayerStart",
+"x": 7338.6465,
+"y": -20801.805,
+"z": 337.87982,
+"group": "A",
+"info": "Tags: SpawnsLightning | Group: A",
+"yaw": 77.00675
+},
+{
+"name": "Spawns_Lightning08",
+"class": "PlayerStart",
+"x": 17274.48,
+"y": -5755.948,
+"z": 3141.8657,
+"group": "B",
+"info": "Tags: SpawnsLightning | Group: B",
+"yaw": 161.71385
+}
+]

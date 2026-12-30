@@ -1,0 +1,402 @@
+[
+{
+"name": "GameShowCamera14",
+"class": "GameShowCamera_C",
+"x": 2277.3472,
+"y": 23787.576,
+"z": 756.35443,
+"yaw": -86.204735
+},
+{
+"name": "GameShowCamera",
+"class": "GameShowCamera_C",
+"x": 34725.94,
+"y": 25288.992,
+"z": 749.895,
+"yaw": -89.99994
+},
+{
+"name": "GameShowCamera18",
+"class": "GameShowCamera_Busted_C",
+"x": -25242.967,
+"y": -33016.023,
+"z": 3189.6755
+},
+{
+"name": "GameShowCamera53",
+"class": "GameShowCamera_Busted_C",
+"x": 22948.31,
+"y": 13847.149,
+"z": 1068.5013,
+"yaw": -11.42119
+},
+{
+"name": "GameShowCamera55",
+"class": "GameShowCamera_C",
+"x": 43215.18,
+"y": -8828.204,
+"z": 8382.509,
+"yaw": 110.13964
+},
+{
+"name": "GameShowCamera_C_1",
+"class": "GameShowCamera_C",
+"x": 15857.388,
+"y": 9756.244,
+"z": 1864.1597,
+"yaw": -35.521393
+},
+{
+"name": "GameShowCamera_C_10",
+"class": "GameShowCamera_C",
+"x": 22557.3,
+"y": -5267.626,
+"z": 5800.0,
+"yaw": 89.999954
+},
+{
+"name": "GameShowCamera_C_12",
+"class": "GameShowCamera_C",
+"x": 23491.658,
+"y": -14548.996,
+"z": 5110.0,
+"yaw": 117.23937
+},
+{
+"name": "GameShowCamera_C_13",
+"class": "GameShowCamera_C",
+"x": 29902.71,
+"y": -17162.898,
+"z": 7535.46,
+"yaw": 99.88901
+},
+{
+"name": "GameShowCamera_C_14",
+"class": "GameShowCamera_C",
+"x": -1524.7678,
+"y": 22402.482,
+"z": 794.403
+},
+{
+"name": "GameShowCamera_C_15",
+"class": "GameShowCamera_C",
+"x": -19428.459,
+"y": 38353.543,
+"z": 1537.1144
+},
+{
+"name": "GameShowCamera_C_16",
+"class": "GameShowCamera_C",
+"x": -31128.84,
+"y": 20166.916,
+"z": 4022.606
+},
+{
+"name": "GameShowCamera_C_18",
+"class": "GameShowCamera_C",
+"x": 23399.205,
+"y": 26005.883,
+"z": 1704.276,
+"yaw": -89.99994
+},
+{
+"name": "GameShowCamera_C_19",
+"class": "GameShowCamera_C",
+"x": -37008.46,
+"y": -3877.578,
+"z": 3455.7808,
+"yaw": -89.61414
+},
+{
+"name": "GameShowCamera_C_20",
+"class": "GameShowCamera_C",
+"x": -41007.99,
+"y": -8877.856,
+"z": 3481.7075,
+"yaw": -89.57971
+},
+{
+"name": "GameShowCamera_C_21",
+"class": "GameShowCamera_C",
+"x": -43852.04,
+"y": -25772.234,
+"z": 5404.9463
+},
+{
+"name": "GameShowCamera_C_22",
+"class": "GameShowCamera_C",
+"x": 40227.68,
+"y": -14228.7705,
+"z": 7991.196
+},
+{
+"name": "GameShowCamera_C_23",
+"class": "GameShowCamera_C",
+"x": 52546.918,
+"y": 21840.246,
+"z": 4525.6367,
+"yaw": 89.999954
+},
+{
+"name": "GameShowCamera_C_25",
+"class": "GameShowCamera_C",
+"x": -13630.096,
+"y": -21644.596,
+"z": 1537.6235
+},
+{
+"name": "GameShowCamera_C_26",
+"class": "GameShowCamera_C",
+"x": -5595.2266,
+"y": -40748.195,
+"z": 2821.5276
+},
+{
+"name": "GameShowCamera_C_27",
+"class": "GameShowCamera_C",
+"x": -6168.085,
+"y": -39815.242,
+"z": 1568.5922,
+"yaw": -44.999996
+},
+{
+"name": "GameShowCamera_C_28",
+"class": "GameShowCamera_C",
+"x": -4036.6587,
+"y": -24402.463,
+"z": 1624.9476,
+"yaw": -89.098946
+},
+{
+"name": "GameShowCamera_C_29",
+"class": "GameShowCamera_C",
+"x": 34978.457,
+"y": 30179.781,
+"z": 826.4783,
+"yaw": -155.00021
+},
+{
+"name": "GameShowCamera_C_3",
+"class": "GameShowCamera_C",
+"x": 39776.965,
+"y": 40743.918,
+"z": 1180.5435,
+"yaw": -83.86001
+},
+{
+"name": "GameShowCamera_C_30",
+"class": "GameShowCamera_C",
+"x": -4036.8186,
+"y": -23153.0,
+"z": 1624.9476,
+"yaw": 88.95667
+},
+{
+"name": "GameShowCamera_C_31",
+"class": "GameShowCamera_C",
+"x": 17323.566,
+"y": -12010.72,
+"z": 2380.129,
+"yaw": -89.99999
+},
+{
+"name": "GameShowCamera_C_32",
+"class": "GameShowCamera_C",
+"x": 2386.5613,
+"y": 1076.495,
+"z": 1762.192,
+"yaw": -152.41963
+},
+{
+"name": "GameShowCamera_C_33",
+"class": "GameShowCamera_C",
+"x": -2130.7034,
+"y": 1524.3036,
+"z": 1762.192,
+"yaw": -36.80754
+},
+{
+"name": "GameShowCamera_C_35",
+"class": "GameShowCamera_C",
+"x": 9549.018,
+"y": -34723.29,
+"z": 3320.5132,
+"yaw": 175.7014
+},
+{
+"name": "GameShowCamera_C_36",
+"class": "GameShowCamera_C",
+"x": 49978.207,
+"y": -5777.6924,
+"z": 8098.4805,
+"yaw": -79.99847
+},
+{
+"name": "GameShowCamera_C_38",
+"class": "GameShowCamera_C",
+"x": 28806.406,
+"y": 2716.0815,
+"z": 5129.128,
+"yaw": 114.589775
+},
+{
+"name": "GameShowCamera_C_39",
+"class": "GameShowCamera_C",
+"x": 25920.23,
+"y": 1983.3497,
+"z": 5180.014,
+"yaw": -130.56023
+},
+{
+"name": "GameShowCamera_C_4",
+"class": "GameShowCamera_C",
+"x": 30756.232,
+"y": -26876.744,
+"z": 5769.212,
+"yaw": -134.99974
+},
+{
+"name": "GameShowCamera_C_40",
+"class": "GameShowCamera_C",
+"x": 8233.833,
+"y": -13409.061,
+"z": 653.956,
+"yaw": 0.14883456
+},
+{
+"name": "GameShowCamera_C_43",
+"class": "GameShowCamera_C",
+"x": 21745.143,
+"y": -30262.182,
+"z": 4674.008
+},
+{
+"name": "GameShowCamera_C_45",
+"class": "GameShowCamera_C",
+"x": 4867.173,
+"y": 10773.892,
+"z": 864.3118,
+"yaw": -89.99999
+},
+{
+"name": "GameShowCamera_C_46",
+"class": "GameShowCamera_C",
+"x": 55442.67,
+"y": 9687.282,
+"z": 5435.797
+},
+{
+"name": "GameShowCamera_C_47",
+"class": "GameShowCamera_C",
+"x": 46169.09,
+"y": 34911.67,
+"z": 1276.6086,
+"yaw": 74.99978
+},
+{
+"name": "GameShowCamera_C_48",
+"class": "GameShowCamera_C",
+"x": 42930.5,
+"y": 32949.543,
+"z": 993.69257
+},
+{
+"name": "GameShowCamera_C_5",
+"class": "GameShowCamera_C",
+"x": -39397.906,
+"y": -16776.967,
+"z": 3630.7073,
+"yaw": 44.999992
+},
+{
+"name": "GameShowCamera_C_6",
+"class": "GameShowCamera_C",
+"x": -20320.0,
+"y": -34618.32,
+"z": 3335.0,
+"yaw": -84.22024
+},
+{
+"name": "GameShowCamera_C_9",
+"class": "GameShowCamera_C",
+"x": -256.686,
+"y": -2607.7441,
+"z": 1762.1919,
+"yaw": 84.499985
+},
+{
+"name": "GameShowCamera_C_97",
+"class": "GameShowCamera_C",
+"x": 16714.914,
+"y": 1253.7104,
+"z": 868.94543,
+"yaw": -91.16897
+},
+{
+"name": "GameShowCamera_C_98",
+"class": "GameShowCamera_C",
+"x": -10742.905,
+"y": -5088.3267,
+"z": 643.0148
+},
+{
+"name": "GameShowCamera_C_99",
+"class": "GameShowCamera_C",
+"x": 34436.676,
+"y": 11943.484,
+"z": 3818.105
+},
+{
+"name": "GameShowCamera_C_97",
+"class": "GameShowCamera_C",
+"x": -28100.064,
+"y": 9638.361,
+"z": 1338.3365
+},
+{
+"name": "GameShowCamera_C_98",
+"class": "GameShowCamera_C",
+"x": 21152.553,
+"y": 7328.9805,
+"z": 1084.568
+},
+{
+"name": "GameShowCamera10_492",
+"class": "GameShowCamera_C",
+"x": -14826.0,
+"y": -11058.0,
+"z": -8.0,
+"yaw": -90.00005
+},
+{
+"name": "GameShowCamera30",
+"class": "GameShowCamera_NoAnim_C",
+"x": -14992.0,
+"y": -13423.0,
+"z": 911.0,
+"yaw": 133.86911
+},
+{
+"name": "GameShowCamera42",
+"class": "GameShowCamera_C",
+"x": -14815.0,
+"y": -12692.0,
+"z": -3.0,
+"yaw": 74.99834
+},
+{
+"name": "GameShowCamera45_1486",
+"class": "GameShowCamera_C",
+"x": -19546.316,
+"y": -13404.984,
+"z": 1317.3733
+},
+{
+"name": "GameShowCamera41",
+"class": "GameShowCamera_Busted_C",
+"x": 36438.0,
+"y": -19992.0,
+"z": 7704.0,
+"yaw": -166.81673
+}
+]

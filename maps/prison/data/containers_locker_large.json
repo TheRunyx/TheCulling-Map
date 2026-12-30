@@ -1,0 +1,866 @@
+[
+{
+"name": "CabinetLarge_DualHinge109_201",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -26435.213,
+"y": -13600.132,
+"z": 2387.5332,
+"yaw": -54.580166,
+"info": "Tags: Storage, Tier1, NorthSewer"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge10",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6503.725,
+"y": 4827.1665,
+"z": 2569.3672,
+"yaw": 44.999992,
+"info": "Tags: Storage, Tier1, SouthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge100_5324",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -12082.008,
+"y": -21851.572,
+"z": 3349.9995,
+"yaw": -44.999657,
+"info": "Tags: Storage, Tier1, TowerNW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge101_7351",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -23257.783,
+"y": 8934.989,
+"z": 3370.0,
+"yaw": 45.000134,
+"info": "Tags: Storage, Tier1, TowerSW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge102_176387",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 15887.023,
+"y": -24022.92,
+"z": 2300.0002,
+"yaw": 98.19415,
+"info": "Tags: Storage, Tier1, Guard01"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge103",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 16048.027,
+"y": -23999.775,
+"z": 2300.0002,
+"yaw": 98.19415,
+"info": "Tags: Storage, Tier1, Guard01"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge104",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 16203.87,
+"y": -23977.312,
+"z": 2300.0002,
+"yaw": 98.19415,
+"info": "Tags: Storage, Tier1, Guard01"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge105",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 22521.998,
+"y": 12905.308,
+"z": 2548.9734,
+"yaw": 35.00065,
+"info": "Tags: Storage, Tier1, Guard03"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge106",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 22420.79,
+"y": 13049.8545,
+"z": 2548.9734,
+"yaw": 35.00065,
+"info": "Tags: Storage, Tier1, Guard03"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge107",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 1591.0583,
+"y": 16766.504,
+"z": 2367.4478,
+"yaw": -89.99988,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge108",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 1266.0583,
+"y": 16766.504,
+"z": 2367.4478,
+"yaw": -89.99988,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge109",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -273.93994,
+"y": 16766.5,
+"z": 2322.711,
+"yaw": -89.99988,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge110",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -598.93994,
+"y": 16766.5,
+"z": 2322.711,
+"yaw": -89.99988,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge111",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -698.93524,
+"y": 15481.501,
+"z": 2322.711,
+"yaw": 90.00021,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge112",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -373.93573,
+"y": 15481.501,
+"z": 2322.711,
+"yaw": 90.00021,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge113",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -478.9599,
+"y": 20006.209,
+"z": 2300.451,
+"yaw": 90.00023,
+"info": "Tags: Storage, Tier1, SewerSouth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge114",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -13515.614,
+"y": 21359.025,
+"z": 555.10205,
+"yaw": -44.99994,
+"info": "Tags: Storage, Tier1, CavernsWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge115",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9566.35,
+"y": -11163.933,
+"z": 2117.663,
+"yaw": 45.00025,
+"info": "Tags: Storage, Tier1, SewerNorthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge116",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9441.545,
+"y": -11286.614,
+"z": 2117.663,
+"yaw": 45.00025,
+"info": "Tags: Storage, Tier1, SewerNorthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge117",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -10734.233,
+"y": -9993.978,
+"z": 2072.4915,
+"yaw": 45.00025,
+"info": "Tags: Storage, Tier1, SewerNorthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge118",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -10879.19,
+"y": -9849.021,
+"z": 2072.4915,
+"yaw": 45.00025,
+"info": "Tags: Storage, Tier1, SewerNorthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge119",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9728.09,
+"y": -11325.739,
+"z": 2118.0847,
+"yaw": -44.99969,
+"info": "Tags: Storage, Tier1, SewerNorthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge120",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9607.883,
+"y": -11445.947,
+"z": 2118.0847,
+"yaw": -44.99969,
+"info": "Tags: Storage, Tier1, SewerNorthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge121",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 11060.444,
+"y": -10518.936,
+"z": 2073.0457,
+"yaw": 45.00024,
+"info": "Tags: Storage, Tier1, SewerNorthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge122",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 11170.048,
+"y": -10628.54,
+"z": 2073.0457,
+"yaw": 45.00024,
+"info": "Tags: Storage, Tier1, SewerNorthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge123",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 11272.573,
+"y": -10731.061,
+"z": 2073.0457,
+"yaw": 45.00024,
+"info": "Tags: Storage, Tier1, SewerNorthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge124",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 11382.177,
+"y": -10840.665,
+"z": 2073.0457,
+"yaw": 45.00024,
+"info": "Tags: Storage, Tier1, SewerNorthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge125",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -5291.346,
+"y": -12028.508,
+"z": 2601.5159,
+"yaw": -89.99968,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge126",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -5551.451,
+"y": -12028.484,
+"z": 2601.5159,
+"yaw": -89.99968,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge127",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -5416.454,
+"y": -11404.37,
+"z": 2601.5159,
+"yaw": 0.00025399993,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge128",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -5416.453,
+"y": -11594.37,
+"z": 2601.5159,
+"yaw": 0.00025399993,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge129",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -4791.627,
+"y": -12024.37,
+"z": 2999.7634,
+"yaw": -89.99968,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge130",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -5006.7627,
+"y": -12024.37,
+"z": 2999.7634,
+"yaw": -89.99968,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge131",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -4346.801,
+"y": -12943.69,
+"z": 2999.7632,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge132",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -4346.7954,
+"y": -12719.67,
+"z": 2999.7632,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge133",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -10229.918,
+"y": 15035.081,
+"z": 2615.001,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge134",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -10229.913,
+"y": 13945.081,
+"z": 2615.001,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge135",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -10229.913,
+"y": 14195.081,
+"z": 2615.001,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge136",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -10229.912,
+"y": 13595.081,
+"z": 2615.001,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge137",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9510.0,
+"y": 15280.0,
+"z": 3015.0,
+"yaw": -179.9996,
+"info": "Tags: Storage, Tier1, GasWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge142",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 4943.916,
+"y": -3880.327,
+"z": 2569.7964,
+"yaw": 135.00026,
+"info": "Tags: Storage, Tier1, CellBlock_NE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge143",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 4823.709,
+"y": -4000.5361,
+"z": 2569.7964,
+"yaw": 135.00026,
+"info": "Tags: Storage, Tier1, s"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge144",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 3925.753,
+"y": -4898.464,
+"z": 2569.7964,
+"yaw": 135.00026,
+"info": "Tags: Storage, Tier1, CellBlock_NE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge145",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 3805.5461,
+"y": -5018.673,
+"z": 2569.7964,
+"yaw": 135.00026,
+"info": "Tags: Storage, Tier1, CellBlock_NE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge146",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -12230.498,
+"y": -22000.064,
+"z": 3349.9995,
+"yaw": -44.999657,
+"info": "Tags: Storage, Tier1, TowerNW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge147",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -12283.534,
+"y": -22590.488,
+"z": 3349.9995,
+"yaw": 135.00038,
+"info": "Tags: Storage, Tier1, TowerNW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge148",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6930.14,
+"y": 893.5465,
+"z": 2569.9746,
+"yaw": -179.9995,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge149",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6930.1406,
+"y": 1067.5465,
+"z": 2569.9746,
+"yaw": -179.9995,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge150",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9035.639,
+"y": 1192.5262,
+"z": 2569.9746,
+"yaw": 0.00071999995,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge151",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9035.638,
+"y": 1002.52625,
+"z": 2569.9746,
+"yaw": 0.00071999995,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge152",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9034.098,
+"y": -898.4547,
+"z": 2569.9746,
+"yaw": 0.00026999984,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge153",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -9034.099,
+"y": -1072.4581,
+"z": 2569.9746,
+"yaw": 0.00026999984,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge154",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6932.7183,
+"y": -1197.4414,
+"z": 2569.9746,
+"yaw": -179.9991,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge155",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6932.7183,
+"y": -1007.44073,
+"z": 2569.9746,
+"yaw": -179.9991,
+"info": "Tags: Storage, Tier1, West"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge156",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -22650.617,
+"y": 8949.733,
+"z": 3370.0,
+"yaw": 135.00014,
+"info": "Tags: Storage, Tier1, TowerSW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge157",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -22533.947,
+"y": 9066.404,
+"z": 3370.0,
+"yaw": 135.00014,
+"info": "Tags: Storage, Tier1, TowerSW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge158",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 12361.86,
+"y": 22428.596,
+"z": 2810.0,
+"yaw": -22.49962,
+"info": "Tags: Storage, Tier1, TowerSE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge159",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 2549.6333,
+"y": -23921.139,
+"z": 3374.9998,
+"yaw": 0.0001829999,
+"info": "Tags: Storage, Tier1, GuardStationNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge160",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 2682.8425,
+"y": -24649.31,
+"z": 3374.9998,
+"yaw": 90.00019,
+"info": "Tags: Storage, Tier1, GuardStationNorth"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge161",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 6941.186,
+"y": -868.39154,
+"z": 2569.3467,
+"yaw": 0.000523,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge162",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 6940.2285,
+"y": -1062.2118,
+"z": 2569.3467,
+"yaw": 0.000523,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge163",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9034.052,
+"y": -1197.6176,
+"z": 2569.3467,
+"yaw": -179.99924,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge164",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9034.051,
+"y": -993.1717,
+"z": 2569.3467,
+"yaw": -179.99924,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge165",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9036.895,
+"y": 881.2972,
+"z": 2569.55,
+"yaw": -179.99971,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge166",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9036.896,
+"y": 1077.7941,
+"z": 2569.55,
+"yaw": -179.99971,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge167",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 6947.7812,
+"y": 1191.5027,
+"z": 2569.3467,
+"yaw": 0.00091899995,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge168",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 6947.7812,
+"y": 985.2882,
+"z": 2569.3467,
+"yaw": 0.00091899995,
+"info": "Tags: Storage, Tier1, East"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge169",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -23917.26,
+"y": -2935.781,
+"z": 4140.0,
+"yaw": 0.0001829999,
+"info": "Tags: Storage, Tier1, GuardStationWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge170",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -23907.256,
+"y": -3660.7832,
+"z": 4140.0,
+"yaw": 90.00019,
+"info": "Tags: Storage, Tier1, GuardStationWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge171_7166",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -15186.488,
+"y": 16210.753,
+"z": 4716.3716,
+"yaw": -171.80562,
+"info": "Tags: Storage, Tier1, Guard02"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge172_7167",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -15209.632,
+"y": 16371.757,
+"z": 4716.3716,
+"yaw": -171.80562,
+"info": "Tags: Storage, Tier1, Guard02"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge173_7168",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -15285.55,
+"y": 16898.771,
+"z": 4716.3716,
+"yaw": -171.80562,
+"info": "Tags: Storage, Tier1, Guard02"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge174",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 13751.344,
+"y": 22540.203,
+"z": 4458.908,
+"yaw": 157.50035,
+"info": "Tags: Storage, Tier1, TowerSE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge175",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 12304.432,
+"y": 22668.855,
+"z": 4458.908,
+"yaw": -22.49962,
+"info": "Tags: Storage, Tier1, TowerSE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge176",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 21006.854,
+"y": -2532.629,
+"z": 4504.6157,
+"yaw": -44.999718,
+"info": "Tags: Storage, Tier1, TowerNE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge177",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 21508.693,
+"y": -2140.4814,
+"z": 4504.6157,
+"yaw": -134.99971,
+"info": "Tags: Storage, Tier1, TowerNE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge178",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -11604.707,
+"y": -22123.809,
+"z": 5000.0005,
+"yaw": -134.99965,
+"info": "Tags: Storage, Tier1, TowerNW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge179",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -12057.26,
+"y": -21664.193,
+"z": 5000.0005,
+"yaw": -134.99965,
+"info": "Tags: Storage, Tier1, TowerNW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge180",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -12124.437,
+"y": -22657.656,
+"z": 5000.0005,
+"yaw": 135.00038,
+"info": "Tags: Storage, Tier1, TowerNW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge181",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -23488.38,
+"y": 8958.953,
+"z": 5020.0,
+"yaw": 45.000134,
+"info": "Tags: Storage, Tier1, TowerSW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge182",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -22932.168,
+"y": 8460.517,
+"z": 5020.0,
+"yaw": 135.00014,
+"info": "Tags: Storage, Tier1, TowerSW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge183",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -22504.375,
+"y": 8881.248,
+"z": 5020.0,
+"yaw": 135.00014,
+"info": "Tags: Storage, Tier1, TowerSW"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge2",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 6856.01,
+"y": 6587.83,
+"z": 2570.0012,
+"yaw": -44.99994,
+"info": "Tags: Storage, Tier1, SouthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge3",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9250.327,
+"y": 6564.4673,
+"z": 3169.135,
+"yaw": -134.99971,
+"info": "Tags: Storage, Tier1, SouthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge4",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6965.549,
+"y": 5281.938,
+"z": 2569.3672,
+"yaw": 44.999992,
+"info": "Tags: Storage, Tier1, SouthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge5",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -7139.6914,
+"y": 5456.0806,
+"z": 2569.3672,
+"yaw": 44.999992,
+"info": "Tags: Storage, Tier1, SouthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge6",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -7325.6284,
+"y": 5642.026,
+"z": 2569.3672,
+"yaw": 44.999992,
+"info": "Tags: Storage, Tier1, SouthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge8",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 9102.202,
+"y": 6712.5596,
+"z": 3169.135,
+"yaw": -134.99971,
+"info": "Tags: Storage, Tier1, SouthEast"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge9",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -6347.2637,
+"y": 4670.701,
+"z": 2569.3672,
+"yaw": 44.999992,
+"info": "Tags: Storage, Tier1, SouthWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge94",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": -2508.0127,
+"y": 12783.171,
+"z": 3003.8325,
+"yaw": -89.99988,
+"info": "Tags: Storage, Tier1, RecWest"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge95_8905",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 12907.084,
+"y": 22490.545,
+"z": 2810.0,
+"yaw": -112.499626,
+"info": "Tags: Storage, Tier1, TowerSE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge96",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 22038.424,
+"y": -3217.8726,
+"z": 2854.3804,
+"yaw": 135.00014,
+"info": "Tags: Storage, Tier1, TowerNE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge97",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 20839.201,
+"y": -2881.962,
+"z": 2854.3804,
+"yaw": -44.999718,
+"info": "Tags: Storage, Tier1, TowerNE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge98",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 20961.027,
+"y": -2763.015,
+"z": 2854.3804,
+"yaw": -44.999718,
+"info": "Tags: Storage, Tier1, TowerNE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge99_9347",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 12856.722,
+"y": 22941.23,
+"z": 2810.0,
+"yaw": -112.49917,
+"info": "Tags: Storage, Tier1, TowerSE"
+},
+{
+"name": "Storage_CabinetLarge_DualHinge_431",
+"class": "Storage_CabinetLarge_DualHinge_C",
+"x": 6715.1323,
+"y": 6448.1597,
+"z": 2570.0012,
+"yaw": -44.99994,
+"info": "Tags: Storage, Tier1, SouthEast"
+}
+]

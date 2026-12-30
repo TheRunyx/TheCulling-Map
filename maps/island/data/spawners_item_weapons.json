@@ -1,0 +1,167 @@
+[
+{
+"name": "WeaponSpawnerSimple10",
+"class": "WeaponSpawnerSimple_C",
+"x": -17309.078,
+"y": 34844.746,
+"z": 292.7028,
+"yaw": 89.30122,
+"weapon": "Tanto Knife",
+"weaponClass": "WeapTantoKnife_C",
+"info": "Weapon: Tanto Knife (WeapTantoKnife_C)"
+},
+{
+"name": "WeaponSpawnerSimple11",
+"class": "WeaponSpawnerSimple_C",
+"x": -16307.992,
+"y": -13075.496,
+"z": 1013.9748,
+"yaw": -10.565018,
+"weapon": "Tonfa",
+"weaponClass": "WeapTonfa_C",
+"info": "Weapon: Tonfa (WeapTonfa_C)"
+},
+{
+"name": "WeaponSpawnerSimple12",
+"class": "WeaponSpawnerSimple_C",
+"x": 14858.287,
+"y": -45532.465,
+"z": 44.16546,
+"yaw": 59.061443,
+"weapon": "Tonfa",
+"weaponClass": "WeapTonfa_C",
+"info": "Weapon: Tonfa (WeapTonfa_C)"
+},
+{
+"name": "WeaponSpawnerSimple13",
+"class": "WeaponSpawnerSimple_C",
+"x": 42392.953,
+"y": 23506.723,
+"z": 897.71796,
+"yaw": 0.00013698063,
+"weapon": "Hammer",
+"weaponClass": "WeapHammer_C",
+"info": "Weapon: Hammer (WeapHammer_C)"
+},
+{
+"name": "WeaponSpawnerSimple14",
+"class": "WeaponSpawnerSimple_C",
+"x": 12146.74,
+"y": 37715.363,
+"z": 807.41876,
+"yaw": -125.7364,
+"weapon": "Hammer",
+"weaponClass": "WeapHammer_C",
+"info": "Weapon: Hammer (WeapHammer_C)"
+},
+{
+"name": "WeaponSpawnerSimple2_597",
+"class": "WeaponSpawnerSimple_C",
+"x": 22591.135,
+"y": 13876.204,
+"z": 432.81317,
+"yaw": 131.60101,
+"weapon": "Machete",
+"weaponClass": "WeapMachete_C",
+"info": "Weapon: Machete (WeapMachete_C) - blueprint default"
+},
+{
+"name": "WeaponSpawnerSimple3",
+"class": "WeaponSpawnerSimple_C",
+"x": 27046.332,
+"y": 26880.965,
+"z": 176.71643,
+"yaw": -179.46028,
+"weapon": "Pitchfork",
+"weaponClass": "WeapPitchfork_C",
+"info": "Weapon: Pitchfork (WeapPitchfork_C)"
+},
+{
+"name": "WeaponSpawnerSimple4",
+"class": "WeaponSpawnerSimple_C",
+"x": -26477.305,
+"y": -33728.273,
+"z": 2942.7747,
+"yaw": -70.25836,
+"weapon": "Pitchfork",
+"weaponClass": "WeapPitchfork_C",
+"info": "Weapon: Pitchfork (WeapPitchfork_C)"
+},
+{
+"name": "WeaponSpawnerSimple5",
+"class": "WeaponSpawnerSimple_C",
+"x": 10606.723,
+"y": -33426.754,
+"z": 1885.8269,
+"yaw": -179.46028,
+"weapon": "Brass Knuckles",
+"weaponClass": "WeapBrassKnuckles_C",
+"info": "Weapon: Brass Knuckles (WeapBrassKnuckles_C)"
+},
+{
+"name": "WeaponSpawnerSimple6",
+"class": "WeaponSpawnerSimple_C",
+"x": -36018.24,
+"y": 27026.828,
+"z": 612.27844,
+"yaw": -154.95447,
+"weapon": "Brass Knuckles",
+"weaponClass": "WeapBrassKnuckles_C",
+"info": "Weapon: Brass Knuckles (WeapBrassKnuckles_C)"
+},
+{
+"name": "WeaponSpawnerSimple7",
+"class": "WeaponSpawnerSimple_C",
+"x": 33307.656,
+"y": 671.7158,
+"z": 4259.542,
+"yaw": 112.70193,
+"weapon": "Camp Hatchet",
+"weaponClass": "WeapCampHatchet_C",
+"info": "Weapon: Camp Hatchet (WeapCampHatchet_C)"
+},
+{
+"name": "WeaponSpawnerSimple8",
+"class": "WeaponSpawnerSimple_C",
+"x": 18354.691,
+"y": -18821.145,
+"z": 1848.3414,
+"yaw": -48.874447,
+"weapon": "Camp Hatchet",
+"weaponClass": "WeapCampHatchet_C",
+"info": "Weapon: Camp Hatchet (WeapCampHatchet_C)"
+},
+{
+"name": "WeaponSpawnerSimple9",
+"class": "WeaponSpawnerSimple_C",
+"x": 45478.79,
+"y": -16829.117,
+"z": 6082.247,
+"yaw": 163.13942,
+"weapon": "Tanto Knife",
+"weaponClass": "WeapTantoKnife_C",
+"info": "Weapon: Tanto Knife (WeapTantoKnife_C)"
+},
+{
+"name": "WeaponSpawnerSimple_206",
+"class": "WeaponSpawnerSimple_C",
+"x": -36038.734,
+"y": 15050.706,
+"z": 572.7583,
+"yaw": -124.479355,
+"weapon": "Machete",
+"weaponClass": "WeapMachete_C",
+"info": "Weapon: Machete (WeapMachete_C) - blueprint default"
+},
+{
+"name": "WeaponSpawnerSimple15_66",
+"class": "WeaponSpawnerSimple_C",
+"x": -18856.414,
+"y": -13532.75,
+"z": 548.2924,
+"yaw": -53.06497,
+"weapon": "Crowbar",
+"weaponClass": "WeapCrowbar_C",
+"info": "Weapon: Crowbar (WeapCrowbar_C)"
+}
+]

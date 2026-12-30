@@ -1,0 +1,161 @@
+[
+{
+"name": "FuncRecycler",
+"class": "MedStation_C",
+"x": 28408.537,
+"y": -14781.916,
+"z": 7498.5825,
+"yaw": -0.00033569333
+},
+{
+"name": "FuncRecycler22",
+"class": "MedStation_C",
+"x": -13691.945,
+"y": -24433.896,
+"z": 932.7463,
+"yaw": 3.5217955
+},
+{
+"name": "FuncRecycler23",
+"class": "MedStation_C",
+"x": -31540.0,
+"y": -26632.555,
+"z": 3130.4458,
+"yaw": -90.000465
+},
+{
+"name": "FuncRecycler25",
+"class": "MedStation_C",
+"x": -39275.0,
+"y": -5725.0107,
+"z": 3114.3538,
+"yaw": -0.00036621094
+},
+{
+"name": "FuncRecycler26",
+"class": "MedStation_C",
+"x": -31340.0,
+"y": 9681.904,
+"z": -10.821259,
+"yaw": -90.000336
+},
+{
+"name": "FuncRecycler27",
+"class": "MedStation_C",
+"x": -30930.7,
+"y": 20200.361,
+"z": 3405.262,
+"yaw": 178.57535
+},
+{
+"name": "FuncRecycler28",
+"class": "MedStation_C",
+"x": -1437.0192,
+"y": 23751.39,
+"z": 114.839905,
+"yaw": -90.00042
+},
+{
+"name": "FuncRecycler29",
+"class": "MedStation_C",
+"x": 34624.496,
+"y": 26116.28,
+"z": 296.66806,
+"yaw": 89.99942
+},
+{
+"name": "FuncRecycler30",
+"class": "MedStation_C",
+"x": 34445.023,
+"y": 10768.648,
+"z": 2689.7983,
+"yaw": -89.99991
+},
+{
+"name": "FuncRecycler32",
+"class": "MedStation_C",
+"x": 49982.047,
+"y": 1168.1542,
+"z": 4191.2256,
+"yaw": 8.899999e-05
+},
+{
+"name": "FuncRecycler7",
+"class": "MedStation_C",
+"x": 40039.062,
+"y": -14763.8125,
+"z": 7699.2285,
+"yaw": 89.99968
+},
+{
+"name": "MedStation",
+"class": "MedStation_C",
+"x": -12912.846,
+"y": -3182.712,
+"z": 361.22867,
+"yaw": 90.444885
+},
+{
+"name": "MedStation2",
+"class": "MedStation_C",
+"x": 5780.0,
+"y": 11015.0,
+"z": 195.00003,
+"yaw": 0.00016699999
+},
+{
+"name": "MedStation3",
+"class": "MedStation_C",
+"x": 16806.984,
+"y": 3914.0,
+"z": 499.0
+},
+{
+"name": "MedStation4_981",
+"class": "MedStation_C",
+"x": 53440.0,
+"y": 24615.0,
+"z": 3490.0,
+"yaw": -179.99995
+},
+{
+"name": "MedStation5",
+"class": "MedStation_C",
+"x": -42815.0,
+"y": -27665.0,
+"z": 4695.0,
+"yaw": 6.899997e-05
+},
+{
+"name": "MedStation6",
+"class": "MedStation_C",
+"x": -6861.157,
+"y": -41403.645,
+"z": 1536.4313,
+"yaw": 90.3862
+},
+{
+"name": "MedStation7",
+"class": "MedStation_C",
+"x": 31643.143,
+"y": -24419.148,
+"z": 4845.0938,
+"yaw": 0.710244
+},
+{
+"name": "MedStation8",
+"class": "MedStation_C",
+"x": 16633.898,
+"y": -10235.157,
+"z": 1435.4026,
+"yaw": 89.062355
+},
+{
+"name": "MedStation9_453",
+"class": "MedStation_C",
+"x": -46434.965,
+"y": 29472.84,
+"z": 539.2137,
+"yaw": 43.594917
+}
+]

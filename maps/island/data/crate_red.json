@@ -1,0 +1,702 @@
+[
+{
+"name": "CrateSpawner_Explosives_C_95",
+"class": "CrateSpawner_Explosives_C",
+"x": -2044.4973,
+"y": 24056.502,
+"z": 525.80334,
+"yaw": -179.99976,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_Airport_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_71",
+"class": "CrateSpawner_Explosives_C",
+"x": 17950.0,
+"y": -8300.0,
+"z": 1550.0,
+"yaw": 134.99986,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E1_Bunker_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_72",
+"class": "CrateSpawner_Explosives_C",
+"x": 32488.566,
+"y": 11122.56,
+"z": 4349.998,
+"yaw": -50.00059,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives4",
+"class": "CrateSpawner_Explosives_C",
+"x": 54195.926,
+"y": 25347.785,
+"z": 3940.0,
+"yaw": 74.99841,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E2",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_69",
+"class": "CrateSpawner_Explosives_C",
+"x": 18579.066,
+"y": 1429.2599,
+"z": 0.000107,
+"yaw": 134.99986,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_E2_Bunker_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_90",
+"class": "CrateSpawner_Explosives_C",
+"x": -4712.6357,
+"y": -42384.445,
+"z": 150.00078,
+"yaw": 0.04749775,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LotContainer_Explosives12",
+"class": "CrateSpawner_Explosives_C",
+"x": -3881.1892,
+"y": -41533.188,
+"z": 150.00078,
+"yaw": -178.53296,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LotContainer_Explosives2",
+"class": "CrateSpawner_Explosives_C",
+"x": -5293.582,
+"y": -42697.37,
+"z": 2936.0198,
+"yaw": 91.253204,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_86",
+"class": "CrateSpawner_Explosives_C",
+"x": -15284.994,
+"y": -27384.998,
+"z": 1511.0099,
+"yaw": 139.99998,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_NW1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_76",
+"class": "CrateSpawner_Explosives_C",
+"x": 31347.576,
+"y": -25095.555,
+"z": 5900.0,
+"yaw": -22.49974,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LootContainer_Bunkers43",
+"class": "CrateSpawner_Explosives_C",
+"x": 31607.062,
+"y": -27137.424,
+"z": 4900.0,
+"info": "Red Crate | Tags: HotelV1 | Spawn Chance: {chance} | Level: Dynamic_N_Hotel_v1",
+"yaw": -158.51854,
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_74",
+"class": "CrateSpawner_Explosives_C",
+"x": 36713.234,
+"y": 26081.633,
+"z": 348.6572,
+"yaw": 44.99994,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_SE1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_78",
+"class": "CrateSpawner_Explosives_C",
+"x": -31150.0,
+"y": 21200.0,
+"z": 3450.0,
+"yaw": -44.999996,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_SW1_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_82",
+"class": "CrateSpawner_Explosives_C",
+"x": -33188.598,
+"y": 9702.924,
+"z": 500.0,
+"yaw": 89.99975,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W2_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_84",
+"class": "CrateSpawner_Explosives_C",
+"x": -32416.89,
+"y": -25499.994,
+"z": 3200.0,
+"yaw": -45.000126,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W3_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_101",
+"class": "CrateSpawner_Explosives_C",
+"x": -39774.406,
+"y": -3623.3975,
+"z": 3200.0,
+"yaw": 36.507374,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_102",
+"class": "CrateSpawner_Explosives_C",
+"x": -37775.0,
+"y": -2410.0,
+"z": 3200.0,
+"yaw": -56.422592,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_Lab_OutBuildings_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_98",
+"class": "CrateSpawner_Explosives_C",
+"x": -39169.105,
+"y": -7718.3525,
+"z": 3600.0,
+"yaw": 134.99971,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_Lab_v1",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "LotContainer_Explosives3",
+"class": "CrateSpawner_Explosives_C",
+"x": -43144.188,
+"y": -27841.285,
+"z": 4700.0,
+"yaw": -0.00021362303,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Dynamic_W_PowerRelay",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_10",
+"class": "CrateSpawner_Explosives_C",
+"x": -39181.844,
+"y": 10818.507,
+"z": 55.626495,
+"yaw": -44.999996,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_11",
+"class": "CrateSpawner_Explosives_C",
+"x": -24811.322,
+"y": 19108.838,
+"z": 3379.4321,
+"yaw": 179.9999,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_12",
+"class": "CrateSpawner_Explosives_C",
+"x": 15075.299,
+"y": 6633.1177,
+"z": -27.693695,
+"yaw": 134.99986,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_14",
+"class": "CrateSpawner_Explosives_C",
+"x": 10106.413,
+"y": -32723.875,
+"z": 1900.0,
+"yaw": -96.215576,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_15",
+"class": "CrateSpawner_Explosives_C",
+"x": 41205.805,
+"y": 2074.7285,
+"z": 4200.0,
+"yaw": -91.23462,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_16",
+"class": "CrateSpawner_Explosives_C",
+"x": 31150.0,
+"y": 700.0,
+"z": 4170.0,
+"yaw": 134.99998,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_17",
+"class": "CrateSpawner_Explosives_C",
+"x": -20413.969,
+"y": -9074.807,
+"z": 3302.1099,
+"yaw": -63.37123,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_18",
+"class": "CrateSpawner_Explosives_C",
+"x": -27501.855,
+"y": 3451.805,
+"z": 3161.2427,
+"yaw": 134.99998,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_19",
+"class": "CrateSpawner_Explosives_C",
+"x": 23364.553,
+"y": 26185.824,
+"z": 904.1881,
+"yaw": 144.56612,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_2",
+"class": "CrateSpawner_Explosives_C",
+"x": -40828.4,
+"y": 17465.39,
+"z": 329.75043,
+"yaw": -157.7234,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_20",
+"class": "CrateSpawner_Explosives_C",
+"x": 22349.55,
+"y": -3899.1616,
+"z": 4076.9072,
+"yaw": 119.78933,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_22",
+"class": "CrateSpawner_Explosives_C",
+"x": -20024.76,
+"y": 37281.996,
+"z": 704.188,
+"yaw": -44.999996,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_23",
+"class": "CrateSpawner_Explosives_C",
+"x": 15242.363,
+"y": 34123.434,
+"z": 630.89795,
+"yaw": 0.0,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_24",
+"class": "CrateSpawner_Explosives_C",
+"x": 17233.906,
+"y": -33764.65,
+"z": 2625.133,
+"yaw": 89.99994,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_25",
+"class": "CrateSpawner_Explosives_C",
+"x": 18171.328,
+"y": -19803.773,
+"z": 1557.604,
+"yaw": 133.79778,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_26",
+"class": "CrateSpawner_Explosives_C",
+"x": -24186.082,
+"y": -35136.426,
+"z": 2334.622,
+"yaw": 44.999817,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_27",
+"class": "CrateSpawner_Explosives_C",
+"x": 8929.331,
+"y": 18509.975,
+"z": 1586.3596,
+"yaw": 89.99994,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_28",
+"class": "CrateSpawner_Explosives_C",
+"x": -26554.656,
+"y": -11230.751,
+"z": 1454.4451,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_29",
+"class": "CrateSpawner_Explosives_C",
+"x": 15538.85,
+"y": -6169.129,
+"z": 707.3082,
+"yaw": -93.17276,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_3",
+"class": "CrateSpawner_Explosives_C",
+"x": -35195.0,
+"y": 27070.0,
+"z": 650.0,
+"yaw": -159.21895,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_30",
+"class": "CrateSpawner_Explosives_C",
+"x": 43881.63,
+"y": 33720.64,
+"z": 273.76498,
+"yaw": -50.594254,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_32",
+"class": "CrateSpawner_Explosives_C",
+"x": 368.6548,
+"y": -12350.0,
+"z": 73.989044,
+"yaw": 0.0,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_6",
+"class": "CrateSpawner_Explosives_C",
+"x": -11937.057,
+"y": 27278.34,
+"z": 59.466354,
+"yaw": -134.56076,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_67",
+"class": "CrateSpawner_Explosives_C",
+"x": -6165.584,
+"y": -23772.842,
+"z": 904.1881,
+"yaw": 44.99984,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_7",
+"class": "CrateSpawner_Explosives_C",
+"x": 1491.9591,
+"y": -36815.168,
+"z": 27.915356,
+"yaw": -134.99998,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_8",
+"class": "CrateSpawner_Explosives_C",
+"x": -23164.855,
+"y": -20542.596,
+"z": 3322.3936,
+"yaw": -89.99999,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_9",
+"class": "CrateSpawner_Explosives_C",
+"x": -24824.068,
+"y": -1031.0662,
+"z": 2987.1082,
+"yaw": 0.0,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives11",
+"class": "CrateSpawner_Explosives_C",
+"x": -16151.483,
+"y": -15486.862,
+"z": 902.8641,
+"yaw": -26.867111,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives13",
+"class": "CrateSpawner_Explosives_C",
+"x": -3186.9802,
+"y": -42321.086,
+"z": 1700.0004,
+"yaw": 123.85178,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives5",
+"class": "CrateSpawner_Explosives_C",
+"x": 24139.021,
+"y": 15214.969,
+"z": 69.05936,
+"yaw": -33.668533,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives6",
+"class": "CrateSpawner_Explosives_C",
+"x": 40745.145,
+"y": 41561.77,
+"z": 35.83706,
+"yaw": -90.29443,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives7",
+"class": "CrateSpawner_Explosives_C",
+"x": 44159.52,
+"y": 31777.15,
+"z": 2371.1643,
+"yaw": -90.29444,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives8",
+"class": "CrateSpawner_Explosives_C",
+"x": -19177.586,
+"y": 16731.436,
+"z": 121.929214,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "LotContainer_Explosives9",
+"class": "CrateSpawner_Explosives_C",
+"x": -36662.77,
+"y": 14285.74,
+"z": 431.03735,
+"yaw": -17.166424,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Pickups_New",
+"chance": {
+"normal": "5.6 %",
+"lightning": "7.3 %"
+}
+},
+{
+"name": "CrateSpawner_Explosives_C_68",
+"class": "CrateSpawner_Explosives_C",
+"x": 27876.695,
+"y": -14169.186,
+"z": 7500.0,
+"yaw": -49.599888,
+"info": "Red Crate | Spawn Chance: {chance} | Level: Static_VistaBunker",
+"chance": {
+"normal": "5.6 %",
+"lightning": "not used in this mode"
+}
+}
+]

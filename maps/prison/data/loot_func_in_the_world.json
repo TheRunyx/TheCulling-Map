@@ -1,0 +1,242 @@
+[
+{
+"name": "FunkSpawner20",
+"class": "AreaItemSpawner",
+"x": -16125.0,
+"y": 21485.0,
+"z": 715.0,
+"info": "Spawns 3 pickups inside its area | Level: Cave",
+"box": [
+128.0,
+128.0
+]
+},
+{
+"name": "FunkSpawner10",
+"class": "AreaItemSpawner",
+"x": 11440.0,
+"y": 9120.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner11",
+"class": "AreaItemSpawner",
+"x": 11440.0,
+"y": 21110.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner12",
+"class": "AreaItemSpawner",
+"x": -1330.0,
+"y": 13510.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner13_13",
+"class": "AreaItemSpawner",
+"x": -1330.0,
+"y": 25500.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner14",
+"class": "AreaItemSpawner",
+"x": -14810.0,
+"y": 6460.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner15_16",
+"class": "AreaItemSpawner",
+"x": -14810.0,
+"y": 18450.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner16_19",
+"class": "AreaItemSpawner",
+"x": -24210.0,
+"y": -5530.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner17_20",
+"class": "AreaItemSpawner",
+"x": -24210.0,
+"y": 6460.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner18",
+"class": "AreaItemSpawner",
+"x": -13160.0,
+"y": -18380.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner19_23",
+"class": "AreaItemSpawner",
+"x": -13160.0,
+"y": -6390.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner4",
+"class": "AreaItemSpawner",
+"x": -940.0,
+"y": -25820.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner5_1",
+"class": "AreaItemSpawner",
+"x": -940.0,
+"y": -13830.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner6_4",
+"class": "AreaItemSpawner",
+"x": 11520.0,
+"y": -21120.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner7_5",
+"class": "AreaItemSpawner",
+"x": 11520.0,
+"y": -9130.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner8_8",
+"class": "AreaItemSpawner",
+"x": 23270.0,
+"y": -3490.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner9",
+"class": "AreaItemSpawner",
+"x": 23270.0,
+"y": 8500.0,
+"z": 20000.0,
+"info": "Spawns 3 pickups inside its area | Level: Pickups",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner21",
+"class": "AreaItemSpawner",
+"x": 10240.0,
+"y": -12020.0,
+"z": 2435.0,
+"info": "Spawns 3 pickups inside its area | Level: Sewer",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner22",
+"class": "AreaItemSpawner",
+"x": -10740.0,
+"y": -9670.0,
+"z": 2110.0,
+"info": "Spawns 3 pickups inside its area | Level: Sewer",
+"box": [
+3200.0,
+3200.0
+]
+},
+{
+"name": "FunkSpawner23",
+"class": "AreaItemSpawner",
+"x": 100.0,
+"y": 9825.0,
+"z": 2500.0,
+"info": "Spawns 3 pickups inside its area | Level: Sewer",
+"box": [
+3200.0,
+3200.0
+]
+}
+]

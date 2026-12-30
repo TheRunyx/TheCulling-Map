@@ -1,0 +1,52 @@
+[
+{
+"name": "CrateSpawner_RandoAirDrop2",
+"class": "CrateSpawner_RandoAirDrop_C",
+"x": 8501.492,
+"y": 12218.133,
+"z": 2781.6428,
+"yaw": -23.913614,
+"info": "Loot Express | Level: Event1_Rooftops",
+"logo": "icons/event_loot_express.png"
+},
+{
+"name": "CrateSpawner_RandoAirDrop3",
+"class": "CrateSpawner_RandoAirDrop_C",
+"x": 9924.925,
+"y": -49.517902,
+"z": 2992.557,
+"yaw": 89.78778,
+"info": "Loot Express | Level: Event1_Rooftops",
+"logo": "icons/event_loot_express.png"
+},
+{
+"name": "CrateSpawner_RandoAirDrop4",
+"class": "CrateSpawner_RandoAirDrop_C",
+"x": -14293.33,
+"y": -23.190428,
+"z": 2929.1157,
+"yaw": 0.5686984,
+"info": "Loot Express | Level: Event1_Rooftops",
+"logo": "icons/event_loot_express.png"
+},
+{
+"name": "CrateSpawner_RandoAirDrop5",
+"class": "CrateSpawner_RandoAirDrop_C",
+"x": 327.80685,
+"y": 12247.776,
+"z": 3019.7449,
+"yaw": -44.999996,
+"info": "Loot Express | Level: Event1_Rooftops",
+"logo": "icons/event_loot_express.png"
+},
+{
+"name": "CrateSpawner_RandoAirDrop_126",
+"class": "CrateSpawner_RandoAirDrop_C",
+"x": -3515.7495,
+"y": -10512.768,
+"z": 3017.9832,
+"yaw": -137.78925,
+"info": "Loot Express | Level: Event1_Rooftops",
+"logo": "icons/event_loot_express.png"
+}
+]

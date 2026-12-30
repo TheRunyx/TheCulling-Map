@@ -1,0 +1,193 @@
+[
+{
+"name": "FridgeLarge_LeftHinge",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -5180.0,
+"y": -40740.0,
+"z": 1700.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge10",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -41895.0,
+"y": -7381.7715,
+"z": 3200.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge11",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -40170.0,
+"y": -7300.0,
+"z": 3600.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge12",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 31798.062,
+"y": -26693.836,
+"z": 4900.0,
+"yaw": -0.00018310547,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge13",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 32941.72,
+"y": -25116.176,
+"z": 5899.9985,
+"yaw": -89.99994,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge14",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -14569.0,
+"y": -25688.0,
+"z": 1100.0,
+"yaw": 179.99986,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge15",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -37347.71,
+"y": -3140.0,
+"z": 3200.0,
+"yaw": -89.99999,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge16",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -32490.0,
+"y": -25800.0,
+"z": 3200.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge17",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -11937.9,
+"y": -3214.9998,
+"z": 350.0,
+"yaw": -89.99999,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge18",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -31936.12,
+"y": 21248.512,
+"z": 3450.0,
+"yaw": -49.999615,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge19",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 4643.1523,
+"y": 11638.373,
+"z": 600.2635,
+"yaw": 89.99982,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge2",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -14568.0,
+"y": -25369.0,
+"z": 1100.0,
+"yaw": 179.99986,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge20",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 36585.0,
+"y": 25960.0,
+"z": 347.82922,
+"yaw": 179.99994,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge21",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -32340.0,
+"y": 8920.0,
+"z": 100.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge3",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 31764.299,
+"y": -27652.387,
+"z": 5900.0264,
+"yaw": 3.1999993e-05,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge4",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -41895.0,
+"y": -7085.6006,
+"z": 3200.0,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge5",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -42427.94,
+"y": -28257.201,
+"z": 4701.8203,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge6_424",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 54529.0,
+"y": 25375.0,
+"z": 3940.0,
+"yaw": 89.99994,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge7",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -2845.553,
+"y": 23975.9,
+"z": 125.73575,
+"yaw": -179.99995,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge8",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 50905.996,
+"y": 731.4758,
+"z": 4191.191,
+"yaw": -6.1035153e-05,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "FridgeLarge_LeftHinge9_1065",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": 52200.0,
+"y": 2109.9998,
+"z": 4190.0,
+"yaw": -179.99995,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+},
+{
+"name": "Storage_FridgeLarge_LeftHinge_492",
+"class": "Storage_FridgeLarge_LeftHinge_C",
+"x": -17217.443,
+"y": -13597.028,
+"z": 1004.20746,
+"yaw": 89.999954,
+"info": "Chance to spawn F.U.N.C. (former contestant) in the fridge: 50 %"
+}
+]

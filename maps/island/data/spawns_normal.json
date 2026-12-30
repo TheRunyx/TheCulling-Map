@@ -1,0 +1,162 @@
+[
+{
+"name": "SpawnsDecentral-teamA",
+"class": "PlayerStart",
+"x": -38216.664,
+"y": -37864.31,
+"z": 5770.2734,
+"group": "TeamA",
+"info": "Tags: SpawnsDecentral, Team08 | Group: TeamA",
+"yaw": 123.8162
+},
+{
+"name": "SpawnsDecentral-teamA_0",
+"class": "PlayerStart",
+"x": 12884.977,
+"y": -17323.262,
+"z": 625.38416,
+"group": "TeamA",
+"info": "Tags: SpawnsDecentral, Team01 | Group: TeamA",
+"yaw": 92.34899
+},
+{
+"name": "SpawnsDecentral-teamB",
+"class": "PlayerStart",
+"x": 49841.94,
+"y": -7813.348,
+"z": 7354.784,
+"group": "TeamB",
+"info": "Tags: SpawnsDecentral, Team01 | Group: TeamB",
+"yaw": -110.00018
+},
+{
+"name": "SpawnsDecentral-teamB_8",
+"class": "PlayerStart",
+"x": 10304.348,
+"y": 12798.222,
+"z": 316.43835,
+"group": "TeamB",
+"info": "Tags: SpawnsDecentral, Team04 | Group: TeamB",
+"yaw": -139.43103
+},
+{
+"name": "SpawnsDecentral-teamC",
+"class": "PlayerStart",
+"x": 29613.273,
+"y": 33274.59,
+"z": 338.8396,
+"group": "TeamC",
+"info": "Tags: SpawnsDecentral, Team03 | Group: TeamC",
+"yaw": 55.036835
+},
+{
+"name": "SpawnsDecentral-teamC_1",
+"class": "PlayerStart",
+"x": 60120.848,
+"y": 16352.698,
+"z": 3692.3352,
+"group": "TeamC",
+"info": "Tags: SpawnsDecentral, Team03 | Group: TeamC",
+"yaw": 30.350077
+},
+{
+"name": "SpawnsDecentral-teamF",
+"class": "PlayerStart",
+"x": 27305.47,
+"y": -22297.764,
+"z": 4932.44,
+"group": "TeamF",
+"info": "Tags: SpawnsDecentral, Team02 | Group: TeamF",
+"yaw": -124.66007
+},
+{
+"name": "SpawnsDecentral-teamF_10",
+"class": "PlayerStart",
+"x": 31394.354,
+"y": 5846.822,
+"z": 3995.5996,
+"group": "TeamF",
+"info": "Tags: SpawnsDecentral, Team05 | Group: TeamF",
+"yaw": 117.947815
+},
+{
+"name": "SpawnsDecentral-teamG",
+"class": "PlayerStart",
+"x": -11711.567,
+"y": -39837.426,
+"z": 1583.3069,
+"group": "TeamG",
+"info": "Tags: SpawnsDecentral, Team07 | Group: TeamG",
+"yaw": 140.97935
+},
+{
+"name": "SpawnsDecentral-teamG_4",
+"class": "PlayerStart",
+"x": 8895.675,
+"y": -2913.0784,
+"z": 353.6394,
+"group": "TeamG",
+"info": "Tags: SpawnsDecentral, Team06 | Group: TeamG",
+"yaw": -179.5182
+},
+{
+"name": "SpawnsDecentral-teamH",
+"class": "PlayerStart",
+"x": -37393.707,
+"y": 22330.938,
+"z": 2612.4717,
+"group": "TeamH",
+"info": "Tags: SpawnsDecentral, Team09 | Group: TeamH",
+"yaw": -136.18349
+},
+{
+"name": "SpawnsDecentral-TeamH_9",
+"class": "PlayerStart",
+"x": -11754.439,
+"y": 1237.6771,
+"z": 509.75244,
+"group": "TeamH",
+"info": "Tags: SpawnsDecentral, Team07 | Group: TeamH",
+"yaw": 126.482216
+},
+{
+"name": "SpawnsDecentral-teamJ",
+"class": "PlayerStart",
+"x": -11190.837,
+"y": -14753.435,
+"z": 296.94202,
+"group": "TeamJ",
+"info": "Tags: SpawnsDecentral, Team02 | Group: TeamJ",
+"yaw": -158.83388
+},
+{
+"name": "SpawnsDecentral-teamJ_5",
+"class": "PlayerStart",
+"x": -44126.098,
+"y": -16733.768,
+"z": 3535.6565,
+"group": "TeamJ",
+"info": "Tags: SpawnsDecentral, Team10 | Group: TeamJ",
+"yaw": -174.64987
+},
+{
+"name": "SpawnsDecentral-teaml",
+"class": "PlayerStart",
+"x": -37263.62,
+"y": 7237.117,
+"z": 200.84595,
+"group": "TeamI",
+"info": "Tags: SpawnsDecentral, Team08 | Group: TeamI",
+"yaw": 156.26974
+},
+{
+"name": "SpawnsDecentral-teaml_2",
+"class": "PlayerStart",
+"x": -6052.549,
+"y": 31488.945,
+"z": 1274.2854,
+"group": "TeamI",
+"info": "Tags: SpawnsDecentral, Team09 | Group: TeamI",
+"yaw": 30.505352
+}
+]

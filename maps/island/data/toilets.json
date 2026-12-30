@@ -1,0 +1,236 @@
+[
+{
+"name": "LootContainer_Toilet3",
+"class": "LootContainer_Toilet_C",
+"x": -4391.336,
+"y": 24481.045,
+"z": 125.735794,
+"yaw": -6.1035153e-05,
+"info": "Level: Dynamic_Airport_v1"
+},
+{
+"name": "LootContainer_Toilet4",
+"class": "LootContainer_Toilet_C",
+"x": -4391.336,
+"y": 24284.3,
+"z": 125.735794,
+"yaw": -6.1035153e-05,
+"info": "Level: Dynamic_Airport_v1"
+},
+{
+"name": "LootContainer_Toilet5",
+"class": "LootContainer_Toilet_C",
+"x": -4391.336,
+"y": 24002.361,
+"z": 125.735794,
+"yaw": -6.1035153e-05,
+"info": "Level: Dynamic_Airport_v1"
+},
+{
+"name": "LootContainer_Toilet6",
+"class": "LootContainer_Toilet_C",
+"x": -4391.336,
+"y": 23806.264,
+"z": 125.735794,
+"yaw": -6.1035153e-05,
+"info": "Level: Dynamic_Airport_v1"
+},
+{
+"name": "LootContainer_Toilet7",
+"class": "LootContainer_Toilet_C",
+"x": -3575.2292,
+"y": 24475.213,
+"z": 525.8261,
+"yaw": 179.99995,
+"info": "Level: Dynamic_Airport_v1"
+},
+{
+"name": "LootContainer_Toilet10",
+"class": "LootContainer_Toilet_C",
+"x": 32066.191,
+"y": 10548.654,
+"z": 4349.191,
+"yaw": -179.9995,
+"info": "Level: Dynamic_E1_v1"
+},
+{
+"name": "LootContainer_Toilet13",
+"class": "LootContainer_Toilet_C",
+"x": -4688.118,
+"y": -41285.453,
+"z": 150.00092,
+"yaw": 1.9073479e-05,
+"info": "Level: Dynamic_N1_v1"
+},
+{
+"name": "LootContainer_Toilet14",
+"class": "LootContainer_Toilet_C",
+"x": -4688.118,
+"y": -41485.535,
+"z": 150.00092,
+"yaw": 1.8999996e-05,
+"info": "Level: Dynamic_N1_v1"
+},
+{
+"name": "LootContainer_Toilet17",
+"class": "LootContainer_Toilet_C",
+"x": -4688.118,
+"y": -42242.523,
+"z": 150.00061,
+"yaw": 1.8999996e-05,
+"info": "Level: Dynamic_N1_v1"
+},
+{
+"name": "LootContainer_Toilet19",
+"class": "LootContainer_Toilet_C",
+"x": -3901.732,
+"y": -42424.574,
+"z": 150.00134,
+"yaw": -179.99995,
+"info": "Level: Dynamic_N1_v1"
+},
+{
+"name": "LootContainer_Toilet20",
+"class": "LootContainer_Toilet_C",
+"x": -3901.732,
+"y": -42220.184,
+"z": 150.00128,
+"yaw": -179.99995,
+"info": "Level: Dynamic_N1_v1"
+},
+{
+"name": "LootContainer_Toilet24",
+"class": "LootContainer_Toilet_C",
+"x": -3896.833,
+"y": -41265.754,
+"z": 150.00034,
+"yaw": -179.99995,
+"info": "Level: Dynamic_N1_v1"
+},
+{
+"name": "LootContainer_Toilet31_515",
+"class": "LootContainer_Toilet_C",
+"x": -14349.3125,
+"y": -25331.498,
+"z": 1100.1877,
+"yaw": -89.99999,
+"info": "Level: Dynamic_NW1_v1"
+},
+{
+"name": "LootContainer_Toilet32",
+"class": "LootContainer_Toilet_C",
+"x": -14164.652,
+"y": -25333.305,
+"z": 1100.1877,
+"yaw": -89.99999,
+"info": "Level: Dynamic_NW1_v1"
+},
+{
+"name": "LootContainer_Toilet11",
+"class": "LootContainer_Toilet_C",
+"x": 31543.652,
+"y": -27555.752,
+"z": 5900.0,
+"yaw": -89.99999,
+"info": "Level: Dynamic_N_Hotel_v1"
+},
+{
+"name": "LootContainer_Toilet12",
+"class": "LootContainer_Toilet_C",
+"x": 31345.469,
+"y": -27555.752,
+"z": 5900.0,
+"yaw": -89.99999,
+"info": "Level: Dynamic_N_Hotel_v1"
+},
+{
+"name": "LootContainer_Toilet_C_1",
+"class": "LootContainer_Toilet_C",
+"x": 5012.087,
+"y": 11030.039,
+"z": 199.9998,
+"yaw": 89.999954,
+"info": "Level: Dynamic_S1_v1"
+},
+{
+"name": "LootContainer_Toilet_C_2",
+"class": "LootContainer_Toilet_C",
+"x": 5213.8164,
+"y": 11030.039,
+"z": 199.9998,
+"yaw": 89.999954,
+"info": "Level: Dynamic_S1_v1"
+},
+{
+"name": "LootContainer_Toilet8",
+"class": "LootContainer_Toilet_C",
+"x": 37489.97,
+"y": 26325.066,
+"z": 348.5055,
+"yaw": -90.00002,
+"info": "Level: Dynamic_SE1_v1"
+},
+{
+"name": "LootContainer_Toilet33",
+"class": "LootContainer_Toilet_C",
+"x": -32465.945,
+"y": 8782.326,
+"z": 98.53902,
+"yaw": 179.99995,
+"info": "Level: Dynamic_W2_v1"
+},
+{
+"name": "LootContainer_Toilet28",
+"class": "LootContainer_Toilet_C",
+"x": -37300.965,
+"y": -3678.655,
+"z": 3199.7202,
+"yaw": 89.999954,
+"info": "Level: Dynamic_W_Lab_OutBuildings_v1"
+},
+{
+"name": "LootContainer_Toilet29",
+"class": "LootContainer_Toilet_C",
+"x": -37117.797,
+"y": -3678.655,
+"z": 3199.7202,
+"yaw": 89.999954,
+"info": "Level: Dynamic_W_Lab_OutBuildings_v1"
+},
+{
+"name": "LootContainer_Toilet30",
+"class": "LootContainer_Toilet_C",
+"x": -37579.516,
+"y": -3678.655,
+"z": 3199.7202,
+"yaw": 89.999954,
+"info": "Level: Dynamic_W_Lab_OutBuildings_v1"
+},
+{
+"name": "LootContainer_Toilet27",
+"class": "LootContainer_Toilet_C",
+"x": -41815.2,
+"y": -6717.439,
+"z": 3200.043,
+"yaw": 90.00001,
+"info": "Level: Dynamic_W_Lab_v1"
+},
+{
+"name": "LootContainer_Toilet25",
+"class": "LootContainer_Toilet_C",
+"x": -43131.71,
+"y": -28088.242,
+"z": 4700.0,
+"yaw": 3.999999e-06,
+"info": "Level: Dynamic_W_PowerRelay"
+},
+{
+"name": "LootContainer_Toilet26",
+"class": "LootContainer_Toilet_C",
+"x": -43131.71,
+"y": -28358.88,
+"z": 4700.0,
+"yaw": 3.999999e-06,
+"info": "Level: Dynamic_W_PowerRelay"
+}
+]
