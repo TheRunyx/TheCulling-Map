@@ -92,6 +92,15 @@ airdrop pad), Gold Rush (a manager at the origin), 420 and Blood Moon have no pl
 The tooltip shows the event name and its level file. An optional `"logo"` field
 (a relative image path) on a point is drawn at the top of its tooltip.
 
+**Pictures in the banner.** A point's `"shots"` field in `maps/<map>/data/<layer>.json` lists its pictures
+(`["shots/<file>.webp", ...]`, files in `maps/<map>/shots/`); the banner shows them as small previews and a click opens one over the
+whole page (← → switch between the pictures of one object, Esc, ✕ or a click closes it). The pictures are in-game close-ups taken with
+the MapExporter mod (`tools/build_object_shotlist.py` writes its shot lists; F3 = automatic run, F1 = by hand). After more shots:
+`python3 -I tools/build_shots.py` converts the PNGs of the mod (1600 px WebP, about 65 kB each) and rewrites the `shots` fields (set
+`MAPEXPORTER_DIR` if the mod is not in the default Steam folder). Objects without a picture simply show none. Only crates, F.U.N.C.
+containers and exploding barrels get pictures (`LAYERS` in `build_shots.py`). Run it after `build_*_layers.py` /
+`add_crate_chances.py`, which rewrite the data files.
+
 Note: FModel *level* exports where an actor's position sits in a parent-attached component are not resolved
 (only components without a same-actor parent are used).
 
