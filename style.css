@@ -128,6 +128,39 @@ html, body { height: 100%; margin: 0; background: var(--color-void); overflow: c
 .leaflet-tooltip .tt-actor { display: block; margin: -1px 0 3px; font-size: var(--text-xs); color: var(--color-ink-3); }
 .leaflet-tooltip .tt-xyz { display: block; margin-top: 3px; color: var(--color-ink-3); font-variant-numeric: tabular-nums; }
 
+/* info banner: a click on a marker opens it. Neutral frame (no coloured side stripe); the picture has a fixed width so the banner never reflows */
+.leaflet-popup.info .leaflet-popup-content-wrapper { background: var(--color-scrim); color: var(--color-ink-2); border: var(--rule-thin) solid var(--color-rule); border-radius: var(--radius-none);
+  box-shadow: 0 2px 14px oklch(0% 0 0 / .5); padding: 0; overflow: visible; }
+.leaflet-popup.info .leaflet-popup-content { margin: var(--space-md) var(--space-lg) var(--space-lg); font: 400 var(--text-sm)/1.45 var(--font-body); }
+.leaflet-popup.info .leaflet-popup-tip { background: var(--color-scrim); border: var(--rule-thin) solid var(--color-rule); box-shadow: none; }
+.leaflet-popup.info .leaflet-popup-tip-container { opacity: .94; }
+.leaflet-popup.info a.leaflet-popup-close-button { top: 2px; right: 2px; width: 30px; height: 30px; padding: 0; font: 700 var(--text-xl)/28px var(--font-display); color: var(--color-ink-2); text-align: center; }
+.leaflet-popup.info a.leaflet-popup-close-button:hover { background: var(--color-accent); color: var(--color-ink); }
+.leaflet-popup.info .tt-head { display: flex; align-items: center; gap: var(--space-sm); padding-right: 30px; }      /* the close button sits in the corner, right of the icon */
+.leaflet-popup.info .tt-name { margin: 0; flex: 1 1 auto; min-width: 0; font: 700 var(--text-xl)/1 var(--font-display); color: var(--color-ink); text-transform: uppercase; letter-spacing: .04em; }
+.leaflet-popup.info .tt-icon { flex: 0 0 auto; height: var(--text-xl); width: auto; max-width: 56px; object-fit: contain; pointer-events: none; }   /* as tall as the heading */
+.leaflet-popup.info .tt-stripe { height: 6px; margin: var(--space-xs) 0 var(--space-sm); background: url("ui/headerstripe.png") left center / 100% 100% no-repeat; }
+.leaflet-popup.info .tt-actor { display: block; margin: 0 0 3px; font-size: var(--text-xs); color: var(--color-ink-3); }
+.leaflet-popup.info .tt-sec { display: block; margin-top: var(--space-sm); }
+.leaflet-popup.info .tt-xyz { display: block; margin-top: 3px; color: var(--color-ink-3); font-variant-numeric: tabular-nums; }
+.leaflet-popup.info .tt-logo { display: block; width: 160px; height: auto; margin: 2px 0 6px; }
+.leaflet-popup.info .tt-shots { display: grid; gap: var(--space-xs); margin-top: var(--space-md); width: 100%; }
+.leaflet-popup.info .tt-shots.n2 { grid-template-columns: 1fr 1fr; }
+.leaflet-popup.info .tt-shot { display: block; aspect-ratio: 16 / 9; background: var(--color-void); border: var(--rule-thin) solid var(--color-rule); cursor: zoom-in; overflow: hidden; }
+.leaflet-popup.info .tt-shot:hover, .leaflet-popup.info .tt-shot:focus-visible { border-color: var(--color-ink-2); outline: 0; }
+.leaflet-popup.info .tt-shot img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* picture preview over the whole page */
+#lightbox { position: fixed; inset: 0; z-index: 6000; background: oklch(0% 0 0 / .94); cursor: zoom-out; }
+#lightbox[hidden] { display: none; }
+#lightbox > img { position: absolute; inset: 0; width: 100vw; height: 100vh; object-fit: contain; }
+#lightbox .lb-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-md) var(--space-xl);
+  background: linear-gradient(to top, oklch(0% 0 0 / .85), oklch(0% 0 0 / 0)); cursor: default; }
+#lightbox .lb-cap { flex: 1; font: 700 var(--text-base)/1.2 var(--font-display); letter-spacing: .04em; text-transform: uppercase; color: var(--color-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#lightbox .lb-cnt { font: 400 var(--text-sm)/1 var(--font-display); letter-spacing: .04em; color: var(--color-ink-2); font-variant-numeric: tabular-nums; }
+#lightbox .key[hidden] { display: none; }
+html.lb-open { overflow: hidden; }
+
 #coords { position: absolute; z-index: 1000; right: var(--space-xl); bottom: var(--space-xl); pointer-events: none; background: var(--color-scrim); }
 #coords .key { cursor: default; font-variant-numeric: tabular-nums; }
 #notice { position: absolute; z-index: 900; inset: 0 0 0 var(--panel-w); display: none; align-items: center; justify-content: center; text-align: center;

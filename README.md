@@ -36,7 +36,7 @@ The selectors (top right) are filled from `maps.json`; the choice is kept in the
   `index.json` with `"category": "Containers"`; entries without one land in "Other", layers you drop in by hand in "Imported".
   `"icon"` is the marker/panel image (white shape with a black outline); an optional `"iconColor"` is its coloured twin
   (`icons/<name>_color.svg`). The **ICONS** selector in the menu (WHITE / COLORED, remembered) switches between them for
-  every layer that has an `iconColor`; the others keep their `icon`. The popup shows the same icon in its upper right.
+  every layer that has an `iconColor`; the others keep their `icon`. The info banner shows the same icon in its upper right.
   Other entry options: `"fixed": true` (always shown: no checkbox, not affected by SHOW/HIDE ALL; set on the Map category), `"single": true` (whole file = one layer), `"off": true` (layer starts switched off; once you switch it on that is remembered), `"color"`, `"linkBy": "group"` (hover draws a striped line to points with the same value). A point may carry `"box": [width, height]` (map units, centred on the point, axis-aligned): the outline is drawn only while the pointer is over its marker (the spawn areas of the F.U.N.C. (former contestants) layer).
 * Add a map/mode: add it to `maps.json`; for a map also create `maps/<id>/` (see below).
 * Layers you drop in manually are discarded when you switch the map (coordinates differ), and kept when you only change the mode.
@@ -76,7 +76,7 @@ Points are connected in file order (so order the file along the path), the line 
 Convert big FModel files to the small format (optionally filtering):
 `python3 -I tools/extract_positions.py in.json data/out.json --class '^Fence' --name 'regex'`
 
-**Tooltip info**: a point's `info` is split at ` | ` into lines. A line containing `{chance}` is filled from the point's
+**Info banner**: it opens when you click a marker (not on hover) and closes with its ✕, a click on the map or another marker. A point's `info` is split at every `|` and every line break (`\n`); every part is its own section, set apart by a blank line; empty parts, such as after a trailing pipe, are skipped. A line containing `{chance}` is filled from the point's
 `"chance": {"normal": "...", "lightning": "..."}` for the selected mode (keys = mode ids in `maps.json`); without a value the line is hidden.
 
 Crate spawn chances (and the 116 indoor green spawners, which the FModel layer extract lacks) come from the crate CSV:
@@ -89,8 +89,8 @@ event is a streaming sub-level without a level transform, so its actor positions
 Express rooftop crates (5), Three Crate Monte crates (3), the Loot Piñata and The Chokening button. The button sits at
 the origin on both maps (Island Z −1078; the Prison file has no location at all). Grab My Package (a random existing
 airdrop pad), Gold Rush (a manager at the origin), 420 and Blood Moon have no placed objects, so they get no markers.
-The tooltip shows the event name and its level file. An optional `"logo"` field
-(a relative image path) on a point is drawn at the top of its tooltip.
+The banner shows the event name and its level file. An optional `"logo"` field
+(a relative image path) on a point is drawn at the top of its banner.
 
 **Pictures in the banner.** A point's `"shots"` field in `maps/<map>/data/<layer>.json` lists its pictures
 (`["shots/<file>.webp", ...]`, files in `maps/<map>/shots/`); the banner shows them as small previews and a click opens one over the

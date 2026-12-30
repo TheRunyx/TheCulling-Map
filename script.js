@@ -23,6 +23,78 @@ const rememberHidden = l => { if (l.user || l.fixed) return;
 let mapLimit = null, CFG, map, toLL, fromLL, nextColor = 0, tileLayer = null, userMode = false, MAPS, state = { map: null, mode: null };
 let iconStyle = localStorage.getItem("culling-icons") === "color" ? "color" : "white";   // ICONS selector: white outline icons or coloured ones (layers with an "iconColor")
 const layers = [];                       // {id, name, color, points, group, on}
+// Pictures of an object in its popup: small previews; a click opens the picture over the whole page (see lightbox below).
+const SHOT_OK = /^shots\/[\w.-]+\.webp$/;
+// the pictures are the point's own "shots" field in the data file: ["shots/x.webp", ...] relative to maps/<map>/ (tools/build_shots.py)
+const shotsFor = (opts, p) => (p.extra && Array.isArray(p.extra.shots) ? p.extra.shots : []).filter(s => typeof s === "string" && SHOT_OK.test(s));
+const shotsHtml = shots => shots.length
+  ? `<div class="tt-shots n${Math.min(shots.length, 2)}">${shots.map(s => `<a class="tt-shot" href="maps/${esc(state.map)}/${esc(s)}" target="_blank" rel="noopener" title="Click to enlarge"><img src="maps/${esc(state.map)}/${esc(s)}" loading="lazy" alt="Screenshot of the object"></a>`).join("")}</div>` : "";
+// Info banner: opens when a marker is clicked (not on hover) and closes with its x, Esc or a click on the map.
+const bindInfo = (mk, html, extraClass) => {
+  mk.bindPopup(html, { className: "info" + (extraClass ? " " + extraClass : ""), maxWidth: 340, minWidth: 300, autoPan: false, closeButton: true });
+  mk.on("popupopen", e => { const el = e.popup.getElement(); if (el && !el._shots) { el._shots = true; el.addEventListener("click", onShotClick); } });
+};
+// Keep an opened banner inside the free part of the map (not under the menu column / the bottom sheet); Leaflet's own autoPan only knows the whole map box.
+const AIR = 16;
+const panIntoView = e => {
+  const el = e.popup.getElement(); if (!el || !map) return;
+  const r = el.getBoundingClientRect(), m = map.getContainer().getBoundingClientRect(), p = document.getElementById("panel").getBoundingClientRect();
+  const side = p.width < m.width * 0.6;                                         // menu column beside the map (desktop) or sheet below it (phone)
+  const left = (side ? Math.max(m.left, p.right) : m.left) + AIR, right = m.right - AIR, top = m.top + AIR, bottom = (side ? m.bottom : Math.min(m.bottom, p.top)) - AIR;
+  const dx = r.left < left ? r.left - left : r.right > right ? r.right - right : 0, dy = r.top < top ? r.top - top : r.bottom > bottom ? r.bottom - bottom : 0;
+  if (!dx && !dy) return;
+  // the map keeps its centre over the image (moveend handler in main); that would push a banner near the map edge straight back
+  // out of view, so the keep-inside check is skipped for this one move
+  map._keepingInside = true; map.once("moveend", () => { map._keepingInside = false; });
+  map.panBy([dx, dy]);
+};
+
+const lightbox = (() => {
+  let el, img, cap, cnt, prev, next, close, list = [], i = 0, title = "", opener = null;
+  const build = () => {
+    el = document.createElement("div"); el.id = "lightbox"; el.hidden = true;
+    el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", "Screenshot preview");
+    el.innerHTML = '<img alt=""><div class="lb-bar"><span class="lb-cap"></span><span class="lb-cnt"></span>' +
+      '<button type="button" class="key lb-prev" aria-label="Previous picture">❮</button><button type="button" class="key lb-next" aria-label="Next picture">❯</button>' +
+      '<button type="button" class="key lb-close" aria-label="Close preview">✕ CLOSE</button></div>';
+    document.body.appendChild(el);
+    img = el.querySelector("img"); cap = el.querySelector(".lb-cap"); cnt = el.querySelector(".lb-cnt");
+    prev = el.querySelector(".lb-prev"); next = el.querySelector(".lb-next"); close = el.querySelector(".lb-close");
+    el.onclick = e => { if (!e.target.closest(".lb-bar")) api.close(); };              // a click on the picture or the backdrop closes it
+    close.onclick = () => api.close();
+    prev.onclick = () => go(-1); next.onclick = () => go(1);
+    document.addEventListener("keydown", e => {
+      if (el.hidden) return;
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); api.close(); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); e.stopPropagation(); go(-1); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); go(1); }
+      else if (e.key === "Tab") { e.preventDefault(); const bs = [prev, next, close].filter(b => !b.hidden); const k = bs.indexOf(document.activeElement); bs[(k + (e.shiftKey ? bs.length - 1 : 1)) % bs.length].focus(); }
+    }, true);
+  };
+  const go = d => { if (list.length > 1) show((i + d + list.length) % list.length); };
+  const show = n => {
+    i = n; img.src = list[i]; img.alt = `${title} (${i + 1} of ${list.length})`;
+    cap.textContent = title; cnt.textContent = list.length > 1 ? `${i + 1} / ${list.length}` : "";
+    prev.hidden = next.hidden = list.length < 2;
+  };
+  const api = {
+    open(urls, n, name, from) {
+      if (!el) build();
+      list = urls; title = name || ""; opener = from || null;
+      show(n); el.hidden = false; document.documentElement.classList.add("lb-open"); close.focus();
+    },
+    close() { if (!el || el.hidden) return; el.hidden = true; img.removeAttribute("src"); document.documentElement.classList.remove("lb-open"); if (opener && opener.isConnected) opener.focus(); },
+  };
+  return api;
+})();
+// Leaflet stops click events at the popup, so the handler is put on the popup itself (bindInfo)
+const onShotClick = e => {
+  const a = e.target.closest && e.target.closest(".tt-shot"); if (!a) return;
+  e.preventDefault();
+  const all = [...a.parentNode.querySelectorAll(".tt-shot")], pop = a.closest(".leaflet-popup-content");
+  const nm = pop && pop.querySelector(".tt-name"), ac = pop && pop.querySelector(".tt-actor");
+  lightbox.open(all.map(x => x.href), all.indexOf(a), [nm && nm.textContent, ac && ac.textContent].filter(Boolean).join(" · "), a);
+};
 
 function pickNum(o, ...ks) { for (const k of ks) if (o[k] !== undefined && o[k] !== null && !isNaN(+o[k])) return +o[k]; return undefined; }
 
@@ -58,15 +130,18 @@ function addPoints(pts, baseName, opts) {
   for (const [cls, list] of byCls) addLayer(byCls.size > 1 || cls !== baseName ? `${baseName} / ${cls}` : baseName, list, undefined, opts);
 }
 
+// The info banner (click on a marker) shows the name, the info lines, the position and, when the point has a "shots" field, the pictures of the object.
 // opts.linkBy = "group": while hovering a point, a striped line is drawn to every other point of the layer with the same value of that field
-// tooltip info lines: "a | b | c"; a line equal to the layer name and the internal "Tags: ..." / "Level: ..." / "Group: ..." lines (the build tools still read them) are dropped.
+// info banner lines: "a | b | c" (a pipe or a line break starts a new section of its own, set apart by a blank line; empty parts, e.g. after a trailing pipe, are skipped); a line equal to the layer name and the internal "Group: ..." lines (the build tools still read them) are dropped.
 // "{chance}" is filled from the point's per-mode "chance" field ({"normal": .., "lightning": ..}); no value = line dropped
+// banner header: the layer name as h2 with the layer's icon on its right (same height), then the header stripe; the actor name follows below
+const infoHead = (name, icon) => `<div class="tt-head"><h2 class="tt-name">${esc(name)}</h2>${icon}</div><div class="tt-stripe"></div>`;
 function infoHtml(p, name) {
   if (!p.info || typeof p.info !== "string") return "";
   const ch = p.extra && p.extra.chance;
-  return p.info.split(" | ").filter(t => t.toLowerCase() !== name.toLowerCase() && !/^(Tags|Level|Group):/.test(t))
+  return p.info.split(/\s*\|\s*|\s*\r?\n\s*/).filter(t => t && t.toLowerCase() !== name.toLowerCase() && !/^Group:/.test(t))
     .map(t => t.includes("{chance}") ? (ch && ch[state.mode] ? t.replace("{chance}", ch[state.mode]) : null) : t)
-    .filter(t => t !== null).map(esc).join("<br>");
+    .filter(t => t !== null).map(t => `<span class="tt-sec">${esc(t)}</span>`).join("");
 }
 function addLayer(name, points, forceColor, opts) {
   const color = hex(forceColor) || hex(points[0].color) || PALETTE[nextColor++ % PALETTE.length];
@@ -75,7 +150,7 @@ function addLayer(name, points, forceColor, opts) {
   // opts.iconHover = second image shown while the pointer is over a marker (the game's "_h" highlight icons)
   // opts.iconColor = coloured twin of opts.icon, used instead of it while the ICONS selector is on COLOR
   const iconSrc = opts && (iconStyle === "color" && opts.iconColor ? opts.iconColor : opts.icon) || null;
-  const sz = (opts && opts.iconSize) || 26, mkIcon = (u, z = sz) => L.icon({ iconUrl: u, iconSize: [z, z], iconAnchor: [z / 2, z / 2], tooltipAnchor: [z / 2, 0] });
+  const sz = (opts && opts.iconSize) || 26, mkIcon = (u, z = sz) => L.icon({ iconUrl: u, iconSize: [z, z], iconAnchor: [z / 2, z / 2], popupAnchor: [0, -z / 2] });
   const icon = iconSrc ? mkIcon(iconSrc) : null, iconH = icon && opts.iconHover && iconSrc === opts.icon ? mkIcon(opts.iconHover) : null;
   const iconBig = icon ? mkIcon(iconSrc, Math.round(sz * 1.4)) : null;
   if (iconH) new Image().src = opts.iconHover;                                     // preload so the swap does not flicker
@@ -84,7 +159,7 @@ function addLayer(name, points, forceColor, opts) {
                     : L.circleMarker(toLL(p.x, p.y), { radius: 5, color: C_LINE, weight: 1, fillColor: p.color || color, fillOpacity: .95 });
     const logo = p.extra && typeof p.extra.logo === "string" && /^[\w\/.-]+\.(png|svg|webp)$/.test(p.extra.logo) ? `<img class="tt-logo" src="${esc(p.extra.logo)}" alt="">` : "";   // optional image (event logos)
     const ttIcon = iconSrc && /^[\w\/.-]+\.(png|svg|webp)$/.test(iconSrc) ? `<img class="tt-icon" src="${esc(iconSrc)}" alt="">` : "";   // the layer's icon, upper right
-    mk.bindTooltip(`${ttIcon}${logo}<span class="tt-name">${esc(name)}</span>${p.name || p.cls ? `<span class="tt-actor">${esc(p.name || p.cls)}</span>` : ""}${infoHtml(p, name)}<span class="tt-xyz">X ${p.x.toFixed(0)} · Y ${p.y.toFixed(0)} · Z ${p.z.toFixed(0)}</span>`, { sticky: true, className: ttIcon ? "tt-has-icon" : "" });
+    bindInfo(mk, `${infoHead(name, ttIcon)}${p.name || p.cls ? `<span class="tt-actor">${esc(p.name || p.cls)}</span>` : ""}${logo}${infoHtml(p, name)}<span class="tt-xyz">X ${p.x.toFixed(0)} · Y ${p.y.toFixed(0)} · Z ${p.z.toFixed(0)}</span>${shotsHtml(shotsFor(opts, p))}`, ttIcon ? "tt-has-icon" : "");
     mk._p = p; mk._base = p.color; group.addLayer(mk);
     if (icon) mk.on("mouseover", () => mk.setIcon(iconH || iconBig)).on("mouseout", () => mk.setIcon(icon));   // hover: own "_h" image if given, else 1.4× larger
     const key = opts && opts.linkBy, val = key ? (p[key] ?? (p.extra && p.extra[key])) : undefined;
@@ -141,14 +216,14 @@ function addLineLayer(name, points, o) {
   // "dotIcon": SVG drawn instead of the dot, in the layer colour (fill="currentColor"), turned by the point's yaw
   // (UE yaw = clockwise on this north-up map). The SVG text is fetched by loadData into o._svg.
   const isz = o.dotIconSize || 22;
-  const dotIcon = (p, c) => L.divIcon({ className: "rot-icon", iconSize: [isz, isz], iconAnchor: [isz / 2, isz / 2], tooltipAnchor: [isz / 2, 0],
+  const dotIcon = (p, c) => L.divIcon({ className: "rot-icon", iconSize: [isz, isz], iconAnchor: [isz / 2, isz / 2], popupAnchor: [0, -isz / 2],
     html: `<div style="width:${isz}px;height:${isz}px;color:${esc(c)};transform:rotate(${+(p.extra && p.extra.yaw) || 0}deg)">${o._svg}</div>` });
   for (const p of points) {
     if (dots && !dots.test(p.cls)) continue;
     const mk = o._svg ? L.marker(toLL(p.x, p.y), { riseOnHover: true, keyboard: false, icon: dotIcon(p, color) })
                       : L.circleMarker(toLL(p.x, p.y), { radius: 6, color: C_LIGHT, weight: 1.5, fillColor: color, fillOpacity: 1 });
     mk._p = p;
-    mk.bindTooltip(`<span class="tt-name">${esc(name)}</span><span class="tt-actor">${esc(p.name)}</span><span class="tt-xyz">X ${p.x.toFixed(0)} · Y ${p.y.toFixed(0)} · Z ${p.z.toFixed(0)}</span>`, { sticky: true }); dotMk.push(mk); group.addLayer(mk);
+    bindInfo(mk, `${infoHead(name, "")}<span class="tt-actor">${esc(p.name)}</span><span class="tt-xyz">X ${p.x.toFixed(0)} · Y ${p.y.toFixed(0)} · Z ${p.z.toFixed(0)}</span>${shotsHtml(shotsFor(o, p))}`); dotMk.push(mk); group.addLayer(mk);
   }
   const l = { id: layers.length, name, color, points: dotMk.length ? dotMk : points, group, on: true, user: userMode, category: o.category || (userMode ? "Imported" : "Other"),
               svg: o._svg,
@@ -366,6 +441,7 @@ function syncHash() { history.replaceState(null, "", `#${state.map}/${state.mode
     if (cl.equals(ll)) return;
     map._keepingInside = true; map.panBy(map.latLngToContainerPoint(cl).subtract(cp)); map.once("moveend", () => { map._keepingInside = false; });
   });
+  map.on("popupopen", panIntoView);
   map.createPane("labels").style.zIndex = 625;                 // above markers (600), below tooltips (650); labels ignore the mouse
   map.getPane("labels").style.pointerEvents = "none";
   // world (X, Y) <-> pixel at maxZoom: map.json "affine" [a,b,c,d,e,f]: px = aX + bY + c, py = dX + eY + f
