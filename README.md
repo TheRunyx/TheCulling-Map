@@ -119,7 +119,8 @@ Note: FModel *level* exports where an actor's position sits in a parent-attached
 so any later re-shot tiles are picked up by simply re-running it.
 `make_tiles.py` writes the unrotated (+X up) pyramid; afterwards run `python3 -I tools/rotate_tiles.py --map island --dir cw`
 (from this folder, ~15 s) to turn it north-up again. It keeps the previous pyramid as `maps/<id>/tiles.before-rotate`
-(delete it, or pass `--no-keep`) and bumps `tilesVersion` in `map.json` so browsers skip their 12 h-cached tiles.
+(delete it, or pass `--no-keep`) and bumps `tilesVersion` in `map.json` so browsers skip their 12 h-cached tiles (locally; the
+production build replaces it with a hash of the tiles, see Publishing).
 
 ## Look
 The viewer tries to match the game's menus as exactly as possible.
@@ -129,6 +130,8 @@ The viewer tries to match the game's menus as exactly as possible.
 The repository root is this folder; in the repository settings set Pages → Source = "GitHub Actions".
 The job runs `tools/check_site.py` (JSON parses, every map has tiles, every layer file and icon exists) and uploads only what the
 page needs via `tools/build_site.sh` (no `tools/`, `serve.*`, README, `patch.json`); about 213 MB / 10 600 files.
+`tilesVersion` in each `maps/<id>/map.json` of the copy is set to a hash of that map's tiles (`tools/tiles_version.py`); the page
+appends it to every tile URL (`?v=…`), so cached tiles are fetched again exactly when a tile changed, without bumping anything by hand.
 All its `.json` files are minified (`tools/minify_json.py`; the sources stay readable and the content is checked to be identical).
 That copy is the **production build**: `index.html` gets `data-build="production"`, which removes everything marked `data-dev`
 (IMPORT LAYER, drag and drop, the go-to X/Y fields). `./serve-prod.sh [port]` builds the same copy into `_site/` and serves it

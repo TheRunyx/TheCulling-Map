@@ -2,6 +2,7 @@
 # Assemble the production site (what GitHub Pages serves) into a folder, default _site/.
 # Used by .github/workflows/pages.yml and by ./serve-prod.sh, so the local prod build is the deployed one.
 #   - copies only the files the page needs (no tools/, serve scripts, README, patch.json, git/editor folders)
+#   - sets "tilesVersion" in each maps/<id>/map.json to a hash of its tiles (tools/tiles_version.py)
 #   - minifies every .json file of the copy (tools/minify_json.py)
 #   - marks index.html as data-build="production": the page then removes its dev-only tools (layer import, go-to X/Y)
 # Re-runs are incremental (rsync --delete), so only changed files are copied after the first build.
@@ -14,6 +15,8 @@ rsync -a --delete ./ "$OUT/" \
   --exclude 'tools/' --exclude 'serve.py' --exclude 'serve.sh' --exclude 'serve-prod.sh' --exclude 'README.md' \
   --exclude '__pycache__' --exclude '_site' \
   --exclude 'maps/*/patch.json'
+# tilesVersion in each map.json = hash of that map's tiles, so cached tiles are replaced exactly when they change
+python3 -I tools/tiles_version.py "$OUT"
 # minify all JSON of the copy (the sources stay readable)
 python3 -I tools/minify_json.py "$OUT"
 # fail loudly if the marker is gone, instead of silently deploying the dev tools
