@@ -282,9 +282,9 @@ function renderPanel() {
     const head = document.createElement("h3"); head.className = "cat"; head.textContent = cat;
     el.appendChild(head);
     for (const l of ls) {
-      const row = document.createElement("label"); row.className = "row" + (l.on ? "" : " off") + (l.user ? " user" : "") + (l.fixed ? " fixed" : "");
+      const row = document.createElement("label"); row.className = "row" + (l.on ? "" : " off") + (l.user ? " user" : "") + (l.fixed ? " fixed" : "") + (l.pending ? " pending" : "");
       const nm = esc(l.name), hx = esc(l.color);
-      row.innerHTML = `<input type="checkbox" ${l.on ? "checked" : ""}${l.fixed ? ' disabled tabindex="-1" aria-hidden="true"' : ""}>${l.icon ? `<img class="sw" src="${esc(l.icon)}" alt="">` : l.svg ? `<span class="sw svgsw" style="color:${hx}">${l.svg}<input type="color" value="${hx}" aria-label="Color of ${nm}"></span>` : `<input class="sw" type="color" value="${hx}" aria-label="Color of ${nm}">`}<span class="nm" title="${nm}">${nm}</span><span class="cnt" aria-hidden="true" title="${l.points.length} points">${l.points.length}</span>${l.user ? `<button class="x" type="button" title="Remove layer" aria-label="Remove ${nm}">✕</button>` : ""}`;
+      row.innerHTML = `<input type="checkbox" ${l.on ? "checked" : ""}${l.fixed ? ' disabled tabindex="-1" aria-hidden="true"' : ""}>${l.icon ? `<img class="sw" src="${esc(l.icon)}" alt="">` : l.svg ? `<span class="sw svgsw" style="color:${hx}">${l.svg}<input type="color" value="${hx}" aria-label="Color of ${nm}"></span>` : `<input class="sw" type="color" value="${hx}" aria-label="Color of ${nm}"${l.pending ? " disabled" : ""}>`}<span class="nm" title="${nm}">${nm}</span><span class="cnt" aria-hidden="true"${l.pending ? "" : ` title="${l.points.length} points"`}>${l.pending ? "" : l.points.length}</span>${l.user ? `<button class="x" type="button" title="Remove layer" aria-label="Remove ${nm}">✕</button>` : ""}`;
       const [cb, col] = row.children;
       const x = row.querySelector(".x");      // imported layers only
       if (x) x.onclick = e => { e.preventDefault(); e.stopPropagation(); map.removeLayer(l.group); l.removed = true; renderPanel(); };
@@ -326,30 +326,51 @@ async function loadData() {
   const run = ++loadData.run; loadData.busy = true;
   try { await loadData1(); } finally { if (run === loadData.run) { loadData.busy = false; renderPanel(); } }
 }
+// The panel lists every layer as soon as index.json is in (a "pending" row per entry, already toggleable); all data files
+// are fetched at once and each row is swapped for the real layer as its file arrives, in index order.
 async function loadData1() {
   clearLayers(false);
   if (!CFG) return;
+  const gen = ++loadData.gen;
   let idx = [], failed = 0;
   try { const r = await fetch(`maps/${state.map}/data/index.json`); if (!r.ok) throw new Error(r.status); idx = await r.json(); } catch (e) { console.info("no data/index.json for", state.map); }
-  const gen = ++loadData.gen;
-  for (const d of idx) {
-    if (d.modes && !d.modes.includes(state.mode)) continue;
+  if (gen !== loadData.gen) return;                         // selection changed meanwhile
+  const list = idx.filter(d => !d.modes || d.modes.includes(state.mode));
+  const getJson = async u => { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return r.json(); };
+  const getSvg = async u => { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return (await r.text()).replace(/<\?xml[^>]*>/, "").replace(/<svg /, '<svg width="100%" height="100%" '); };
+  // settled results ({v} or {e}), so a file that fails before its turn is not an unhandled rejection
+  const jobs = list.map(d => Promise.all([getJson(`maps/${state.map}/data/${d.file}`), d.dotIcon && /\.svg$/i.test(d.dotIcon) ? getSvg(d.dotIcon) : null])
+    .then(v => ({ v }), e => ({ e })));
+  const pending = list.map(d => {
+    const on = d.fixed ? true : d.off ? shownLayers.has(d.name) : !hiddenLayers.has(d.name);
+    const l = { name: d.name, color: hex(d.color) || C_DATA, points: [], group: L.layerGroup(), on, pending: true, fixed: !!d.fixed, offByDefault: !!d.off && !d.fixed,
+                icon: d.icon ? (iconStyle === "color" && d.iconColor ? d.iconColor : d.icon) : null, category: d.category || "Other" };
+    layers.push(l); return l;
+  });
+  renderPanel();
+  for (let i = 0; i < list.length; i++) {
+    const d = list[i], ph = pending[i], res = await jobs[i];
+    if (gen !== loadData.gen) return;
+    const at = layers.indexOf(ph);
     try {
-      const json = await (await fetch(`maps/${state.map}/data/${d.file}`)).json();
-      if (gen !== loadData.gen) return;                     // selection changed meanwhile
-      const pts = parseAny(json, d.name);
-      if (d.dotIcon && /\.svg$/i.test(d.dotIcon)) d._svg = (await (await fetch(d.dotIcon)).text()).replace(/<\?xml[^>]*>/, "").replace(/<svg /, '<svg width="100%" height="100%" ');
+      if (res.e) throw res.e;
+      const [json, svg] = res.v, pts = parseAny(json, d.name);
+      if (svg) d._svg = svg;
       const n0 = layers.length;
       d.type === "line" ? addLineLayer(d.name, pts, d) : d.type === "label" ? addLabelLayer(d.name, pts, d) : d.single ? addLayer(d.name, pts, d.color, d) : addPoints(pts, d.name, d);
-      for (const l of layers.slice(n0)) {
-        if (d.fixed) { l.fixed = true; l.on = true; l.group.addTo(map); }                                 // always shown, no toggle
-        else if (d.off) { l.offByDefault = true; if (!shownLayers.has(l.name)) { l.on = false; map.removeLayer(l.group); } }   // "off": true = starts switched off
-        else if (hiddenLayers.has(l.name)) { l.on = false; map.removeLayer(l.group); }                    // switched off before
+      const made = layers.splice(n0);
+      for (const l of made) {
+        if (d.fixed) { l.fixed = true; l.on = true; l.group.addTo(map); continue; }                       // always shown, no toggle
+        if (d.off) l.offByDefault = true;                                                                    // "off": true = starts switched off
+        // the pending row's state: switched off before / off by default, or toggled by the user while the file was loading
+        l.on = l.name === ph.name ? ph.on : d.off ? shownLayers.has(l.name) : !hiddenLayers.has(l.name);
+        if (!l.on) map.removeLayer(l.group);
       }
-      renderPanel();
-    } catch (e) { failed++; console.warn(`maps/${state.map}/data/${d.file}`, e); }
+      layers.splice(at, 1, ...made);
+    } catch (e) { layers.splice(at, 1); failed++; console.warn(`maps/${state.map}/data/${d.file}`, e); }
+    renderPanel();
   }
-  if (failed && gen === loadData.gen) setStatus(`${failed} layer${failed > 1 ? "s" : ""} couldn't be loaded`);
+  if (failed) setStatus(`${failed} layer${failed > 1 ? "s" : ""} couldn't be loaded`);
 }
 loadData.gen = 0; loadData.run = 0; loadData.busy = false;
 
@@ -369,6 +390,7 @@ async function setMap(id) {
   tileLayer = L.tileLayer(`maps/${id}/tiles/{z}/{x}/{y}.${cfg.ext}${cfg.tilesVersion ? "?v=" + cfg.tilesVersion : ""}`, { tileSize: cfg.tileSize, minNativeZoom: cfg.minZoom, maxNativeZoom: Z,
     minZoom: cfg.minZoom - 1, maxZoom: Z + 2, noWrap: true, bounds, errorTileUrl: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" }).addTo(map);
   map.setMaxBounds(null); mapLimit = null;
+  const data = loadData();           // layer list + data files load while the start view is set up
   // start view: fit the playable area (maps/<id>/boundary_polygon.json = [[X, Y], ...]; no file = the whole image) into the
   // compass box (the map area beside the menu column / above the bottom sheet), with a little air round it.
   let area = bounds;
@@ -383,7 +405,7 @@ async function setMap(id) {
   const mr = map.getContainer().getBoundingClientRect(), cr = document.querySelector(".compass").getBoundingClientRect(), AIR = 16;
   map.fitBounds(area, { paddingTopLeft: [cr.left - mr.left + AIR, cr.top - mr.top + AIR], paddingBottomRight: [mr.right - cr.right + AIR, mr.bottom - cr.bottom + AIR], animate: false });
   mapLimit = bounds;                 // the compass centre must stay over the map image (see the moveend handler)
-  await loadData();
+  await data;
 }
 setMap.gen = 0;
 

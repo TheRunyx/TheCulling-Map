@@ -63,6 +63,7 @@ html, body { height: 100%; margin: 0; background: var(--color-void); overflow: c
 #panel .x:hover { color: var(--color-accent-text); }
 #panel .x:active { transform: translateY(1px); }
 #panel .cnt { font: 400 var(--text-xs)/1.2 var(--font-body); color: var(--color-ink-2); font-variant-numeric: tabular-nums; text-align: right; }
+#panel label.row.pending .cnt::after { content: "…"; color: var(--color-ink-3); }   /* data file still loading */
 #panel .sw { width: 18px; height: 18px; display: block; }
 #panel input[type=color].sw { padding: 0; border: 0; background: none; cursor: pointer; }
 #panel input[type=color].sw::-webkit-color-swatch-wrapper { padding: 2px; }
