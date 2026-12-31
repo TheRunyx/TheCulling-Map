@@ -496,6 +496,27 @@ function syncHash() { history.replaceState(null, "", `#${state.map}/${state.mode
   document.getElementById("creditsBtn").onclick = () => credits.showModal();
   document.getElementById("creditsClose").onclick = () => credits.close();
   credits.addEventListener("click", e => { if (e.target === credits) credits.close(); });
+  // NEWS dialog: news.json = the commit history, newest first (tools/build_news.py). Opens by itself while the newest entry is
+  // unread (localStorage "culling-news-seen" = hash of the newest entry seen); opening it marks everything read.
+  // Entries newer than the last seen one get an accent bullet. No news.json (or an empty one) = no button.
+  (async () => {
+    let news = [];
+    try { const r = await fetch("news.json"); if (r.ok) news = await r.json(); } catch (e) {}
+    if (!Array.isArray(news) || !news.length) return;
+    const dlg = document.getElementById("news"), btn = document.getElementById("newsBtn"), list = dlg.querySelector(".news-list");
+    const seen = localStorage.getItem("culling-news-seen"), newest = news[0].hash;
+    const nNew = news.findIndex(n => n.hash === seen);                       // entries before the seen one are new; not found = all new
+    const byDate = new Map();
+    news.forEach((n, i) => { if (!byDate.has(n.date)) byDate.set(n.date, []); byDate.get(n.date).push({ ...n, isNew: nNew < 0 || i < nNew }); });
+    const fmt = d => { const t = new Date(d + "T00:00:00"); return isNaN(t) ? d : t.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }).toUpperCase(); };
+    list.innerHTML = [...byDate].map(([d, ns]) => `<h3>${esc(fmt(d))}</h3><ul>${ns.map(n => `<li${n.isNew ? ' class="new"' : ""}>${esc(n.text)}</li>`).join("")}</ul>`).join("");
+    const open = () => { dlg.showModal(); localStorage.setItem("culling-news-seen", newest); btn.classList.remove("unread"); };
+    btn.onclick = open;
+    document.getElementById("newsClose").onclick = () => dlg.close();
+    dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+    btn.hidden = false;
+    if (seen !== newest) { btn.classList.add("unread"); if (!document.querySelector("dialog[open]")) open(); }
+  })();
   document.getElementById("coordsBtn").onclick = () => { if (CFG && curG) copyG(curG); };
   if (!PRODUCTION) document.getElementById("gotoForm").onsubmit = e => { e.preventDefault();
     const x = +gx.value, y = +gy.value, okX = gx.value.trim() !== "" && !isNaN(x), okY = gy.value.trim() !== "" && !isNaN(y), err = document.getElementById("gotoErr");

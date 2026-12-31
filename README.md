@@ -112,6 +112,12 @@ so they get no text. The `info` lines no longer contain a `Level:` line.
 Note: FModel *level* exports where an actor's position sits in a parent-attached component are not resolved
 (only components without a same-actor parent are used).
 
+**News.** The `! NEWS` button next to the coordinates opens a "What's new" dialog built from the commit history: every
+commit subject is an entry, grouped by date, newest first. `tools/build_news.py` writes it to `news.json` (run by
+`tools/build_site.sh` and `serve.sh`; the copy in this folder is git-ignored). To keep a commit out, put `[skip news]` anywhere in
+its message, or add its hash to `news-skip.txt` (for commits already made). The dialog opens by itself while the newest entry is
+unread (remembered in `localStorage`), and new entries get an accent bullet.
+
 **Credits.** The `© CREDITS` button next to the coordinates opens a dialog (`<dialog id="credits">` in `index.html`) with who did what; edit the text there.
 
 ## Rebuilding the tiles

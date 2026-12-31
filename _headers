@@ -4,6 +4,9 @@
 /maps/:map/data/*
   Cache-Control: public, max-age=0, must-revalidate
 
+/news.json
+  Cache-Control: public, max-age=0, must-revalidate
+
 /maps.json
   Cache-Control: public, max-age=0, must-revalidate
 

@@ -1,0 +1,7 @@
+# Commits left out of the NEWS popup (tools/build_news.py), one hash per line (a prefix of at least 7 characters).
+# For new commits, "[skip news]" anywhere in the commit message does the same.
+a0f9088  TheCulling
+1154eaf  Add _headers for Cloudflare
+95eea9f  Minify JSON in the production build
+a4a464a  Cache data files and revalidate JSON; mark tiles immutable
+e99d3a8  Set tilesVersion to a hash of the tiles in the production build

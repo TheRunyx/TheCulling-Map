@@ -301,7 +301,23 @@ html.lb-open { overflow: hidden; }
 #panel .title { font-size: calc(var(--text-xl) * 1.15); }
 .cyc .lab, .cyc .val, #panel .cat, #panel label.row .nm { font-size: calc(var(--text-base) * 1.12); }
 
-/* credits dialog (button next to the coordinates) */
+/* credits and news dialogs (buttons next to the coordinates) */
+#news { box-sizing: border-box; width: min(520px, calc(100vw - 2 * var(--space-lg))); max-height: calc(100vh - 2 * var(--space-lg)); overflow: auto; padding: var(--space-xl);
+        background: var(--color-paper); color: var(--color-ink-2); border: var(--rule-thin) solid var(--color-rule); border-radius: var(--radius-none); }
+#news::backdrop { background: oklch(0% 0 0 / .7); }
+#news h2 { margin: 0 0 var(--space-sm); font: 700 var(--text-xl)/1 var(--font-display); letter-spacing: .04em; color: var(--color-ink); }
+#news .stripe { height: 6px; margin: 0 0 var(--space-md); background: url("ui/headerstripe.png") left center / 100% 100% no-repeat; }
+#news .news-list { margin: 0 0 var(--space-lg); }
+#news h3 { margin: var(--space-md) 0 var(--space-xs); font: 700 var(--text-lg)/1.2 var(--font-display); letter-spacing: .04em; color: var(--color-ink); }
+#news h3:first-child { margin-top: 0; }
+#news ul { margin: 0; padding-left: 1.2em; }
+#news li { margin: 2px 0; font: 400 var(--text-sm)/1.45 var(--font-body); overflow-wrap: break-word; }
+#news li.new::marker { color: var(--color-accent); }
+#news :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+#newsBtn { position: relative; }
+#newsBtn[hidden] { display: none; }
+#newsBtn .news-dot { display: none; position: absolute; top: -3px; right: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--color-accent); }
+#newsBtn.unread .news-dot { display: block; }
 #credits { box-sizing: border-box; width: min(520px, calc(100vw - 2 * var(--space-lg))); max-height: calc(100vh - 2 * var(--space-lg)); overflow: auto; padding: var(--space-xl);
            background: var(--color-paper); color: var(--color-ink-2); border: var(--rule-thin) solid var(--color-rule); border-radius: var(--radius-none); }
 #credits::backdrop { background: oklch(0% 0 0 / .7); }

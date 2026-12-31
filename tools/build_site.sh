@@ -2,6 +2,7 @@
 # Assemble the production site (what GitHub Pages serves) into a folder, default _site/.
 # Used by .github/workflows/pages.yml and by ./serve-prod.sh, so the local prod build is the deployed one.
 #   - copies only the files the page needs (no tools/, serve scripts, README, patch.json, git/editor folders)
+#   - writes news.json (NEWS popup) from the git history (tools/build_news.py)
 #   - sets "tilesVersion" in each maps/<id>/map.json to a hash of its tiles (tools/tiles_version.py)
 #   - minifies every .json file of the copy (tools/minify_json.py)
 #   - marks index.html as data-build="production": the page then removes its dev-only tools (layer import, go-to X/Y)
@@ -13,8 +14,10 @@ mkdir -p "$OUT"
 rsync -a --delete ./ "$OUT/" \
   --exclude '.git' --exclude '.github' --exclude '.gitignore' --exclude '.hallmark' --exclude '.openchamber' \
   --exclude 'tools/' --exclude 'serve.py' --exclude 'serve.sh' --exclude 'serve-prod.sh' --exclude 'README.md' \
-  --exclude '__pycache__' --exclude '_site' \
+  --exclude '__pycache__' --exclude '_site' --exclude 'news-skip.txt' --exclude '/news.json' \
   --exclude 'maps/*/patch.json'
+# news.json for the NEWS popup, from the git history (minus news-skip.txt / "[skip news]")
+python3 -I tools/build_news.py "$OUT"
 # tilesVersion in each map.json = hash of that map's tiles, so cached tiles are replaced exactly when they change
 python3 -I tools/tiles_version.py "$OUT"
 # minify all JSON of the copy (the sources stay readable)

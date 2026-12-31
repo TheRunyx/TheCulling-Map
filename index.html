@@ -34,7 +34,7 @@
 </aside>
 <div class="compass" aria-hidden="true"><span class="n"><b>N</b></span><span class="e"><b>E</b></span><span class="s"><b>S</b></span><span class="w"><b>W</b></span></div>
 <div id="notice" role="status"></div>
-<div id="coords"><button type="button" class="key" id="coordsBtn" title="Copy coordinates"><b>XY</b><span id="coordsVal">– / –</span></button><button type="button" class="key plain" id="creditsBtn" aria-haspopup="dialog"><b>©</b>CREDITS</button><span class="coords-status" id="coordsStatus" aria-live="polite"></span></div>
+<div id="coords"><button type="button" class="key" id="coordsBtn" title="Copy coordinates"><b>XY</b><span id="coordsVal">– / –</span></button><button type="button" class="key plain" id="newsBtn" aria-haspopup="dialog" hidden><b>!</b>NEWS<span class="news-dot" aria-hidden="true"></span></button><button type="button" class="key plain" id="creditsBtn" aria-haspopup="dialog"><b>©</b>CREDITS</button><span class="coords-status" id="coordsStatus" aria-live="polite"></span></div>
 <dialog id="credits" aria-labelledby="creditsTitle">
   <h2 id="creditsTitle">CREDITS</h2>
   <div class="stripe"></div>
@@ -47,6 +47,12 @@
   </dl>
   <p class="legal">Unofficial fan project. The Culling, its name, artwork and icons belong to their respective owners. Map: Leaflet. Font: Bebas Neue (SIL OFL).</p>
   <button type="button" class="key" id="creditsClose"><b>✕</b>CLOSE</button>
+</dialog>
+<dialog id="news" aria-labelledby="newsTitle"><!-- filled from news.json (tools/build_news.py: the commit history) -->
+  <h2 id="newsTitle">WHAT'S NEW</h2>
+  <div class="stripe"></div>
+  <div class="news-list"></div>
+  <button type="button" class="key" id="newsClose"><b>✕</b>CLOSE</button>
 </dialog>
 <div id="drop" data-dev>DROP JSON FILES TO ADD LAYERS</div>
 <script src="vendor/leaflet.js"></script>

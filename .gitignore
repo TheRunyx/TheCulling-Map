@@ -5,6 +5,9 @@ __pycache__/
 # production build (tools/build_site.sh, ./serve-prod.sh, the Pages workflow)
 _site/
 
+# NEWS popup data, generated from the git history (tools/build_news.py, run by serve.sh and the build)
+/news.json
+
 # OpenChamber / agent browser screenshots
 .openchamber/
 
