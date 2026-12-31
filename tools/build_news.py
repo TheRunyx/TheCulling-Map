@@ -6,7 +6,9 @@
 Every commit subject becomes an entry: [{"date": "2026-12-30", "hash": "aecaa85", "text": "..."}, ...].
 Left out: commits with "[skip news]" anywhere in the message, and the hashes listed in news-skip.txt (the subject's own
 "[skip news]" tag is never shown). Run by tools/build_site.sh (production copy) and serve.sh (dev, into the repository
-folder; that news.json is git-ignored). Needs the full history: the Pages workflow checks out with fetch-depth 0.
+folder; that news.json is git-ignored). Needs the full history: CI clones are often shallow (Cloudflare Workers Builds,
+actions/checkout without fetch-depth 0), so a shallow repository is unshallowed first; if that fails, the news are built from
+the commits that are there and a warning is printed.
 """
 import json
 import os
@@ -31,11 +33,24 @@ def skip_list():
     return out
 
 
+def git(*args, check=True):
+    return subprocess.run(["git", "-C", ROOT, *args], check=check, capture_output=True, text=True, encoding="utf-8")
+
+
+def full_history():
+    if git("rev-parse", "--is-shallow-repository").stdout.strip() != "true":
+        return
+    print("news.json: shallow clone, fetching the full history")
+    r = git("fetch", "--unshallow", "--quiet", check=False)
+    if r.returncode != 0:
+        print(f"WARNING news.json: could not fetch the full history, older entries are missing\n{r.stderr.strip()}", file=sys.stderr)
+
+
 def main():
+    full_history()
     skip = skip_list()
     # one record per commit: full hash, short hash, date, whole message; \x1e between commits, \x1f between fields
-    log = subprocess.run(["git", "-C", ROOT, "log", "--no-merges", "--format=%H%x1f%h%x1f%ad%x1f%B%x1e", "--date=short"],
-                         check=True, capture_output=True, text=True, encoding="utf-8").stdout
+    log = git("log", "--no-merges", "--format=%H%x1f%h%x1f%ad%x1f%B%x1e", "--date=short").stdout
     news, skipped = [], 0
     for rec in log.split("\x1e"):
         rec = rec.strip("\n")
