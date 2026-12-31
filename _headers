@@ -1,2 +1,14 @@
 /maps/:map/tiles/*
-  Cache-Control: public, max-age=43200
+  Cache-Control: public, max-age=43200, immutable
+
+/maps/:map/data/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/maps.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/maps/:map/map.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/maps/:map/boundary_polygon.json
+  Cache-Control: public, max-age=0, must-revalidate
