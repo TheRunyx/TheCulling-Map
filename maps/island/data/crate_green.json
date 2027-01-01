@@ -2919,9 +2919,6 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true,
-"shots": [
-"shots/island__crate_green__LootContainer_Bunkers43.webp"
-]
+"never": true
 }
 ]

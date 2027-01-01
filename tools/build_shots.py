@@ -28,6 +28,11 @@ MOD = os.environ.get("MAPEXPORTER_DIR") or os.path.expanduser(
     "~/.steam/steam/steamapps/common/TheCulling/Victory/Binaries/Win64/ue4ss/Mods/MapExporter")
 WIDTH, QUALITY = 1600, 72
 LAYERS = {"crate_blue", "crate_green", "crate_red", "containers_func", "barrels_exploding"}      # layer files that get pictures
+# Objects that get no picture even if the mod shot them: LootContainer_Bunkers43 is the hotel crate that never spawns (see
+# tools/add_crate_chances.py NEVER_SPAWNS), there is nothing to show.
+NO_SHOT = {"LootContainer_Bunkers43"}
+
+
 def convert(job):
     src, dst = job
     if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
@@ -55,7 +60,8 @@ def build(slug):
             continue
         seen.add(name)
         layer_file = name.split("__")[1]                       # <map>__<layer file>__<actor>[__<tag>].png
-        if layer_file not in LAYERS:
+        actors = e.get("actors") or [e["actor"]]
+        if layer_file not in LAYERS or all(a in NO_SHOT for a in actors):
             continue
         stem = os.path.splitext(name)[0]
         jobs.append((src, os.path.join(out_dir, stem + ".webp")))
