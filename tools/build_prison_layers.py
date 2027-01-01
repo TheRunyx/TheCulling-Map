@@ -161,8 +161,11 @@ CHANCES = os.path.expanduser("~/Documents/Unreal Projects/ArenaGame/Docs/TheCull
 if os.path.exists(CHANCES):
     import csv
     sys.path.insert(0, HERE)
-    from add_crate_chances import chance, find
+    from add_crate_chances import apply_chance, find, green_model
     rows = list(csv.DictReader(open(CHANCES, newline="")))
+    # building tags the prison's loot manager does not list: their bunker spawners are never picked
+    model = green_model(rows, lambda r: r["tags"].split(), unmatched={"cellblock_e", "cellblock_w", "powerrelay"},
+                        untagged_reason="the game picks building crates by the building's tag, and this crate has no building tag, so it is never picked.")
     for file, points, _ in layers:
         if file not in ("crate_blue.json", "crate_green.json", "crate_red.json", "barrels_exploding.json", "containers_func.json"):
             continue
@@ -171,14 +174,7 @@ if os.path.exists(CHANCES):
             r = find(rows, q["x"], q["y"])
             if not r:
                 continue
-            cls = r["spawner_class"]
-            q["chance"] = {
-                "normal": chance(r["classic_pct"], r.get("classic_pct_alt_green"), r["in_classic"], cls),
-                "lightning": chance(r["lightning_pct_if_same_count"], r.get("lightning_pct_alt_green"), r["in_lightning"], cls),
-            }
-            lines = q.get("info", "").split(" | ") if q.get("info") else []
-            at = next((i for i, l in enumerate(lines) if l.startswith("F.U.N.C.")), len(lines))
-            q["info"] = " | ".join(lines[:at] + ["Spawn Chance: {chance}"] + lines[at:])
+            apply_chance(q, r, model)
             hit += 1
         print(f"chances {file}: {hit}/{len(points)}")
 else:
