@@ -377,7 +377,7 @@ loadData.gen = 0; loadData.run = 0; loadData.busy = false;
 async function setMap(id) {
   state.map = id;
   const gen = ++setMap.gen;
-  loadData.busy = true; clearLayers(true); loadData.gen++;
+  loadData.busy = true; clearLayers(true); loadData.gen++; clearGotoPin();
   if (tileLayer) { map.removeLayer(tileLayer); tileLayer = null; }
   CFG = null; notice("");
   let cfg = null;
@@ -434,6 +434,16 @@ setMap.gen = 0;
   syncName(); if (mapName) new MutationObserver(syncName).observe(mapName, { childList: true, characterData: true, subtree: true });
   if (window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty("--sheet-h", panel.offsetHeight + "px")).observe(panel);
 })();
+
+// GO (X/Y fields, dev build only): a pulsing ring on the spot. It goes away after 10 s, on the next GO, or when the map changes.
+let gotoPin = null, gotoPinT = 0;
+function clearGotoPin() { clearTimeout(gotoPinT); if (gotoPin) { map.removeLayer(gotoPin); gotoPin = null; } }
+function showGotoPin(ll) {
+  clearGotoPin();
+  gotoPin = L.marker(ll, { interactive: false, keyboard: false, zIndexOffset: 1000,
+    icon: L.divIcon({ className: "goto-pin", html: "<i></i><i></i><b></b>", iconSize: [0, 0] }) }).addTo(map);
+  gotoPinT = setTimeout(clearGotoPin, 10000);
+}
 
 function syncHash() { history.replaceState(null, "", `#${state.map}/${state.mode}`); localStorage.setItem("culling-map", `${state.map}/${state.mode}`); }
 
@@ -522,7 +532,7 @@ function syncHash() { history.replaceState(null, "", `#${state.map}/${state.mode
     const x = +gx.value, y = +gy.value, okX = gx.value.trim() !== "" && !isNaN(x), okY = gy.value.trim() !== "" && !isNaN(y), err = document.getElementById("gotoErr");
     gx.setAttribute("aria-invalid", !okX); gy.setAttribute("aria-invalid", !okY);
     err.textContent = !(okX && okY) ? "Enter X and Y as numbers, like -12000" : !CFG ? `${NO_TILES()}, so there's nowhere to go` : "";
-    if (CFG && okX && okY) map.setView(toLL(x, y), CFG.maxZoom); };
+    if (CFG && okX && okY) { map.setView(toLL(x, y), CFG.maxZoom); showGotoPin(toLL(x, y)); } };
   const drop = document.getElementById("drop");
   if (PRODUCTION) document.querySelectorAll("[data-dev]").forEach(el => el.remove());
   else {
