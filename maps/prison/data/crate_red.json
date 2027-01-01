@@ -10,7 +10,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives10.webp"
+]
 },
 {
 "name": "LotContainer_Explosives11",
@@ -23,7 +26,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives11.webp"
+]
 },
 {
 "name": "LotContainer_Explosives13",
@@ -36,7 +42,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives13.webp"
+]
 },
 {
 "name": "LotContainer_Explosives14",
@@ -49,7 +58,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives14.webp"
+]
 },
 {
 "name": "LotContainer_Explosives16",
@@ -62,7 +74,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives16.webp"
+]
 },
 {
 "name": "LotContainer_Explosives18",
@@ -75,7 +90,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives18.webp"
+]
 },
 {
 "name": "LotContainer_Explosives19_236",
@@ -88,7 +106,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives19_236.webp"
+]
 },
 {
 "name": "LotContainer_Explosives20",
@@ -101,7 +122,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives20.webp"
+]
 },
 {
 "name": "LotContainer_Explosives21",
@@ -114,7 +138,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives21.webp"
+]
 },
 {
 "name": "LotContainer_Explosives22",
@@ -127,7 +154,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives22.webp"
+]
 },
 {
 "name": "LotContainer_Explosives23",
@@ -140,7 +170,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives23.webp"
+]
 },
 {
 "name": "LotContainer_Explosives24",
@@ -153,7 +186,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives24.webp"
+]
 },
 {
 "name": "LotContainer_Explosives25",
@@ -166,7 +202,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives25.webp"
+]
 },
 {
 "name": "LotContainer_Explosives26",
@@ -179,7 +218,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives26.webp"
+]
 },
 {
 "name": "LotContainer_Explosives4",
@@ -192,7 +234,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives4.webp"
+]
 },
 {
 "name": "LotContainer_Explosives6",
@@ -205,7 +250,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives6.webp"
+]
 },
 {
 "name": "LotContainer_Explosives8",
@@ -218,7 +266,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives8.webp"
+]
 },
 {
 "name": "LotContainer_Explosives9",
@@ -231,7 +282,10 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives9.webp"
+]
 },
 {
 "name": "LotContainer_Explosives_5",
@@ -244,6 +298,9 @@
 "chance": {
 "normal": "15.8 %",
 "lightning": "15.8 %"
-}
+},
+"shots": [
+"shots/prison__crate_red__LotContainer_Explosives_5.webp"
+]
 }
 ]

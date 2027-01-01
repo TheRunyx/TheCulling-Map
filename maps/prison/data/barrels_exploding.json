@@ -9,7 +9,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel37_328.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel31",
@@ -21,7 +24,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel31.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel32",
@@ -33,7 +39,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel32.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel33",
@@ -45,7 +54,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel33.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel34",
@@ -57,7 +69,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel34.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel28_5",
@@ -69,7 +84,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel28_5.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel29",
@@ -81,7 +99,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel29.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel30",
@@ -94,7 +115,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel30.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel38_355",
@@ -106,7 +130,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel38_355.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel39",
@@ -118,7 +145,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel39.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel40",
@@ -130,7 +160,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel40.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel41",
@@ -142,7 +175,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel41.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel42",
@@ -154,7 +190,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel42.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel43",
@@ -166,7 +205,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel43.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel44",
@@ -179,7 +221,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel44.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel45",
@@ -192,7 +237,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel45.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel47",
@@ -205,7 +253,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel47.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel48",
@@ -217,7 +268,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel48.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel50",
@@ -229,7 +283,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel50.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel51",
@@ -241,7 +298,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel51.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel53",
@@ -254,7 +314,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel53.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel54",
@@ -266,7 +329,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel54.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel55",
@@ -278,7 +344,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel55.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel56",
@@ -290,7 +359,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel56.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel57",
@@ -302,7 +374,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel57.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel58",
@@ -314,7 +389,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel58.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel59",
@@ -326,7 +404,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel59.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel60",
@@ -338,7 +419,10 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel60.webp"
+]
 },
 {
 "name": "Hazard_ExplodingBarrel62",
@@ -350,6 +434,9 @@
 "chance": {
 "normal": "51.7 %",
 "lightning": "51.7 %"
-}
+},
+"shots": [
+"shots/prison__barrels_exploding__Hazard_ExplodingBarrel62.webp"
+]
 }
 ]

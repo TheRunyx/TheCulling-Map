@@ -10,7 +10,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC10.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC11",
@@ -22,7 +25,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC11.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC12",
@@ -35,7 +41,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC12.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC17",
@@ -47,7 +56,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC17.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC18_20",
@@ -59,7 +71,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC18_20.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC19",
@@ -71,7 +86,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC19.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC20",
@@ -83,7 +101,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC20.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC3_100",
@@ -95,7 +116,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC3_100.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC4",
@@ -107,7 +131,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC4.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC49",
@@ -119,7 +146,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC49.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC5",
@@ -131,7 +161,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC5.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC50",
@@ -143,7 +176,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC50.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC7",
@@ -155,7 +191,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC7.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC71",
@@ -167,7 +206,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC71.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC8",
@@ -180,7 +222,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC8.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC9",
@@ -193,7 +238,10 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC9.webp"
+]
 },
 {
 "name": "CrateSpawner_FUNC_965",
@@ -205,6 +253,9 @@
 "chance": {
 "normal": "88.2 %",
 "lightning": "88.2 %"
-}
+},
+"shots": [
+"shots/prison__containers_func__CrateSpawner_FUNC_965.webp"
+]
 }
 ]

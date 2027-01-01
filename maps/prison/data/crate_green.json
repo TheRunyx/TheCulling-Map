@@ -10,7 +10,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior10.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior14",
@@ -23,7 +26,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior14.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior15",
@@ -36,7 +42,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior15.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior16",
@@ -49,7 +58,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior16.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior17",
@@ -62,7 +74,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior17.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior18",
@@ -75,7 +90,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior18.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior19",
@@ -88,7 +106,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior19.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior20",
@@ -101,7 +122,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior20.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior21",
@@ -114,7 +138,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior21.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior22",
@@ -127,7 +154,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior22.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior23",
@@ -140,7 +170,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior23.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior24",
@@ -153,7 +186,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior24.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior25",
@@ -166,7 +202,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior25.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior26",
@@ -179,7 +218,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior26.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior27",
@@ -192,7 +234,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior27.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior28",
@@ -205,7 +250,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior28.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior29_15",
@@ -218,7 +266,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior29_15.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior3",
@@ -231,7 +282,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior3.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior30",
@@ -244,7 +298,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior30.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior31_290",
@@ -257,7 +314,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior31_290.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior32_296",
@@ -270,7 +330,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior32_296.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior33_180",
@@ -283,7 +346,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior33_180.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior34",
@@ -296,7 +362,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior34.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior35",
@@ -309,7 +378,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior35.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior37",
@@ -322,7 +394,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior37.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior5",
@@ -335,7 +410,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior5.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior7",
@@ -348,7 +426,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior7.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior8",
@@ -361,7 +442,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior8.webp"
+]
 },
 {
 "name": "CrateSpawner_Exterior_5",
@@ -374,7 +458,10 @@
 "chance": {
 "normal": "41.4 % (12 of the 29 outdoor spawners are picked)",
 "lightning": "41.4 % (12 of the 29 outdoor spawners are picked)"
-}
+},
+"shots": [
+"shots/prison__crate_green__CrateSpawner_Exterior_5.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers100",
@@ -387,7 +474,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers100.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers101",
@@ -400,7 +490,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers101.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers102",
@@ -413,7 +506,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers102.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers103",
@@ -426,7 +522,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers103.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers104",
@@ -439,7 +538,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers104.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers105",
@@ -453,7 +555,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers105.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers106",
@@ -466,7 +571,10 @@
 "chance": {
 "normal": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)",
 "lightning": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers106.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers107",
@@ -479,7 +587,10 @@
 "chance": {
 "normal": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)",
 "lightning": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers107.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers108",
@@ -493,7 +604,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers108.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers109",
@@ -507,7 +621,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers109.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers110",
@@ -521,7 +638,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers110.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers111",
@@ -535,7 +655,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers111.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers112",
@@ -549,7 +672,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers112.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers113",
@@ -563,7 +689,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers113.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers114",
@@ -577,7 +706,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers114.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers116",
@@ -591,7 +723,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers116.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers117",
@@ -605,7 +740,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers117.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers118",
@@ -618,7 +756,10 @@
 "chance": {
 "normal": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)",
 "lightning": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers118.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers119",
@@ -631,7 +772,10 @@
 "chance": {
 "normal": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)",
 "lightning": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers119.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers120",
@@ -645,7 +789,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers120.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers121",
@@ -659,7 +806,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers121.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers122",
@@ -673,7 +823,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers122.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers123",
@@ -687,7 +840,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers123.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers124_3264",
@@ -700,7 +856,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers124_3264.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers129",
@@ -714,7 +873,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers129.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers133",
@@ -728,7 +890,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers133.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers151",
@@ -741,7 +906,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers151.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers152",
@@ -754,7 +922,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers152.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers153",
@@ -767,7 +938,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers153.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers154",
@@ -780,7 +954,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers154.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers155",
@@ -793,7 +970,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers155.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers156",
@@ -806,7 +986,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers156.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers158",
@@ -819,7 +1002,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers158.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers159",
@@ -832,7 +1018,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers159.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers160",
@@ -845,7 +1034,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers160.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers161",
@@ -858,7 +1050,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers161.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers162",
@@ -871,7 +1066,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers162.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers163",
@@ -884,7 +1082,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers163.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers164",
@@ -897,7 +1098,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers164.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers165",
@@ -910,7 +1114,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers165.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers166",
@@ -923,7 +1130,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers166.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers167",
@@ -936,7 +1146,10 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers167.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers168",
@@ -949,7 +1162,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers168.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers169",
@@ -962,7 +1178,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers169.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers170",
@@ -975,7 +1194,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers170.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers171",
@@ -988,7 +1210,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers171.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers172",
@@ -1001,7 +1226,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers172.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers174_3265",
@@ -1014,7 +1242,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers174_3265.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers175",
@@ -1027,7 +1258,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers175.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers176",
@@ -1040,7 +1274,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers176.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers177",
@@ -1053,7 +1290,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers177.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers178",
@@ -1066,7 +1306,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers178.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers181",
@@ -1079,7 +1322,10 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers181.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers182",
@@ -1092,7 +1338,10 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers182.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers183",
@@ -1105,7 +1354,10 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers183.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers184",
@@ -1118,7 +1370,10 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers184.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers185",
@@ -1131,7 +1386,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers185.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers186",
@@ -1144,7 +1402,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers186.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers251",
@@ -1157,7 +1418,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers251.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers252",
@@ -1170,7 +1434,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers252.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers253",
@@ -1183,7 +1450,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers253.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers254",
@@ -1196,7 +1466,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers254.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers255",
@@ -1209,7 +1482,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers255.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers256",
@@ -1222,7 +1498,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers256.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers257",
@@ -1235,7 +1514,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers257.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers258",
@@ -1248,7 +1530,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers258.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers260",
@@ -1261,7 +1546,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers260.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers261",
@@ -1274,7 +1562,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers261.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers262",
@@ -1287,7 +1578,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers262.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers263",
@@ -1300,7 +1594,10 @@
 "chance": {
 "normal": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)",
 "lightning": "12.5 % (the building gets one crate with 50 %, at one of its 4 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers263.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers264",
@@ -1313,7 +1610,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers264.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers265",
@@ -1326,7 +1626,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers265.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers266",
@@ -1339,7 +1642,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers266.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers267",
@@ -1352,7 +1658,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers267.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers268",
@@ -1365,7 +1674,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers268.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers77_46",
@@ -1378,7 +1690,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers77_46.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers78",
@@ -1391,7 +1706,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers78.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers79_2681",
@@ -1404,7 +1722,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers79_2681.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers80_2692",
@@ -1417,7 +1738,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers80_2692.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers81",
@@ -1431,7 +1755,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers81.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers82",
@@ -1444,7 +1771,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers82.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers84",
@@ -1458,7 +1788,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers84.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers85",
@@ -1471,7 +1804,10 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers85.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers87",
@@ -1484,7 +1820,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers87.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers88",
@@ -1498,7 +1837,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers88.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers89",
@@ -1511,7 +1853,10 @@
 "chance": {
 "normal": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)",
 "lightning": "25 % (the building gets one crate with 50 %, at one of its 2 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers89.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers90",
@@ -1524,7 +1869,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers90.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers91",
@@ -1537,7 +1885,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers91.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers93",
@@ -1551,7 +1902,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers93.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers94",
@@ -1565,7 +1919,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers94.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers95_503",
@@ -1579,7 +1936,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers95_503.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers96",
@@ -1593,7 +1953,10 @@
 "normal": "never spawns",
 "lightning": "never spawns"
 },
-"never": true
+"never": true,
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers96.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers97",
@@ -1606,7 +1969,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers97.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers98",
@@ -1619,7 +1985,10 @@
 "chance": {
 "normal": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)",
 "lightning": "10 % (the building gets one crate with 50 %, at one of its 5 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers98.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers99",
@@ -1632,7 +2001,10 @@
 "chance": {
 "normal": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)",
 "lightning": "16.7 % (the building gets one crate with 50 %, at one of its 3 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers99.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers179",
@@ -1645,7 +2017,10 @@
 "chance": {
 "normal": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)",
 "lightning": "5.6 % (the building gets one crate with 50 %, at one of its 9 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers179.webp"
+]
 },
 {
 "name": "LootContainer_Bunkers187",
@@ -1658,6 +2033,9 @@
 "chance": {
 "normal": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)",
 "lightning": "7.1 % (the building gets one crate with 50 %, at one of its 7 spawners)"
-}
+},
+"shots": [
+"shots/prison__crate_green__LootContainer_Bunkers187.webp"
+]
 }
 ]
