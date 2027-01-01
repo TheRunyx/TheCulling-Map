@@ -150,18 +150,24 @@ function addLayer(name, points, forceColor, opts) {
   // opts.iconHover = second image shown while the pointer is over a marker (the game's "_h" highlight icons)
   // opts.iconColor = coloured twin of opts.icon, used instead of it while the ICONS selector is on COLOR
   const iconSrc = opts && (iconStyle === "color" && opts.iconColor ? opts.iconColor : opts.icon) || null;
-  const sz = (opts && opts.iconSize) || 26, mkIcon = (u, z = sz) => L.icon({ iconUrl: u, iconSize: [z, z], iconAnchor: [z / 2, z / 2], popupAnchor: [0, -z / 2] });
+  // a point with "never": true (a crate that can never spawn) gets a red X over its icon
+  const X_MARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 4L20 20M20 4L4 20"/><path class="x" d="M4 4L20 20M20 4L4 20"/></svg>';
+  const sz = (opts && opts.iconSize) || 26, mkIcon = (u, z = sz, never = false) => never
+    ? L.divIcon({ className: "icon-never", html: `<img src="${esc(u)}" alt="">${X_MARK}`, iconSize: [z, z], iconAnchor: [z / 2, z / 2], popupAnchor: [0, -z / 2] })
+    : L.icon({ iconUrl: u, iconSize: [z, z], iconAnchor: [z / 2, z / 2], popupAnchor: [0, -z / 2] });
   const icon = iconSrc ? mkIcon(iconSrc) : null, iconH = icon && opts.iconHover && iconSrc === opts.icon ? mkIcon(opts.iconHover) : null;
   const iconBig = icon ? mkIcon(iconSrc, Math.round(sz * 1.4)) : null;
   if (iconH) new Image().src = opts.iconHover;                                     // preload so the swap does not flicker
   for (const p of points) {
-    const mk = icon ? L.marker(toLL(p.x, p.y), { icon, riseOnHover: true, keyboard: false })
+    const never = !!(icon && p.extra && p.extra.never);
+    const pIcon = never ? mkIcon(iconSrc, sz, true) : icon, pBig = iconBig;
+    const mk = icon ? L.marker(toLL(p.x, p.y), { icon: pIcon, riseOnHover: true, keyboard: false })
                     : L.circleMarker(toLL(p.x, p.y), { radius: 5, color: C_LINE, weight: 1, fillColor: p.color || color, fillOpacity: .95 });
     const logo = p.extra && typeof p.extra.logo === "string" && /^[\w\/.-]+\.(png|svg|webp)$/.test(p.extra.logo) ? `<img class="tt-logo" src="${esc(p.extra.logo)}" alt="">` : "";   // optional image (event logos)
     const ttIcon = iconSrc && /^[\w\/.-]+\.(png|svg|webp)$/.test(iconSrc) ? `<img class="tt-icon" src="${esc(iconSrc)}" alt="">` : "";   // the layer's icon, upper right
     bindInfo(mk, `${infoHead(name, ttIcon)}${p.name || p.cls ? `<span class="tt-actor">${esc(p.name || p.cls)}</span>` : ""}${logo}${infoHtml(p, name)}<span class="tt-xyz">X ${p.x.toFixed(0)} · Y ${p.y.toFixed(0)} · Z ${p.z.toFixed(0)}</span>${shotsHtml(shotsFor(opts, p))}`, ttIcon ? "tt-has-icon" : "");
     mk._p = p; mk._base = p.color; group.addLayer(mk);
-    if (icon) mk.on("mouseover", () => mk.setIcon(iconH || iconBig)).on("mouseout", () => mk.setIcon(icon));   // hover: own "_h" image if given, else 1.4× larger
+    if (icon && !never) mk.on("mouseover", () => mk.setIcon(iconH || pBig)).on("mouseout", () => mk.setIcon(pIcon));   // "never" markers are enlarged by CSS (a setIcon would rebuild their HTML and swallow the click)   // hover: own "_h" image if given, else 1.4× larger
     const key = opts && opts.linkBy, val = key ? (p[key] ?? (p.extra && p.extra[key])) : undefined;
     if (val !== undefined && val !== null) {
       const partners = points.filter(q => q !== p && (q[key] ?? (q.extra && q.extra[key])) === val);
